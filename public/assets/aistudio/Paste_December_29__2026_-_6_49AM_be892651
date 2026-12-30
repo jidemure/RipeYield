@@ -1,0 +1,551 @@
+# Replicate this UI component
+
+Source page: https://agnos-wbs.framer.website/
+Component: <section class="framer-191zyp"> — rendered size 1521×650px at a 1536px-wide viewport
+
+## Instructions for the coding agent
+Recreate this component as faithfully as possible in my project (use my existing framework / styling approach, e.g. React + Tailwind if that's what I use). Match layout, spacing, typography, colors, borders, shadows, hover/focus states, transitions and responsive behavior. Swap the sample text/images for placeholders unless told otherwise.
+
+## HTML
+```html
+<section class="framer-191zyp" data-framer-name="Gallery">
+  <div class="framer-odtj64" data-framer-name="Gallery Ticker 01" draggable="false" style="overflow-x: clip; display: flex; position: relative; user-select: none; touch-action: pan-y;" bis_skin_checked="1">
+    <ul style="display: flex; position: relative; list-style-type: none; padding: 0px; margin: 0px; justify-content: flex-start; flex-direction: row; gap: 30px; opacity: 1; align-items: center; width: 100%; height: 100%; max-height: 100%; max-width: 100%; transform: translateX(-2151.37px);">
+      <li class="ticker-item" aria-hidden="false" aria-posinset="1" aria-setsize="6" data-item-index="0" style="flex-grow: 0; flex-shrink: 0; position: relative; height: 100%; width: fit-content; transform: translateX(2520px);">
+        <div class="framer-1f9twip-container" bis_skin_checked="1">
+          <div class="framer-cfoIX framer-g3w97t framer-v-g3w97t" data-framer-name="Desktop" bis_skin_checked="1" style="background-color: var(--token-61c593b5-fbbf-4251-b52f-d9975880aab7, rgb(244, 242, 240)); height: 100%; width: 100%; border-radius: 0px 0px 16px 16px; box-shadow: inset 0px 0px 6px 0px var(--token-6cd03859-4229-47cf-bef0-4cbd48bd6abb, rgba(6, 6, 18, 0.18)); opacity: 1;">
+            <div class="framer-guu2mn" data-framer-name="Image" bis_skin_checked="1" style="--border-bottom-width: 0px; --border-color: rgba(0, 0, 0, 0); --border-left-width: 0px; --border-right-width: 0px; --border-style: solid; --border-top-width: 0px; border-radius: 8px; opacity: 1;">
+              <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+                <img decoding="auto" width="480" height="360" src="https://framerusercontent.com/images/Gw2uTivgvCkhc4dSxTHmfxTLyYU.jpg?width=480&height=360" alt="Gallery Image" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
+              </div>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="ticker-item" aria-hidden="false" aria-posinset="2" aria-setsize="6" data-item-index="1" style="flex-grow: 0; flex-shrink: 0; position: relative; height: 100%; width: fit-content; transform: translateX(2520px);">
+        <div class="framer-11lood6-container" bis_skin_checked="1">
+          <div class="framer-cfoIX framer-g3w97t framer-v-g3w97t" data-framer-name="Desktop" bis_skin_checked="1" style="background-color: var(--token-61c593b5-fbbf-4251-b52f-d9975880aab7, rgb(244, 242, 240)); height: 100%; width: 100%; border-radius: 0px 0px 16px 16px; box-shadow: inset 0px 0px 6px 0px var(--token-6cd03859-4229-47cf-bef0-4cbd48bd6abb, rgba(6, 6, 18, 0.18)); opacity: 1;">
+            <div class="framer-guu2mn" data-framer-name="Image" bis_skin_checked="1" style="--border-bottom-width: 0px; --border-color: rgba(0, 0, 0, 0); --border-left-width: 0px; --border-right-width: 0px; --border-style: solid; --border-top-width: 0px; border-radius: 8px; opacity: 1;">
+              <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+                <img decoding="auto" width="480" height="360" src="https://framerusercontent.com/images/fJQsSGm9Rt8RkpsNK8d1FBJcY.jpg?width=480&height=360" alt="Gallery Image" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
+              </div>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="ticker-item" aria-hidden="false" aria-posinset="3" aria-setsize="6" data-item-index="2" style="flex-grow: 0; flex-shrink: 0; position: relative; height: 100%; width: fit-content; transform: translateX(2520px);">
+        <div class="framer-4fgaa8-container" bis_skin_checked="1">
+          <div class="framer-cfoIX framer-g3w97t framer-v-g3w97t" data-framer-name="Desktop" bis_skin_checked="1" style="background-color: var(--token-61c593b5-fbbf-4251-b52f-d9975880aab7, rgb(244, 242, 240)); height: 100%; width: 100%; border-radius: 0px 0px 16px 16px; box-shadow: inset 0px 0px 6px 0px var(--token-6cd03859-4229-47cf-bef0-4cbd48bd6abb, rgba(6, 6, 18, 0.18)); opacity: 1;">
+            <div class="framer-guu2mn" data-framer-name="Image" bis_skin_checked="1" style="--border-bottom-width: 0px; --border-color: rgba(0, 0, 0, 0); --border-left-width: 0px; --border-right-width: 0px; --border-style: solid; --border-top-width: 0px; border-radius: 8px; opacity: 1;">
+              <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+                <img decoding="auto" width="480" height="360" src="https://framerusercontent.com/images/aieJgC3Sca5Mj4E4ajeQWSbf1I.jpg?width=480&height=360" alt="Gallery Image" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
+              </div>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="ticker-item" aria-hidden="false" aria-posinset="4" aria-setsize="6" data-item-index="3" style="flex-grow: 0; flex-shrink: 0; position: relative; height: 100%; width: fit-content; transform: translateX(2520px);">
+        <div class="framer-17bmrcx-container" bis_skin_checked="1">
+          <div class="framer-cfoIX framer-g3w97t framer-v-g3w97t" data-framer-name="Desktop" bis_skin_checked="1" style="background-color: var(--token-61c593b5-fbbf-4251-b52f-d9975880aab7, rgb(244, 242, 240)); height: 100%; width: 100%; border-radius: 0px 0px 16px 16px; box-shadow: inset 0px 0px 6px 0px var(--token-6cd03859-4229-47cf-bef0-4cbd48bd6abb, rgba(6, 6, 18, 0.18)); opacity: 1;">
+            <div class="framer-guu2mn" data-framer-name="Image" bis_skin_checked="1" style="--border-bottom-width: 0px; --border-color: rgba(0, 0, 0, 0); --border-left-width: 0px; --border-right-width: 0px; --border-style: solid; --border-top-width: 0px; border-radius: 8px; opacity: 1;">
+              <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+                <img decoding="auto" width="480" height="360" src="https://framerusercontent.com/images/9or4YMXHYNQfo9LdQO9M7HUrB8.jpg?width=480&height=360" alt="Gallery Image" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
+              </div>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="ticker-item" aria-hidden="false" aria-posinset="5" aria-setsize="6" data-item-index="4" style="flex-grow: 0; flex-shrink: 0; position: relative; height: 100%; width: fit-content; transform: translateX(2520px);">
+        <div class="framer-1a7i4xv-container" bis_skin_checked="1">
+          <div class="framer-cfoIX framer-g3w97t framer-v-g3w97t" data-framer-name="Desktop" bis_skin_checked="1" style="background-color: var(--token-61c593b5-fbbf-4251-b52f-d9975880aab7, rgb(244, 242, 240)); height: 100%; width: 100%; border-radius: 0px 0px 16px 16px; box-shadow: inset 0px 0px 6px 0px var(--token-6cd03859-4229-47cf-bef0-4cbd48bd6abb, rgba(6, 6, 18, 0.18)); opacity: 1;">
+            <div class="framer-guu2mn" data-framer-name="Image" bis_skin_checked="1" style="--border-bottom-width: 0px; --border-color: rgba(0, 0, 0, 0); --border-left-width: 0px; --border-right-width: 0px; --border-style: solid; --border-top-width: 0px; border-radius: 8px; opacity: 1;">
+              <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+                <img decoding="auto" width="480" height="360" src="https://framerusercontent.com/images/tvF7vxDX0bQ55up1RnjVopQfQU.jpg?width=480&height=360" alt="Gallery Image" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
+              </div>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="ticker-item" aria-hidden="false" aria-posinset="6" aria-setsize="6" data-item-index="5" style="flex-grow: 0; flex-shrink: 0; position: relative; height: 100%; width: fit-content; transform: none;">
+        <div class="framer-1mu9qcu-container" bis_skin_checked="1">
+          <div class="framer-cfoIX framer-g3w97t framer-v-g3w97t" data-framer-name="Desktop" bis_skin_checked="1" style="background-color: var(--token-61c593b5-fbbf-4251-b52f-d9975880aab7, rgb(244, 242, 240)); height: 100%; width: 100%; border-radius: 0px 0px 16px 16px; box-shadow: inset 0px 0px 6px 0px var(--token-6cd03859-4229-47cf-bef0-4cbd48bd6abb, rgba(6, 6, 18, 0.18)); opacity: 1;">
+            <div class="framer-guu2mn" data-framer-name="Image" bis_skin_checked="1" style="--border-bottom-width: 0px; --border-color: rgba(0, 0, 0, 0); --border-left-width: 0px; --border-right-width: 0px; --border-style: solid; --border-top-width: 0px; border-radius: 8px; opacity: 1;">
+              <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+                <img decoding="auto" width="480" height="360" src="https://framerusercontent.com/images/ZZWJYuFdl6TIAqeEe4wguHLjc0.jpg?width=480&height=360" alt="Gallery Image" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
+              </div>
+            </div>
+          </div>
+        </div>
+      </li>
+    </ul>
+  </div>
+  <div class="framer-m19dtt" data-framer-name="Gallery Ticker 02" draggable="false" style="overflow-x: clip; display: flex; position: relative; user-select: none; touch-action: pan-y;" bis_skin_checked="1">
+    <ul style="display: flex; position: relative; list-style-type: none; padding: 0px; margin: 0px; justify-content: flex-start; flex-direction: row; gap: 30px; opacity: 1; align-items: center; width: 100%; height: 100%; max-height: 100%; max-width: 100%; transform: translateX(-436.859px); will-change: transform;">
+      <li class="ticker-item" aria-hidden="false" aria-posinset="1" aria-setsize="6" data-item-index="0" style="flex-grow: 0; flex-shrink: 0; position: relative; height: 100%; width: fit-content; transform: translateX(2520px);">
+        <div class="framer-g619f6-container" bis_skin_checked="1">
+          <div class="framer-cfoIX framer-g3w97t framer-v-g3w97t" data-framer-name="Desktop" bis_skin_checked="1" style="background-color: var(--token-61c593b5-fbbf-4251-b52f-d9975880aab7, rgb(244, 242, 240)); height: 100%; width: 100%; border-radius: 16px 16px 0px 0px; box-shadow: inset 0px 0px 6px 0px var(--token-6cd03859-4229-47cf-bef0-4cbd48bd6abb, rgba(6, 6, 18, 0.18)); opacity: 1;">
+            <div class="framer-guu2mn" data-framer-name="Image" bis_skin_checked="1" style="--border-bottom-width: 0px; --border-color: rgba(0, 0, 0, 0); --border-left-width: 0px; --border-right-width: 0px; --border-style: solid; --border-top-width: 0px; border-radius: 8px; opacity: 1;">
+              <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+                <img decoding="auto" width="480" height="360" src="https://framerusercontent.com/images/y78HqOmrFs5Wnmgs6XMaXrEts4.jpg?width=480&height=360" alt="Gallery Image" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
+              </div>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="ticker-item" aria-hidden="false" aria-posinset="2" aria-setsize="6" data-item-index="1" style="flex-grow: 0; flex-shrink: 0; position: relative; height: 100%; width: fit-content; transform: none;">
+        <div class="framer-1fxikbm-container" bis_skin_checked="1">
+          <div class="framer-cfoIX framer-g3w97t framer-v-g3w97t" data-framer-name="Desktop" bis_skin_checked="1" style="background-color: var(--token-61c593b5-fbbf-4251-b52f-d9975880aab7, rgb(244, 242, 240)); height: 100%; width: 100%; border-radius: 16px 16px 0px 0px; box-shadow: inset 0px 0px 6px 0px var(--token-6cd03859-4229-47cf-bef0-4cbd48bd6abb, rgba(6, 6, 18, 0.18)); opacity: 1;">
+            <div class="framer-guu2mn" data-framer-name="Image" bis_skin_checked="1" style="--border-bottom-width: 0px; --border-color: rgba(0, 0, 0, 0); --border-left-width: 0px; --border-right-width: 0px; --border-style: solid; --border-top-width: 0px; border-radius: 8px; opacity: 1;">
+              <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+                <img decoding="auto" width="480" height="360" src="https://framerusercontent.com/images/VJNWBeLoIV2o2VLFqAYQN34EDlE.jpg?width=480&height=360" alt="Gallery Image" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
+              </div>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="ticker-item" aria-hidden="false" aria-posinset="3" aria-setsize="6" data-item-index="2" style="flex-grow: 0; flex-shrink: 0; position: relative; height: 100%; width: fit-content; transform: none;">
+        <div class="framer-1k9kcjz-container" bis_skin_checked="1">
+          <div class="framer-cfoIX framer-g3w97t framer-v-g3w97t" data-framer-name="Desktop" bis_skin_checked="1" style="background-color: var(--token-61c593b5-fbbf-4251-b52f-d9975880aab7, rgb(244, 242, 240)); height: 100%; width: 100%; border-radius: 16px 16px 0px 0px; box-shadow: inset 0px 0px 6px 0px var(--token-6cd03859-4229-47cf-bef0-4cbd48bd6abb, rgba(6, 6, 18, 0.18)); opacity: 1;">
+            <div class="framer-guu2mn" data-framer-name="Image" bis_skin_checked="1" style="--border-bottom-width: 0px; --border-color: rgba(0, 0, 0, 0); --border-left-width: 0px; --border-right-width: 0px; --border-style: solid; --border-top-width: 0px; border-radius: 8px; opacity: 1;">
+              <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+                <img decoding="auto" width="480" height="360" src="https://framerusercontent.com/images/SXMgS6j1Qi0EmlOeIcQBiZ1xP0.jpg?width=480&height=360" alt="Gallery Image" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
+              </div>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="ticker-item" aria-hidden="false" aria-posinset="4" aria-setsize="6" data-item-index="3" style="flex-grow: 0; flex-shrink: 0; position: relative; height: 100%; width: fit-content; transform: none;">
+        <div class="framer-1vp34xl-container" bis_skin_checked="1">
+          <div class="framer-cfoIX framer-g3w97t framer-v-g3w97t" data-framer-name="Desktop" bis_skin_checked="1" style="background-color: var(--token-61c593b5-fbbf-4251-b52f-d9975880aab7, rgb(244, 242, 240)); height: 100%; width: 100%; border-radius: 16px 16px 0px 0px; box-shadow: inset 0px 0px 6px 0px var(--token-6cd03859-4229-47cf-bef0-4cbd48bd6abb, rgba(6, 6, 18, 0.18)); opacity: 1;">
+            <div class="framer-guu2mn" data-framer-name="Image" bis_skin_checked="1" style="--border-bottom-width: 0px; --border-color: rgba(0, 0, 0, 0); --border-left-width: 0px; --border-right-width: 0px; --border-style: solid; --border-top-width: 0px; border-radius: 8px; opacity: 1;">
+              <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+                <img decoding="auto" width="480" height="360" src="https://framerusercontent.com/images/54rgdyHlT5jTLB1jlx1W7jdkRbE.jpg?width=480&height=360" alt="Gallery Image" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
+              </div>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="ticker-item" aria-hidden="false" aria-posinset="5" aria-setsize="6" data-item-index="4" style="flex-grow: 0; flex-shrink: 0; position: relative; height: 100%; width: fit-content; transform: none;">
+        <div class="framer-6ki3iv-container" bis_skin_checked="1">
+          <div class="framer-cfoIX framer-g3w97t framer-v-g3w97t" data-framer-name="Desktop" bis_skin_checked="1" style="background-color: var(--token-61c593b5-fbbf-4251-b52f-d9975880aab7, rgb(244, 242, 240)); height: 100%; width: 100%; border-radius: 16px 16px 0px 0px; box-shadow: inset 0px 0px 6px 0px var(--token-6cd03859-4229-47cf-bef0-4cbd48bd6abb, rgba(6, 6, 18, 0.18)); opacity: 1;">
+            <div class="framer-guu2mn" data-framer-name="Image" bis_skin_checked="1" style="--border-bottom-width: 0px; --border-color: rgba(0, 0, 0, 0); --border-left-width: 0px; --border-right-width: 0px; --border-style: solid; --border-top-width: 0px; border-radius: 8px; opacity: 1;">
+              <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+                <img decoding="auto" width="480" height="360" src="https://framerusercontent.com/images/sROpSj0sRvaraaYJcrRCNYwA.jpg?width=480&height=360" alt="Gallery Image" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
+              </div>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="ticker-item" aria-hidden="false" aria-posinset="6" aria-setsize="6" data-item-index="5" style="flex-grow: 0; flex-shrink: 0; position: relative; height: 100%; width: fit-content; transform: none;">
+        <div class="framer-dpsyu5-container" bis_skin_checked="1">
+          <div class="framer-cfoIX framer-g3w97t framer-v-g3w97t" data-framer-name="Desktop" bis_skin_checked="1" style="background-color: var(--token-61c593b5-fbbf-4251-b52f-d9975880aab7, rgb(244, 242, 240)); height: 100%; width: 100%; border-radius: 16px 16px 0px 0px; box-shadow: inset 0px 0px 6px 0px var(--token-6cd03859-4229-47cf-bef0-4cbd48bd6abb, rgba(6, 6, 18, 0.18)); opacity: 1;">
+            <div class="framer-guu2mn" data-framer-name="Image" bis_skin_checked="1" style="--border-bottom-width: 0px; --border-color: rgba(0, 0, 0, 0); --border-left-width: 0px; --border-right-width: 0px; --border-style: solid; --border-top-width: 0px; border-radius: 8px; opacity: 1;">
+              <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+                <img decoding="auto" width="480" height="360" src="https://framerusercontent.com/images/lNE1sUbqwHFCb5UOH9OnWTyekyE.jpg?width=480&height=360" alt="Gallery Image" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
+              </div>
+            </div>
+          </div>
+        </div>
+      </li>
+    </ul>
+  </div>
+  <div class="framer-1xjmyz2" data-framer-name="Center" bis_skin_checked="1" style="will-change: transform; opacity: 1; transform: none;">
+    <div class="framer-10np9zy" data-framer-name="Content" bis_skin_checked="1">
+      <div class="framer-1qb8qyq" data-framer-name="Wrap" bis_skin_checked="1">
+        <div class="framer-1x0b1d9" data-border="true" data-framer-name="Icon" bis_skin_checked="1">
+          <div class="framer-1hsqx0z" bis_skin_checked="1" style="width: auto; aspect-ratio: 1.5 / 1;">
+            <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+              <img decoding="auto" width="24" height="16" src="https://framerusercontent.com/images/Gdc9PSoiPNKVtE8XWe94GnLP0.svg?width=24&height=16" alt="Icon" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: contain;">
+            </div>
+          </div>
+        </div>
+        <div class="framer-5h2h33" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none;">
+          <h2 class="framer-text framer-styles-preset-zri3bx" data-styles-preset="RoR7B64Bu" dir="auto" style="--framer-text-alignment: center;">54+ Premium Designs</h2>
+        </div>
+        <div class="framer-xmdt24-container" bis_skin_checked="1">
+          <a class="framer-GtFlq framer-do2mB framer-9WIo5 framer-lgphbk framer-v-fhybak framer-1cg1alp" data-framer-name="Orange - Desktop" data-highlight="true" href="https://agnos-wbs.framer.website/projects" tabindex="0" style="background-color: var(--token-0ac79161-3e62-4c56-9251-a6a7b0ea22d3, rgb(255, 99, 33)); border-radius: 8px; box-shadow: 0px 0px 0px 1px var(--token-b0f40086-12ca-42ad-831e-fd1777a51500, rgb(207, 78, 23)), inset 0px 1.4px 1px 0px var(--token-28155181-cca2-4459-bdbd-25146d8bf8ff, rgba(255, 255, 255, 0.08)), 0px 1.4px 4px 0px var(--token-ac454822-5910-4c43-b1d8-106e2f5ba0b9, rgba(6, 6, 18, 0.3)); opacity: 1;">
+            <div class="framer-1lbiru7" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="--extracted-r6o4lv: var(--token-da23cd3b-a4dc-4ad1-beef-18cb41add713, rgb(255, 255, 255)); --framer-link-text-color: rgb(0, 153, 255); --framer-link-text-decoration: underline; transform: none; opacity: 1;">
+              <p class="framer-text framer-styles-preset-1v7caeb" data-styles-preset="fQm0e_U9Z" style="--framer-text-color: var(--extracted-r6o4lv, var(--token-da23cd3b-a4dc-4ad1-beef-18cb41add713, rgb(255, 255, 255)));">Explore all Projects</p>
+            </div>
+            <div class="framer-7mhpq0" data-framer-name="Overlay" bis_skin_checked="1" style="background: linear-gradient(180deg, var(--token-ac454822-5910-4c43-b1d8-106e2f5ba0b9, rgba(6, 6, 18, 0.5)) 0%, rgba(10, 32, 76, 0) 100%); opacity: 0;"></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="framer-gfoj4z" data-border="true" data-framer-name="Divider Top" bis_skin_checked="1"></div>
+  <div class="framer-15c9jmo" data-border="true" data-framer-name="Divider Bottom" bis_skin_checked="1"></div>
+  <div class="framer-ueul8l hidden-s5n491" data-framer-name="Overlay" bis_skin_checked="1"></div>
+  <div class="framer-mhfb7h hidden-s5n491" data-framer-name="Fade Left To Right" bis_skin_checked="1"></div>
+  <div class="framer-14xkh5q hidden-s5n491" data-framer-name="Fade Top To Bottom" bis_skin_checked="1"></div>
+</section>
+```
+
+## CSS rules that apply to this component (from the page's stylesheets)
+```css
+:root {
+  --framer-font-family-preview: ;
+  --framer-blockquote-font-family: ;
+  --framer-font-family: ;
+  --framer-font-style-preview: ;
+  --framer-blockquote-font-style: ;
+  --framer-font-style: ;
+  --framer-font-weight-preview: ;
+  --framer-blockquote-font-weight: ;
+  --framer-font-weight: ;
+  --framer-blockquote-text-color: ;
+  --framer-text-color: ;
+  --framer-blockquote-font-size: ;
+  --framer-font-size: ;
+  --framer-font-size-scale: ;
+  --framer-blockquote-letter-spacing: ;
+  --framer-letter-spacing: ;
+  --framer-blockquote-text-transform: ;
+  --framer-text-transform: ;
+  --framer-blockquote-text-decoration: ;
+  --framer-text-decoration: ;
+  --framer-blockquote-text-decoration-style: ;
+  --framer-text-decoration-style: ;
+  --framer-blockquote-text-decoration-color: ;
+  --framer-text-decoration-color: ;
+  --framer-blockquote-text-decoration-thickness: ;
+  --framer-text-decoration-thickness: ;
+  --framer-blockquote-text-decoration-skip-ink: ;
+  --framer-text-decoration-skip-ink: ;
+  --framer-blockquote-text-decoration-offset: ;
+  --framer-text-decoration-offset: ;
+  --framer-blockquote-line-height: ;
+  --framer-line-height: ;
+  --framer-blockquote-text-alignment: ;
+  --framer-text-alignment: ;
+  --framer-text-stroke-width: ;
+  --framer-text-stroke-color: ;
+  --framer-font-open-type-features: ;
+  --framer-font-variation-axes-preview: ;
+  --framer-font-variation-axes: ;
+  --framer-text-wrap-override: ;
+  --framer-text-wrap: ;
+  --framer-blockquote-text-background-color: ;
+  --framer-text-background-color: ;
+  --framer-blockquote-text-background-radius: ;
+  --framer-text-background-radius: ;
+  --framer-blockquote-text-background-corner-shape: ;
+  --framer-text-background-corner-shape: ;
+  --framer-blockquote-text-background-padding: ;
+  --framer-text-background-padding: ;
+  --overflow-clip-fallback: ;
+  --framer-will-change-override: none;
+  --token-00ba2dc6-2741-4574-a329-848b2f365f12: #f5f4f3;
+  --token-f62fb2f5-a878-4e78-834a-1c440e845aaf: #eeecea;
+  --token-da23cd3b-a4dc-4ad1-beef-18cb41add713: #fff;
+  --token-b12bd3cf-cdab-46e1-8892-c765c3b96010: #e7e2dd;
+  --token-c9c6355e-dcdc-49ee-b355-bfb8263ac7d7: #0606120d;
+  --token-6cd03859-4229-47cf-bef0-4cbd48bd6abb: #0606122e;
+  --token-a324cc7d-f888-4153-9863-aa423f4c2389: #0606121a;
+  --framer-will-change-filter-override: none;
+  --token-c1118ca2-b68b-4109-a5a7-cda442fe4c0f: #060612;
+  --token-2a02c435-ca2c-4517-9b77-10b34e5aadfd: #fff0;
+  --token-fc02f5f4-1cc4-4288-8b09-5c55022f5a55: #ffffff40;
+  --border-top-width: ;
+  --border-right-width: ;
+  --border-bottom-width: ;
+  --border-left-width: ;
+  --border-color: ;
+  --border-style: ;
+  --token-15ae84bb-4467-4b46-b81a-1066ec15c4cf: #69686e;
+  --framer-blockquote-text-color-rgb: ;
+  --framer-text-color-rgb: ;
+  --framer-text-stroke-color-rgb: ;
+  --text-truncation-display-inline-for-safari-16: ;
+  --text-truncation-line-break-for-safari-16: ;
+}
+
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+h1, h2, h3, h4, h5, h6, p, figure { margin: 0px; }
+[data-framer-component-type] { position: absolute; }
+[data-framer-component-type="RichTextContainer"] { outline: none; flex-direction: column; flex-shrink: 0; justify-content: flex-start; display: flex; }
+p.framer-text, div.framer-text, figure.framer-text, h1.framer-text, h2.framer-text, h3.framer-text, h4.framer-text, h5.framer-text, h6.framer-text, ol.framer-text, ul.framer-text { margin: 0px; padding: 0px; }
+p.framer-text, div.framer-text, h1.framer-text, h2.framer-text, h3.framer-text, h4.framer-text, h5.framer-text, h6.framer-text, li.framer-text, ol.framer-text, ul.framer-text, mark.framer-text, span.framer-text:not([data-text-fill]) { font-family: var(--framer-font-family-preview,var(--framer-blockquote-font-family,var(--framer-font-family,Inter, Inter Placeholder, sans-serif))); font-style: var(--framer-font-style-preview,var(--framer-blockquote-font-style,var(--framer-font-style,normal))); font-weight: var(--framer-font-weight-preview,var(--framer-blockquote-font-weight,var(--framer-font-weight,400))); color: var(--framer-blockquote-text-color,var(--framer-text-color,#000)); font-size: calc(var(--framer-blockquote-font-size,var(--framer-font-size,16px)) * var(--framer-font-size-scale,1)); letter-spacing: var(--framer-blockquote-letter-spacing,var(--framer-letter-spacing,0)); text-transform: var(--framer-blockquote-text-transform,var(--framer-text-transform,none)); text-decoration-line: var(--framer-blockquote-text-decoration,var(--framer-text-decoration,initial)); text-decoration-style: var(--framer-blockquote-text-decoration-style,var(--framer-text-decoration-style,initial)); text-decoration-color: var(--framer-blockquote-text-decoration-color,var(--framer-text-decoration-color,initial)); text-decoration-thickness: var(--framer-blockquote-text-decoration-thickness,var(--framer-text-decoration-thickness,initial)); text-decoration-skip-ink: var(--framer-blockquote-text-decoration-skip-ink,var(--framer-text-decoration-skip-ink,initial)); text-underline-offset: var(--framer-blockquote-text-decoration-offset,var(--framer-text-decoration-offset,initial)); line-height: var(--framer-blockquote-line-height,var(--framer-line-height,1.2em)); text-align: var(--framer-blockquote-text-alignment,var(--framer-text-alignment,start)); -webkit-text-stroke-width: var(--framer-text-stroke-width,initial); -webkit-text-stroke-color: var(--framer-text-stroke-color,initial); font-feature-settings: var(--framer-font-open-type-features,initial); font-variation-settings: var(--framer-font-variation-axes-preview,var(--framer-font-variation-axes,normal)); text-wrap: var(--framer-text-wrap-override,var(--framer-text-wrap)); }
+mark.framer-text, p.framer-text, div.framer-text, h1.framer-text, h2.framer-text, h3.framer-text, h4.framer-text, h5.framer-text, h6.framer-text, li.framer-text, ol.framer-text, ul.framer-text { background-color: var(--framer-blockquote-text-background-color,var(--framer-text-background-color,initial)); border-radius: var(--framer-blockquote-text-background-radius,var(--framer-text-background-radius,initial)); corner-shape: var(--framer-blockquote-text-background-corner-shape,var(--framer-text-background-corner-shape,initial)); padding: var(--framer-blockquote-text-background-padding,var(--framer-text-background-padding,initial)); }
+.framer-GtFlq.framer-1cg1alp, .framer-GtFlq .framer-1cg1alp { display: block; }
+.framer-GtFlq.framer-lgphbk { cursor: pointer; height: min-content; overflow: var(--overflow-clip-fallback,clip); will-change: var(--framer-will-change-override,transform); flex-flow: row; place-content: center; align-items: center; gap: 10px; width: min-content; padding: 10px 22px; text-decoration: none; display: flex; position: relative; }
+.framer-GtFlq .framer-1lbiru7 { white-space: pre; z-index: 1; flex: 0 0 auto; width: auto; height: auto; position: relative; }
+.framer-GtFlq .framer-7mhpq0 { user-select: none; pointer-events: none; z-index: 0; flex: 0 0 auto; position: absolute; inset: -1px; overflow: hidden; }
+.framer-Gk1Cl .framer-191zyp { background-color: var(--token-00ba2dc6-2741-4574-a329-848b2f365f12,#f5f4f3); height: min-content; overflow: var(--overflow-clip-fallback,clip); z-index: 1; flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 30px; width: 100%; padding: 10px 0px; display: flex; position: relative; }
+.framer-Gk1Cl .framer-odtj64, .framer-Gk1Cl .framer-m19dtt { cursor: ew-resize; height: 300px; overflow: var(--overflow-clip-fallback,clip); flex-flow: row; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 30px; width: 100%; padding: 0px; display: flex; position: relative; }
+.framer-Gk1Cl .framer-1f9twip-container, .framer-Gk1Cl .framer-11lood6-container, .framer-Gk1Cl .framer-4fgaa8-container, .framer-Gk1Cl .framer-17bmrcx-container, .framer-Gk1Cl .framer-1a7i4xv-container, .framer-Gk1Cl .framer-1mu9qcu-container, .framer-Gk1Cl .framer-g619f6-container, .framer-Gk1Cl .framer-1fxikbm-container, .framer-Gk1Cl .framer-1k9kcjz-container, .framer-Gk1Cl .framer-1vp34xl-container, .framer-Gk1Cl .framer-6ki3iv-container, .framer-Gk1Cl .framer-dpsyu5-container { flex: 0 0 auto; width: 390px; height: 100%; position: relative; }
+.framer-Gk1Cl .framer-1xjmyz2 { background: linear-gradient(180deg, var(--token-f62fb2f5-a878-4e78-834a-1c440e845aaf,#eeecea) 0%, var(--token-da23cd3b-a4dc-4ad1-beef-18cb41add713,#fff) 100%); height: 380px; overflow: var(--overflow-clip-fallback,clip); will-change: var(--framer-will-change-override,transform); z-index: 3; border-radius: 50%; flex-flow: row; flex: 0 0 auto; place-content: center; align-items: center; gap: 10px; width: 380px; padding: 10px; display: flex; position: absolute; top: calc(50% - 190px); left: calc(50% - 190px); }
+.framer-Gk1Cl .framer-10np9zy { background: linear-gradient(180deg, var(--token-da23cd3b-a4dc-4ad1-beef-18cb41add713,#fff) 0%, var(--token-b12bd3cf-cdab-46e1-8892-c765c3b96010,#e7e2dd) 100%); box-shadow: 0px 0px .22px .6px var(--token-c9c6355e-dcdc-49ee-b355-bfb8263ac7d7,#0606120d), 0px 2.7px 3px -1.3px var(--token-6cd03859-4229-47cf-bef0-4cbd48bd6abb,#0606122e), 0px 1px 3.5px 1px var(--token-a324cc7d-f888-4153-9863-aa423f4c2389,#0606121a); height: 100%; overflow: var(--overflow-clip-fallback,clip); will-change: var(--framer-will-change-override,transform); border-radius: 50%; flex-flow: row; flex: 1 0 0px; place-content: center; align-items: center; gap: 10px; width: 1px; padding: 2px; display: flex; position: relative; }
+.framer-Gk1Cl .framer-1qb8qyq { background: linear-gradient(180deg, var(--token-00ba2dc6-2741-4574-a329-848b2f365f12,#f5f4f3) 0%, var(--token-da23cd3b-a4dc-4ad1-beef-18cb41add713,#fff) 100%); height: 100%; overflow: var(--overflow-clip-fallback,clip); will-change: var(--framer-will-change-override,transform); border-radius: 50%; flex-flow: column; flex: 1 0 0px; place-content: center; align-items: center; gap: 30px; width: 1px; padding: 60px; display: flex; position: relative; }
+.framer-Gk1Cl .framer-1x0b1d9 { --border-bottom-width: 1px; --border-color: var(--token-b12bd3cf-cdab-46e1-8892-c765c3b96010,#e7e2dd); --border-left-width: 1px; --border-right-width: 1px; --border-style: solid; --border-top-width: 1px; background-color: var(--token-00ba2dc6-2741-4574-a329-848b2f365f12,#f5f4f3); height: 40px; overflow: var(--overflow-clip-fallback,clip); will-change: var(--framer-will-change-override,transform); border-radius: 8px; flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 10px; width: 40px; padding: 0px; display: flex; position: relative; }
+.framer-Gk1Cl .framer-1hsqx0z { height: 16px; overflow: var(--overflow-clip-fallback,clip); will-change: var(--framer-will-change-filter-override,filter); flex: 0 0 auto; width: auto; position: relative; }
+.framer-Gk1Cl .framer-5h2h33, .framer-Gk1Cl .framer-4cggv9, .framer-Gk1Cl .framer-1dr0l4r, .framer-Gk1Cl .framer-y2oy53, .framer-Gk1Cl .framer-1yibtr9, .framer-Gk1Cl .framer-1668cl6, .framer-Gk1Cl .framer-1icv7uv, .framer-Gk1Cl .framer-vvff89 { --framer-link-text-color: #09f; --framer-link-text-decoration: underline; --framer-text-wrap-override: balance; flex: 0 0 auto; width: 100%; height: auto; position: relative; }
+.framer-Gk1Cl .framer-xmdt24-container, .framer-Gk1Cl .framer-13vfl7k-container, .framer-Gk1Cl .framer-1byudym-container, .framer-Gk1Cl .framer-fk8cjr-container, .framer-Gk1Cl .framer-1n626se-container, .framer-Gk1Cl .framer-1dew8z9-container, .framer-Gk1Cl .framer-vk6ug1-container, .framer-Gk1Cl .framer-770eg5-container, .framer-Gk1Cl .framer-28i88u-container, .framer-Gk1Cl .framer-jc8ysu-container, .framer-Gk1Cl .framer-b8sysi-container, .framer-Gk1Cl .framer-1r0g1g1-container, .framer-Gk1Cl .framer-16y2oqb-container, .framer-Gk1Cl .framer-w5e8dm-container, .framer-Gk1Cl .framer-pnc1uf-container { flex: 0 0 auto; width: auto; height: auto; position: relative; }
+.framer-Gk1Cl .framer-gfoj4z { --border-bottom-width: 1px; --border-color: var(--token-da23cd3b-a4dc-4ad1-beef-18cb41add713,#fff); --border-left-width: 1px; --border-right-width: 1px; --border-style: solid; --border-top-width: 1px; user-select: none; background-color: var(--token-f62fb2f5-a878-4e78-834a-1c440e845aaf,#eeecea); box-shadow: inset 0px 0px 6px 0px var(--token-6cd03859-4229-47cf-bef0-4cbd48bd6abb,#0606122e); height: 20px; overflow: var(--overflow-clip-fallback,clip); pointer-events: none; z-index: 3; flex: 0 0 auto; width: 102%; position: absolute; top: 0px; left: -0.999999%; }
+.framer-Gk1Cl .framer-15c9jmo { --border-bottom-width: 1px; --border-color: var(--token-da23cd3b-a4dc-4ad1-beef-18cb41add713,#fff); --border-left-width: 1px; --border-right-width: 1px; --border-style: solid; --border-top-width: 1px; user-select: none; background-color: var(--token-f62fb2f5-a878-4e78-834a-1c440e845aaf,#eeecea); box-shadow: inset 0px 0px 6px 0px var(--token-6cd03859-4229-47cf-bef0-4cbd48bd6abb,#0606122e); height: 20px; overflow: var(--overflow-clip-fallback,clip); pointer-events: none; z-index: 3; flex: 0 0 auto; width: 102%; position: absolute; bottom: 0px; left: -0.999999%; }
+.framer-Gk1Cl .framer-ueul8l { user-select: none; background-color: var(--token-c1118ca2-b68b-4109-a5a7-cda442fe4c0f,#060612); opacity: 0.05; overflow: var(--overflow-clip-fallback,clip); pointer-events: none; z-index: 2; flex: 0 0 auto; position: absolute; inset: -5px; }
+.framer-Gk1Cl .framer-mhfb7h { user-select: none; background: linear-gradient(90deg, var(--token-da23cd3b-a4dc-4ad1-beef-18cb41add713,#fff) 0%, var(--token-2a02c435-ca2c-4517-9b77-10b34e5aadfd,#fff0) 25%, var(--token-2a02c435-ca2c-4517-9b77-10b34e5aadfd,#fff0) 49.9586%, var(--token-2a02c435-ca2c-4517-9b77-10b34e5aadfd,#fff0) 74.7656%, var(--token-da23cd3b-a4dc-4ad1-beef-18cb41add713,#fff) 100%); pointer-events: none; z-index: 1; flex: 0 0 auto; position: absolute; inset: -5px; overflow: visible; }
+.framer-Gk1Cl .framer-14xkh5q { user-select: none; background: linear-gradient(180deg, var(--token-fc02f5f4-1cc4-4288-8b09-5c55022f5a55,#ffffff40) 0%, var(--token-2a02c435-ca2c-4517-9b77-10b34e5aadfd,#fff0) 25%, var(--token-2a02c435-ca2c-4517-9b77-10b34e5aadfd,#fff0) 49.9916%, var(--token-2a02c435-ca2c-4517-9b77-10b34e5aadfd,#fff0) 74.5274%, var(--token-fc02f5f4-1cc4-4288-8b09-5c55022f5a55,#ffffff40) 100%); pointer-events: none; z-index: 1; flex: 0 0 auto; position: absolute; inset: -5px 0px; overflow: visible; }
+.framer-Gk1Cl[data-border="true"]::after, .framer-Gk1Cl [data-border="true"]::after { content: ""; border-width: var(--border-top-width,0) var(--border-right-width,0) var(--border-bottom-width,0) var(--border-left-width,0); border-color: var(--border-color,none); border-style: var(--border-style,none); box-sizing: border-box; border-radius: inherit; corner-shape: inherit; pointer-events: none; width: 100%; height: 100%; position: absolute; top: 0px; left: 0px; }
+.framer-cfoIX.framer-g3w97t { height: 400px; overflow: var(--overflow-clip-fallback,clip); will-change: var(--framer-will-change-override,transform); flex-flow: column; place-content: center flex-start; align-items: center; gap: 60px; width: 520px; padding: 20px; display: flex; position: relative; }
+.framer-cfoIX .framer-guu2mn { user-select: none; height: 1px; overflow: var(--overflow-clip-fallback,clip); pointer-events: none; will-change: var(--framer-will-change-override,transform); flex: 1 0 0px; gap: 60px; width: 100%; position: relative; }
+.framer-mPrjr .framer-styles-preset-zri3bx:not(.rich-text-wrapper), .framer-mPrjr .framer-styles-preset-zri3bx.rich-text-wrapper h4 { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 36px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: -.03em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 40px; --framer-text-alignment: start; --framer-text-color: var(--token-c1118ca2-b68b-4109-a5a7-cda442fe4c0f,#060612); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+.framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+
+@supports not (color:color(display-p3 1 1 1)) {
+  p.framer-text, div.framer-text, h1.framer-text, h2.framer-text, h3.framer-text, h4.framer-text, h5.framer-text, h6.framer-text, li.framer-text, ol.framer-text, ul.framer-text, span.framer-text:not([data-text-fill]) { color: var(--framer-blockquote-text-color-rgb,var(--framer-blockquote-text-color,var(--framer-text-color-rgb,var(--framer-text-color,#000)))); -webkit-text-stroke-color: var(--framer-text-stroke-color-rgb,var(--framer-text-stroke-color,initial)); }
+}
+
+@supports (background:-webkit-named-image(i)) and (not (contain-intrinsic-size:inherit)) {
+  div.framer-text, p.framer-text, h1.framer-text, h2.framer-text, h3.framer-text, h4.framer-text, h5.framer-text, h6.framer-text, ol.framer-text, ul.framer-text, li.framer-text, blockquote.framer-text, .framer-text.framer-image { display: var(--text-truncation-display-inline-for-safari-16,revert); }
+  div.framer-text::after, p.framer-text::after, h1.framer-text::after, h2.framer-text::after, h3.framer-text::after, h4.framer-text::after, h5.framer-text::after, h6.framer-text::after, ol.framer-text::after, ul.framer-text::after, li.framer-text::after, blockquote.framer-text::after, .framer-text.framer-image::after { content: var(--text-truncation-line-break-for-safari-16); white-space: pre; }
+}
+
+@media (max-width: 1199px) and (min-width: 810px) {
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-mPrjr .framer-styles-preset-zri3bx:not(.rich-text-wrapper), .framer-mPrjr .framer-styles-preset-zri3bx.rich-text-wrapper h4 { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 32px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: -.03em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 40px; --framer-text-alignment: start; --framer-text-color: var(--token-c1118ca2-b68b-4109-a5a7-cda442fe4c0f,#060612); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-mPrjr .framer-styles-preset-zri3bx:not(.rich-text-wrapper), .framer-mPrjr .framer-styles-preset-zri3bx.rich-text-wrapper h4 { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 32px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: -.03em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 40px; --framer-text-alignment: start; --framer-text-color: var(--token-c1118ca2-b68b-4109-a5a7-cda442fe4c0f,#060612); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-mPrjr .framer-styles-preset-zri3bx:not(.rich-text-wrapper), .framer-mPrjr .framer-styles-preset-zri3bx.rich-text-wrapper h4 { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 32px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: -.03em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 40px; --framer-text-alignment: start; --framer-text-color: var(--token-c1118ca2-b68b-4109-a5a7-cda442fe4c0f,#060612); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-mPrjr .framer-styles-preset-zri3bx:not(.rich-text-wrapper), .framer-mPrjr .framer-styles-preset-zri3bx.rich-text-wrapper h4 { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 32px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: -.03em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 40px; --framer-text-alignment: start; --framer-text-color: var(--token-c1118ca2-b68b-4109-a5a7-cda442fe4c0f,#060612); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+}
+
+@media (max-width: 809px) and (min-width: 0) {
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-mPrjr .framer-styles-preset-zri3bx:not(.rich-text-wrapper), .framer-mPrjr .framer-styles-preset-zri3bx.rich-text-wrapper h4 { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 28px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: -.03em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 40px; --framer-text-alignment: start; --framer-text-color: var(--token-c1118ca2-b68b-4109-a5a7-cda442fe4c0f,#060612); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-mPrjr .framer-styles-preset-zri3bx:not(.rich-text-wrapper), .framer-mPrjr .framer-styles-preset-zri3bx.rich-text-wrapper h4 { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 28px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: -.03em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 40px; --framer-text-alignment: start; --framer-text-color: var(--token-c1118ca2-b68b-4109-a5a7-cda442fe4c0f,#060612); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-mPrjr .framer-styles-preset-zri3bx:not(.rich-text-wrapper), .framer-mPrjr .framer-styles-preset-zri3bx.rich-text-wrapper h4 { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 28px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: -.03em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 40px; --framer-text-alignment: start; --framer-text-color: var(--token-c1118ca2-b68b-4109-a5a7-cda442fe4c0f,#060612); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-mPrjr .framer-styles-preset-zri3bx:not(.rich-text-wrapper), .framer-mPrjr .framer-styles-preset-zri3bx.rich-text-wrapper h4 { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 28px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: -.03em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 40px; --framer-text-alignment: start; --framer-text-color: var(--token-c1118ca2-b68b-4109-a5a7-cda442fe4c0f,#060612); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-do2mB .framer-styles-preset-1v7caeb:not(.rich-text-wrapper), .framer-do2mB .framer-styles-preset-1v7caeb.rich-text-wrapper p { --framer-font-family: "Geist", "Geist Placeholder", sans-serif; --framer-font-family-bold: "Geist", "Geist Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv09" on, "cv03" on, "cv04" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-letter-spacing: .0025em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 10px; --framer-text-alignment: start; --framer-text-color: var(--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf,#69686e); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+}
+
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  .framer-Gk1Cl .framer-191zyp, .framer-Gk1Cl .framer-odtj64, .framer-Gk1Cl .framer-m19dtt, .framer-Gk1Cl .framer-1sqgn6f { gap: 20px; }
+}
+
+@media (max-width: 809.98px) {
+  .framer-Gk1Cl .framer-191zyp { gap: 16px; padding: 36px 20px; overflow: visible; }
+  .framer-Gk1Cl .framer-odtj64, .framer-Gk1Cl .framer-m19dtt { align-content: unset; align-items: unset; grid-template-rows: repeat(2, min-content); grid-template-columns: repeat(3, minmax(50px, 1fr)); grid-auto-rows: min-content; justify-content: center; gap: 16px; height: min-content; display: grid; }
+  .framer-Gk1Cl .framer-1f9twip-container, .framer-Gk1Cl .framer-11lood6-container, .framer-Gk1Cl .framer-4fgaa8-container, .framer-Gk1Cl .framer-17bmrcx-container, .framer-Gk1Cl .framer-1a7i4xv-container, .framer-Gk1Cl .framer-1mu9qcu-container, .framer-Gk1Cl .framer-g619f6-container, .framer-Gk1Cl .framer-1fxikbm-container, .framer-Gk1Cl .framer-1k9kcjz-container, .framer-Gk1Cl .framer-1vp34xl-container, .framer-Gk1Cl .framer-6ki3iv-container, .framer-Gk1Cl .framer-dpsyu5-container { place-self: start; width: 100%; height: auto; }
+  .framer-Gk1Cl .framer-1xjmyz2 { height: min-content; left: unset; top: unset; z-index: 4; border-radius: 20px; width: 100%; padding: 6px; position: relative; }
+  .framer-Gk1Cl .framer-10np9zy { border-radius: 14px; height: min-content; }
+  .framer-Gk1Cl .framer-1qb8qyq { border-radius: 12px; gap: 16px; height: min-content; padding: 16px; }
+  .framer-Gk1Cl .framer-gfoj4z, .framer-Gk1Cl .framer-15c9jmo { height: 16px; }
+}
+```
+
+## @font-face used
+```css
+@font-face { font-family: Geist; src: url("https://fonts.gstatic.com/s/geist/v4/gyBhhwUxId8gMGYQMKR3pzfaWI_RQuQ4mJPby1QNtA.woff2"); font-display: swap; font-style: normal; font-weight: 600; }
+
+@font-face { font-family: Geist; src: url("https://fonts.gstatic.com/s/geist/v4/gyBhhwUxId8gMGYQMKR3pzfaWI_RruM4mJPby1QNtA.woff2"); font-display: swap; font-style: normal; font-weight: 500; }
+
+@font-face { font-family: Geist; src: url("https://fonts.gstatic.com/s/geist/v4/gyBhhwUxId8gMGYQMKR3pzfaWI_Re-Q4mJPby1QNtA.woff2"); font-display: swap; font-style: normal; font-weight: 700; }
+
+@font-face { font-family: Geist; src: url("https://fonts.gstatic.com/s/geist/v4/gyBhhwUxId8gMGYQMKR3pzfaWI_RnOM4mJPby1QNtA.woff2"); font-display: swap; font-style: normal; font-weight: 400; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/5vvr9Vy74if2I6bQbJvbw7SY1pQ.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+460-52F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/EOr0mi4hNtlgWNn9if640EZzXCo.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/Y9k9QrlZAqio88Klkmbd8VoMQc.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+1F00-1FFF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/OYrD2tBIBPvoJXiIHnLoOXnY9M.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+370-3FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/JeYwfuaPfZHQhEG8U5gtPDZ7WQ.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+100-24F, U+259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/b6Y37FthZeALduNqHicBT6FutY.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/DpPBYI0sL4fYLgAkX8KXOPVt7c.woff2"); font-display: swap; font-style: normal; font-weight: 700; unicode-range: U+460-52F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/4RAEQdEOrcnDkhHiiCbJOw92Lk.woff2"); font-display: swap; font-style: normal; font-weight: 700; unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/1K3W8DizY3v4emK8Mb08YHxTbs.woff2"); font-display: swap; font-style: normal; font-weight: 700; unicode-range: U+1F00-1FFF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/tUSCtfYVM1I1IchuyCwz9gDdQ.woff2"); font-display: swap; font-style: normal; font-weight: 700; unicode-range: U+370-3FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/VgYFWiwsAC5OYxAycRXXvhze58.woff2"); font-display: swap; font-style: normal; font-weight: 700; unicode-range: U+100-24F, U+259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/syRNPWzAMIrcJ3wIlPIP43KjQs.woff2"); font-display: swap; font-style: normal; font-weight: 700; unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/GIryZETIX4IFypco5pYZONKhJIo.woff2"); font-display: swap; font-style: normal; font-weight: 700; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/H89BbHkbHDzlxZzxi8uPzTsp90.woff2"); font-display: swap; font-style: italic; font-weight: 700; unicode-range: U+460-52F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/u6gJwDuwB143kpNK1T1MDKDWkMc.woff2"); font-display: swap; font-style: italic; font-weight: 700; unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/43sJ6MfOPh1LCJt46OvyDuSbA6o.woff2"); font-display: swap; font-style: italic; font-weight: 700; unicode-range: U+1F00-1FFF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/wccHG0r4gBDAIRhfHiOlq6oEkqw.woff2"); font-display: swap; font-style: italic; font-weight: 700; unicode-range: U+370-3FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/WZ367JPwf9bRW6LdTHN8rXgSjw.woff2"); font-display: swap; font-style: italic; font-weight: 700; unicode-range: U+100-24F, U+259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/ia3uin3hQWqDrVloC1zEtYHWw.woff2"); font-display: swap; font-style: italic; font-weight: 700; unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/2A4Xx7CngadFGlVV4xrO06OBHY.woff2"); font-display: swap; font-style: italic; font-weight: 700; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/CfMzU8w2e7tHgF4T4rATMPuWosA.woff2"); font-display: swap; font-style: italic; font-weight: 400; unicode-range: U+460-52F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/867QObYax8ANsfX4TGEVU9YiCM.woff2"); font-display: swap; font-style: italic; font-weight: 400; unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/Oyn2ZbENFdnW7mt2Lzjk1h9Zb9k.woff2"); font-display: swap; font-style: italic; font-weight: 400; unicode-range: U+1F00-1FFF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/cdAe8hgZ1cMyLu9g005pAW3xMo.woff2"); font-display: swap; font-style: italic; font-weight: 400; unicode-range: U+370-3FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/DOfvtmE1UplCq161m6Hj8CSQYg.woff2"); font-display: swap; font-style: italic; font-weight: 400; unicode-range: U+100-24F, U+259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/pKRFNWFoZl77qYCAIp84lN1h944.woff2"); font-display: swap; font-style: italic; font-weight: 400; unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/tKtBcDnBMevsEEJKdNGhhkLzYo.woff2"); font-display: swap; font-style: italic; font-weight: 400; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/mkY5Sgyq51ik0AMrSBwhm9DJg.woff2"); font-style: normal; font-weight: 900; unicode-range: U+460-52F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/X5hj6qzcHUYv7h1390c8Rhm6550.woff2"); font-style: normal; font-weight: 900; unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/gQhNpS3tN86g8RcVKYUUaKt2oMQ.woff2"); font-style: normal; font-weight: 900; unicode-range: U+1F00-1FFF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/cugnVhSraaRyANCaUtI5FV17wk.woff2"); font-style: normal; font-weight: 900; unicode-range: U+370-3FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/5HcVoGak8k5agFJSaKa4floXVu0.woff2"); font-style: normal; font-weight: 900; unicode-range: U+100-24F, U+259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/rZ5DdENNqIdFTIyQQiP5isO7M.woff2"); font-style: normal; font-weight: 900; unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/P2Bw01CtL0b9wqygO0sSVogWbo.woff2"); font-style: normal; font-weight: 900; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/05KsVHGDmqXSBXM4yRZ65P8i0s.woff2"); font-style: italic; font-weight: 900; unicode-range: U+460-52F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/ky8ovPukK4dJ1Pxq74qGhOqCYI.woff2"); font-style: italic; font-weight: 900; unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/vvNSqIj42qeQ2bvCRBIWKHscrc.woff2"); font-style: italic; font-weight: 900; unicode-range: U+1F00-1FFF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/3ZmXbBKToJifDV9gwcifVd1tEY.woff2"); font-style: italic; font-weight: 900; unicode-range: U+370-3FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/FNfhX3dt4ChuLJq2PwdlxHO7PU.woff2"); font-style: italic; font-weight: 900; unicode-range: U+100-24F, U+259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/gcnfba68tfm7qAyrWRCf9r34jg.woff2"); font-style: italic; font-weight: 900; unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/efTfQcBJ53kM2pB1hezSZ3RDUFs.woff2"); font-style: italic; font-weight: 900; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: "Geist Placeholder"; src: local("Arial"); ascent-override: 94.56%; descent-override: 27.76%; line-gap-override: 0%; size-adjust: 106.28%; }
+
+@font-face { font-family: "Inter Placeholder"; src: local("Arial"); ascent-override: 89.79%; descent-override: 22.36%; line-gap-override: 0%; size-adjust: 107.89%; }
+```
+
+## Computed styles of the root element (reference)
+```css
+align-content: center;
+align-items: center;
+background-color: rgb(245, 244, 243);
+bottom: 0px;
+box-sizing: border-box;
+column-gap: 30px;
+display: flex;
+flex-direction: column;
+flex-shrink: 0;
+font-family: sans-serif;
+font-size: 12px;
+height: 650px;
+justify-content: center;
+left: 0px;
+min-block-size: auto;
+min-height: auto;
+min-inline-size: auto;
+min-width: auto;
+overflow-block: clip;
+overflow-inline: clip;
+overflow-x: clip;
+overflow-y: clip;
+padding-bottom: 10px;
+padding-top: 10px;
+position: relative;
+right: 0px;
+row-gap: 30px;
+top: 0px;
+width: 1520.8px;
+z-index: 1;
+--framer-will-change-filter-override: none;
+--token-6cd03859-4229-47cf-bef0-4cbd48bd6abb: #0606122e;
+--token-e1973170-9693-4dc5-8a54-6d2d608b1f31: #ff632126;
+--token-a9e7605e-42b7-40f1-8350-a918b77c9dd3: #f06231;
+--token-15ae84bb-4467-4b46-b81a-1066ec15c4cf: #69686e;
+--token-61c593b5-fbbf-4251-b52f-d9975880aab7: #f4f2f0;
+--token-fc02f5f4-1cc4-4288-8b09-5c55022f5a55: #ffffff40;
+--token-da23cd3b-a4dc-4ad1-beef-18cb41add713: #fff;
+--framer-will-change-override: none;
+--token-ac454822-5910-4c43-b1d8-106e2f5ba0b9: #0606124d;
+--_number-flow-d-opacity: 0;
+--token-c1118ca2-b68b-4109-a5a7-cda442fe4c0f: #060612;
+--_number-flow-d: 0;
+--_number-flow-dx: 0px;
+--token-6d2715cb-eb0d-4276-9a9e-939c8cf7784f: #ffffff14;
+--token-ef17e388-5b7c-44d4-a205-a94c63dd0994: #4a4a4a;
+--token-2c1ead50-aea2-4342-a677-daf6993fbe62: #f59153;
+--token-2a02c435-ca2c-4517-9b77-10b34e5aadfd: #fff0;
+--one-if-corner-shape-supported: 1;
+--token-93c5d570-78d2-42c6-9011-79a9d4f52627: #faf9f8;
+--token-b12bd3cf-cdab-46e1-8892-c765c3b96010: #e7e2dd;
+--token-0ac79161-3e62-4c56-9251-a6a7b0ea22d3: #ff6321;
+--token-c9c6355e-dcdc-49ee-b355-bfb8263ac7d7: #0606120d;
+--token-f62fb2f5-a878-4e78-834a-1c440e845aaf: #eeecea;
+--token-a324cc7d-f888-4153-9863-aa423f4c2389: #0606121a;
+--token-b0f40086-12ca-42ad-831e-fd1777a51500: #cf4e17;
+--token-00ba2dc6-2741-4574-a329-848b2f365f12: #f5f4f3;
+--_number-flow-d-width: 0;
+--token-a3c26365-ca55-41ce-97d6-aef08c2f1e17: #7aebdd;
+--token-68dbd3a1-22a2-4dc1-b2c8-06e2f72cdfc1: #06061280;
+--framer-aspect-ratio-supported: auto;
+--token-28155181-cca2-4459-bdbd-25146d8bf8ff: #ffffff1f;
+```
+
+## Fonts
+Font stacks in use: sans-serif
+
+
+## Assets
+Images:
+- https://framerusercontent.com/images/Gw2uTivgvCkhc4dSxTHmfxTLyYU.jpg?width=480&height=360
+- https://framerusercontent.com/images/fJQsSGm9Rt8RkpsNK8d1FBJcY.jpg?width=480&height=360
+- https://framerusercontent.com/images/aieJgC3Sca5Mj4E4ajeQWSbf1I.jpg?width=480&height=360
+- https://framerusercontent.com/images/9or4YMXHYNQfo9LdQO9M7HUrB8.jpg?width=480&height=360
+- https://framerusercontent.com/images/tvF7vxDX0bQ55up1RnjVopQfQU.jpg?width=480&height=360
+- https://framerusercontent.com/images/ZZWJYuFdl6TIAqeEe4wguHLjc0.jpg?width=480&height=360
+- https://framerusercontent.com/images/y78HqOmrFs5Wnmgs6XMaXrEts4.jpg?width=480&height=360
+- https://framerusercontent.com/images/VJNWBeLoIV2o2VLFqAYQN34EDlE.jpg?width=480&height=360
+- https://framerusercontent.com/images/SXMgS6j1Qi0EmlOeIcQBiZ1xP0.jpg?width=480&height=360
+- https://framerusercontent.com/images/54rgdyHlT5jTLB1jlx1W7jdkRbE.jpg?width=480&height=360
+- https://framerusercontent.com/images/sROpSj0sRvaraaYJcrRCNYwA.jpg?width=480&height=360
+- https://framerusercontent.com/images/lNE1sUbqwHFCb5UOH9OnWTyekyE.jpg?width=480&height=360
+- https://framerusercontent.com/images/Gdc9PSoiPNKVtE8XWe94GnLP0.svg?width=24&height=16
+

@@ -1,0 +1,81 @@
+# Ripeyield
+
+> Fixed-price contractor websites, Google Ads landing pages, sales funnels, custom web apps, and missed-call text-back automation for US home service businesses. Operated remotely by Joel Oris.
+
+## Core Facts
+- Business name: Ripeyield
+- Owner: Joel Oris
+- Location: Remote (serving US home service businesses)
+- Email: me@ripeyield.com
+- WhatsApp: Coming soon
+- Currency: USD
+- Payment terms: 50% upfront and 50% before launch; web apps paid by milestone. Ad spend, call and text usage, and software subscriptions are billed directly to the client.
+- Ownership: Clients own their finished website, domain, software accounts, customer lists, and workflows.
+
+## Services & Fixed-Price Tiers (USD)
+
+- [Web Design & Development](https://ripeyield.com/services/web-design-development): Mobile-first contractor websites built for phone calls, local SEO, and online booking.
+  - Starter: $2,500 (2 weeks): Up to 5 pages, mobile design, contact form, basic local SEO.
+  - Growth: $4,500 (3-4 weeks): Up to 10 pages, copywriting, online booking, CRM connection, blog.
+  - Pro: $7,500 (5-6 weeks): Up to 20 pages, service-area pages, online payments, instant quote callback.
+
+- [Landing Page Design](https://ripeyield.com/services/landing-page-design): Focused single-offer pages for Google Ads, seasonal promos, and estimate requests.
+  - Starter: $800 (3-5 days): One page, lead capture form, conversion tracking.
+  - Growth: $1,400 (5-7 days): Offer copywriting, booking calendar, instant text reply.
+  - Pro: $2,500 (1-2 weeks): A/B test version, CRM follow-up, call tracking.
+
+- [Sales Funnel Development](https://ripeyield.com/services/sales-funnel-development): Connected opt-in, thank-you, booking, and email/text follow-up flows.
+  - Starter: $2,000 (1 week): Opt-in and thank-you pages, CRM lead capture.
+  - Growth: $3,800 (2 weeks): Online booking step, email and text follow-up sequences.
+  - Pro: $6,000 (3-4 weeks): Upsell offer, online payments, lead reactivation, reporting.
+
+- [Web App Development](https://ripeyield.com/services/web-app-development): Custom software for home service crews, paid by milestone.
+  - Starter: $6,500 (3-4 weeks): Core setup plus one solution such as missed-call text-back or quote callback.
+  - Growth: $12,000 (5-8 weeks): AI after-hours call assistant, online booking, CRM and lead pipeline.
+  - Pro: $20,000+ (9-14 weeks): Custom multi-user portal, estimates/invoices/text-to-pay, reporting dashboards.
+
+- [Automation Workflows](https://ripeyield.com/services/automation-workflows): Behind-the-scenes automations connected to tools clients already use.
+  - Starter: $1,000 (3-5 days): 1-2 workflows (e.g., appointment reminders, review requests).
+  - Growth: $2,500 (1-2 weeks): Up to 5 workflows including missed-call text-back and CRM pipeline updates.
+  - Pro: $5,000 (2-4 weeks): Up to 10 workflows including AI chat replies and customer reactivation.
+
+## 9 Web App Solutions for Home Service Businesses
+1. After-hours AI call assistant: Answers calls after 5 PM and on weekends, qualifies the job, and books it.
+2. Instant quote callback: Calls new web form leads back within a minute.
+3. Missed-call text-back: Texts callers back automatically when the crew is on a job.
+4. AI chat and text replies: Answers common service, pricing-range, and service-area questions 24/7.
+5. Booking and reminders: Lets homeowners book open slots with automatic reminders to reduce no-shows.
+6. CRM and lead pipeline: Keeps calls, texts, estimates, and follow-ups in one board.
+7. Review requests: Texts happy customers automatically after a finished job.
+8. Estimates, invoices and text-to-pay: Sends clean estimates and pay-by-text links.
+9. Customer reactivation: Reaches out to past customers for seasonal tune-ups and repeat jobs.
+
+## Common Questions
+- **How much do services cost?** Web Design & Development ($2,500 / $4,500 / $7,500), Landing Page Design ($800 / $1,400 / $2,500), Sales Funnel Development ($2,000 / $3,800 / $6,000), Web App Development ($6,500 / $12,000 / $20,000+), and Automation Workflows ($1,000 / $2,500 / $5,000), plus an itemized custom quote builder.
+- **How long do projects take?** Landing pages: 3 days to 2 weeks. Automations: 3 days to 4 weeks. Sales funnels: 1 to 4 weeks. Websites: 2 to 6 weeks. Web apps: 3 to 14 weeks.
+- **Do Growth and Pro include earlier tiers?** Yes. Growth includes everything in Starter plus its upgrades, and Pro includes everything in Growth plus its upgrades.
+- **Who owns the accounts and leads?** The client owns every domain, site, account, lead list, and workflow.
+- **How to get in touch?** Email me@ripeyield.com or use the contact page.
+
+## Key Pages
+- [Home](https://ripeyield.com/)
+- [Contact](https://ripeyield.com/contact)
+- [Blog & Guides](https://ripeyield.com/blog)
+- [Privacy Policy](https://ripeyield.com/privacy)
+- [Terms of Service](https://ripeyield.com/terms)
+- [XML Sitemap](https://ripeyield.com/sitemap.xml)
+
+## Guides
+- [Why missed calls quietly cost home service crews booked jobs](https://ripeyield.com/blog/why-missed-calls-cost-home-service-jobs)
+- [What a local home service homepage actually needs above the fold](https://ripeyield.com/blog/what-every-home-service-homepage-needs)
+- [Why paid ad clicks belong on a single-offer landing page](https://ripeyield.com/blog/stop-sending-ad-clicks-to-your-homepage)
+- [Four simple automations that cut evening paperwork for small crews](https://ripeyield.com/blog/five-automations-that-save-hours-of-admin)
+
+## Demo Projects (Sample Concepts Only)
+Note: Demo projects illustrate layout and flow. No client results or performance claims are represented.
+- [ClearLine Heating & Cooling](https://ripeyield.com/projects/demo-hvac-service-website)
+- [RidgeTop Roofing Estimate Page](https://ripeyield.com/projects/demo-roofing-quote-landing-page)
+- [Oakridge Plumbing Booking Funnel](https://ripeyield.com/projects/demo-plumbing-booking-funnel)
+- [FieldDesk Call & Lead Hub](https://ripeyield.com/projects/demo-electrical-call-assistant-app)
+- [MeadowBrook Lawn & Landscape](https://ripeyield.com/projects/demo-lawn-care-service-site)
+- [ServiceCrew Follow-Up Flow](https://ripeyield.com/projects/demo-missed-call-automation-pack)

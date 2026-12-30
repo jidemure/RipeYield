@@ -1,0 +1,702 @@
+# Replicate this UI component
+
+Source page: https://web-designer-template.framer.website/
+Component: <footer class="framer-1x0cr8z"> — rendered size 1521×1120px at a 1536px-wide viewport
+
+## Instructions for the coding agent
+Recreate this component as faithfully as possible in my project (use my existing framework / styling approach, e.g. React + Tailwind if that's what I use). Match layout, spacing, typography, colors, borders, shadows, hover/focus states, transitions and responsive behavior. Swap the sample text/images for placeholders unless told otherwise.
+
+## HTML
+```html
+<footer class="framer-1x0cr8z" data-framer-name="Footer Wrap">
+  <div class="framer-758q1g" data-framer-name="Container" bis_skin_checked="1">
+    <div class="framer-43fcqm" data-border="true" data-framer-name="Footer Close" bis_skin_checked="1">
+      <div class="framer-1p6tcnh hidden-vzch7n" data-framer-name="Close Note" bis_skin_checked="1" style="transform: rotate(6deg);">
+        <div class="framer-m2rs9e" data-framer-name="Note Text" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none;">
+          <p class="framer-text framer-styles-preset-xn5z4d" data-styles-preset="PcAkvvBHx" dir="auto">we reply within 4 hours</p>
+        </div>
+      </div>
+      <div class="framer-1bzkjyr-container" data-code-component-plugin-id="api" data-framer-name="Big Word" name="Big Word" bis_skin_checked="1">
+        <div bis_skin_checked="1" style="width: 100%;">
+          <h2 aria-label="let’s talk" style="margin: 0px; font-family: &quot;General Sans&quot;, sans-serif; font-weight: 500; font-size: 260px; line-height: 0.86; letter-spacing: -0.06em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); text-align: center; white-space: nowrap; padding-bottom: 0.08em;">
+            <span aria-hidden="true" style="display: inline-block; clip-path: inset(-0.3em -0.35em 0px); vertical-align: top; padding-bottom: 0.1em; margin-bottom: -0.1em;">
+              <span style="display: inline-block; white-space: pre; transform: translateY(0px); transition: none;">l</span>
+            </span>
+            <span aria-hidden="true" style="display: inline-block; clip-path: inset(-0.3em -0.35em 0px); vertical-align: top; padding-bottom: 0.1em; margin-bottom: -0.1em;">
+              <span style="display: inline-block; white-space: pre; transform: translateY(0px); transition: none;">e</span>
+            </span>
+            <span aria-hidden="true" style="display: inline-block; clip-path: inset(-0.3em -0.35em 0px); vertical-align: top; padding-bottom: 0.1em; margin-bottom: -0.1em;">
+              <span style="display: inline-block; white-space: pre; transform: translateY(0px); transition: none;">t</span>
+            </span>
+            <span aria-hidden="true" style="display: inline-block; clip-path: inset(-0.3em -0.35em 0px); vertical-align: top; padding-bottom: 0.1em; margin-bottom: -0.1em;">
+              <span style="display: inline-block; white-space: pre; transform: translateY(0px); transition: none;">’</span>
+            </span>
+            <span aria-hidden="true" style="display: inline-block; clip-path: inset(-0.3em -0.35em 0px); vertical-align: top; padding-bottom: 0.1em; margin-bottom: -0.1em;">
+              <span style="display: inline-block; white-space: pre; transform: translateY(0px); transition: none;">s</span>
+            </span>
+            <span aria-hidden="true" style="display: inline-block; clip-path: inset(-0.3em -0.35em 0px); vertical-align: top; padding-bottom: 0.1em; margin-bottom: -0.1em;">
+              <span style="display: inline-block; white-space: pre; transform: translateY(0px); transition: none;"></span>
+            </span>
+            <span aria-hidden="true" style="display: inline-block; clip-path: inset(-0.3em -0.35em 0px); vertical-align: top; padding-bottom: 0.1em; margin-bottom: -0.1em;">
+              <span style="display: inline-block; white-space: pre; transform: translateY(0px); transition: none;">t</span>
+            </span>
+            <span aria-hidden="true" style="display: inline-block; clip-path: inset(-0.3em -0.35em 0px); vertical-align: top; padding-bottom: 0.1em; margin-bottom: -0.1em;">
+              <span style="display: inline-block; white-space: pre; transform: translateY(0px); transition: none;">a</span>
+            </span>
+            <span aria-hidden="true" style="display: inline-block; clip-path: inset(-0.3em -0.35em 0px); vertical-align: top; padding-bottom: 0.1em; margin-bottom: -0.1em;">
+              <span style="display: inline-block; white-space: pre; transform: translateY(0px); transition: none;">l</span>
+            </span>
+            <span aria-hidden="true" style="display: inline-block; clip-path: inset(-0.3em -0.35em 0px); vertical-align: top; padding-bottom: 0.1em; margin-bottom: -0.1em;">
+              <span style="display: inline-block; white-space: pre; transform: translateY(0px); transition: none;">k</span>
+            </span>
+          </h2>
+        </div>
+      </div>
+      <div class="framer-15eqlpy" data-framer-name="Gap" bis_skin_checked="1"></div>
+      <div class="framer-ckcmyn" data-framer-name="Close Line" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none;">
+        <p class="framer-text framer-styles-preset-dijvbt" data-styles-preset="vmmkBPQC6" dir="auto" style="--framer-text-alignment: center;">Tell us about your business on a free 20-minute call.</p>
+      </div>
+      <div class="framer-cbweim" data-framer-name="Gap" bis_skin_checked="1"></div>
+      <div class="framer-mgayyi-container" data-framer-name="Close Button" name="Close Button" bis_skin_checked="1">
+        <a name="Close Button" class="framer-EOZkx framer-vaUPW framer-1d7hn51 framer-v-1d7hn51 framer-1qgncov" data-framer-name="Primary" href="https://web-designer-template.framer.website/contact" style="--border-bottom-width: 0px; --border-color: rgba(0, 0, 0, 0); --border-left-width: 0px; --border-right-width: 0px; --border-style: solid; --border-top-width: 0px; background-color: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); border-radius: 10px; opacity: 1;">
+          <div class="framer-it4rew" data-framer-name="Sweep" bis_skin_checked="1" style="background-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); border-radius: 999px; opacity: 1;"></div>
+          <div class="framer-111kfzu" data-border="true" data-framer-name="Halo" bis_skin_checked="1" style="--border-bottom-width: 2px; --border-color: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); --border-left-width: 2px; --border-right-width: 2px; --border-style: solid; --border-top-width: 2px; border-radius: 14px; opacity: 0;"></div>
+          <div class="framer-wy4vlz" data-framer-name="Label Clip" bis_skin_checked="1" style="opacity: 1;">
+            <div aria-hidden="true" class="framer-t6kr7h" data-framer-name="Sizer" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="--extracted-r6o4lv: var(--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458); opacity: 0; transform: none;">
+              <p class="framer-text framer-styles-preset-cv73fe" data-styles-preset="O0speewk4" dir="auto" style="--framer-text-color: var(--extracted-r6o4lv, var(--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458));">Book a free call</p>
+            </div>
+            <div class="framer-mxsczg" data-framer-name="Label" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="--extracted-r6o4lv: var(--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458); transform: none; opacity: 1;">
+              <p class="framer-text framer-styles-preset-cv73fe" data-styles-preset="O0speewk4" dir="auto" style="--framer-text-alignment: start; --framer-text-color: var(--extracted-r6o4lv, var(--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458));">Book a free call</p>
+            </div>
+            <div aria-hidden="true" class="framer-1mvchhm" data-framer-name="Label Hover" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="--extracted-r6o4lv: var(--token-6264d4f3-d061-4025-a155-52f4aad9a04d); transform: none; opacity: 1;">
+              <p class="framer-text framer-styles-preset-cv73fe" data-styles-preset="O0speewk4" dir="auto" style="--framer-text-color: var(--extracted-r6o4lv, var(--token-6264d4f3-d061-4025-a155-52f4aad9a04d));">Book a free call</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+    <div class="framer-avewho" data-framer-name="Gap" bis_skin_checked="1"></div>
+    <div class="framer-1szcpc6" data-framer-name="Footer Top" bis_skin_checked="1">
+      <div class="framer-1th0ca8" data-framer-name="Footer Brand" bis_skin_checked="1">
+        <a aria-label="Hatch home" class="framer-886xry framer-1yznx8a" data-framer-name="Footer Logo" href="https://web-designer-template.framer.website/" data-framer-page-link-current="true">
+          <div class="framer-1ao59t8" data-framer-name="Mark" bis_skin_checked="1"></div>
+          <div class="framer-3upbiu" data-framer-name="Wordmark" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none;">
+            <p class="framer-text framer-styles-preset-77jf6b" data-styles-preset="LnLc0bNn3" dir="auto">Hatch</p>
+          </div>
+        </a>
+        <div class="framer-xtx8de" data-framer-name="Footer Line" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none;">
+          <p class="framer-text framer-styles-preset-10jw4ek" data-styles-preset="OeWli1AI4" dir="auto">A small Austin studio that designs and builds fast Framer websites for growing businesses.</p>
+        </div>
+        <div class="framer-1yvsob7" data-framer-name="News Title" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none;">
+          <h2 class="framer-text framer-styles-preset-1jnmo3n" data-styles-preset="fIp0roDut" dir="auto" style="--framer-text-alignment: start;">Website tips, once a month</h2>
+        </div>
+        <form class="framer-1hg9g2g" data-framer-name="Newsletter Form" method="post" data-framer-form="" data-framer-form-hydrated="">
+          <div class="framer-form-text-input framer-form-input-wrapper framer-1px0ytb" bis_skin_checked="1">
+            <input type="email" required="" name="Email" placeholder="Your email" class="framer-form-input framer-form-input-empty" value="">
+            <div data-lastpass-icon-root="" bis_skin_checked="1" style="position: relative !important; height: 0px !important; width: 0px !important; display: initial !important; float: left !important;"></div>
+          </div>
+          <div class="framer-1wx8ra1-container" data-framer-name="News Submit" name="News Submit" bis_skin_checked="1">
+            <button name="News Submit" type="submit" class="framer-SqpYp framer-vaUPW framer-1q8gz3z framer-v-1q8gz3z" data-framer-name="Default" data-reset="button" style="background-color: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); height: 100%; width: 100%; border-radius: 10px; opacity: 1;">
+              <div class="framer-luoau" data-framer-name="Sweep" bis_skin_checked="1" style="background-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); border-radius: 999px; opacity: 1;"></div>
+              <div class="framer-ww67yt" data-framer-name="Label" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="--extracted-r6o4lv: var(--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458); transform: none; opacity: 1;">
+                <p class="framer-text framer-styles-preset-cv73fe" data-styles-preset="O0speewk4" dir="auto" style="--framer-text-color: var(--extracted-r6o4lv, var(--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458));">Subscribe</p>
+              </div>
+            </button>
+          </div>
+          <input type="text" name="website" tabindex="-1" autocomplete="one-time-code" aria-hidden="true" data-1p-ignore="true" data-lpignore="true" data-form-type="other" data-bwignore="true" value="" style="position: absolute; transform: scale(0);">
+          <input type="text" name="company" tabindex="-1" autocomplete="one-time-code" aria-hidden="true" data-1p-ignore="true" data-lpignore="true" data-form-type="other" data-bwignore="true" value="" style="position: absolute; transform: scale(0);">
+          <input type="text" name="message" tabindex="-1" autocomplete="one-time-code" aria-hidden="true" data-1p-ignore="true" data-lpignore="true" data-form-type="other" data-bwignore="true" value="" style="position: absolute; transform: scale(0);">
+          <input type="text" name="subject" tabindex="-1" autocomplete="one-time-code" aria-hidden="true" data-1p-ignore="true" data-lpignore="true" data-form-type="other" data-bwignore="true" value="" style="position: absolute; transform: scale(0);">
+          <input type="text" name="title" tabindex="-1" autocomplete="one-time-code" aria-hidden="true" data-1p-ignore="true" data-lpignore="true" data-form-type="other" data-bwignore="true" value="" style="position: absolute; transform: scale(0);">
+          <input type="text" name="description" tabindex="-1" autocomplete="one-time-code" aria-hidden="true" data-1p-ignore="true" data-lpignore="true" data-form-type="other" data-bwignore="true" value="" style="position: absolute; transform: scale(0);">
+          <input type="text" name="feedback" tabindex="-1" autocomplete="one-time-code" aria-hidden="true" data-1p-ignore="true" data-lpignore="true" data-form-type="other" data-bwignore="true" value="" style="position: absolute; transform: scale(0);">
+          <input type="text" name="notes" tabindex="-1" autocomplete="one-time-code" aria-hidden="true" data-1p-ignore="true" data-lpignore="true" data-form-type="other" data-bwignore="true" value="" style="position: absolute; transform: scale(0);">
+          <input type="text" name="details" tabindex="-1" autocomplete="one-time-code" aria-hidden="true" data-1p-ignore="true" data-lpignore="true" data-form-type="other" data-bwignore="true" value="" style="position: absolute; transform: scale(0);">
+          <input type="text" name="remarks" tabindex="-1" autocomplete="one-time-code" aria-hidden="true" data-1p-ignore="true" data-lpignore="true" data-form-type="other" data-bwignore="true" value="" style="position: absolute; transform: scale(0);">
+          <input type="text" name="comments" tabindex="-1" autocomplete="one-time-code" aria-hidden="true" data-1p-ignore="true" data-lpignore="true" data-form-type="other" data-bwignore="true" value="" style="position: absolute; transform: scale(0);">
+        </form>
+      </div>
+      <div class="framer-1wtyyu7" data-framer-name="Columns" bis_skin_checked="1">
+        <div class="framer-1j63hfm" data-framer-name="Footer Col" bis_skin_checked="1">
+          <div class="framer-f58wgs" data-framer-name="Column Title" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none;">
+            <h2 class="framer-text framer-styles-preset-1jnmo3n" data-styles-preset="fIp0roDut" dir="auto" style="--framer-text-color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Services</h2>
+          </div>
+          <div class="framer-br154t-container" data-framer-name="Footer Link" name="Footer Link" bis_skin_checked="1">
+            <a name="Footer Link" class="framer-v7jB1 framer-7MEgY framer-1dpj37f framer-v-1dpj37f framer-4i0v70" data-framer-name="Default" href="https://web-designer-template.framer.website/services/website-design" style="background-color: rgba(0, 0, 0, 0); opacity: 1;">
+              <div class="framer-1ctq4wg" data-framer-name="Label" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+                <p class="framer-text framer-styles-preset-rfyyqh" data-styles-preset="xI8TKkvEj" dir="auto">Website design</p>
+              </div>
+              <div class="framer-1impt5d" data-framer-name="Underline Clip" bis_skin_checked="1" style="opacity: 1;">
+                <div class="framer-1ailkel" data-framer-name="Underline" bis_skin_checked="1" style="background-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); opacity: 1;"></div>
+              </div>
+            </a>
+          </div>
+          <div class="framer-tv4qra-container" data-framer-name="Footer Link" name="Footer Link" bis_skin_checked="1">
+            <a name="Footer Link" class="framer-v7jB1 framer-7MEgY framer-1dpj37f framer-v-1dpj37f framer-4i0v70" data-framer-name="Default" href="https://web-designer-template.framer.website/services/framer-development" style="background-color: rgba(0, 0, 0, 0); opacity: 1;">
+              <div class="framer-1ctq4wg" data-framer-name="Label" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+                <p class="framer-text framer-styles-preset-rfyyqh" data-styles-preset="xI8TKkvEj" dir="auto">Framer development</p>
+              </div>
+              <div class="framer-1impt5d" data-framer-name="Underline Clip" bis_skin_checked="1" style="opacity: 1;">
+                <div class="framer-1ailkel" data-framer-name="Underline" bis_skin_checked="1" style="background-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); opacity: 1;"></div>
+              </div>
+            </a>
+          </div>
+          <div class="framer-o9qvp9-container" data-framer-name="Footer Link" name="Footer Link" bis_skin_checked="1">
+            <a name="Footer Link" class="framer-v7jB1 framer-7MEgY framer-1dpj37f framer-v-1dpj37f framer-4i0v70" data-framer-name="Default" href="https://web-designer-template.framer.website/services/brand-identity" style="background-color: rgba(0, 0, 0, 0); opacity: 1;">
+              <div class="framer-1ctq4wg" data-framer-name="Label" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+                <p class="framer-text framer-styles-preset-rfyyqh" data-styles-preset="xI8TKkvEj" dir="auto">Brand identity</p>
+              </div>
+              <div class="framer-1impt5d" data-framer-name="Underline Clip" bis_skin_checked="1" style="opacity: 1;">
+                <div class="framer-1ailkel" data-framer-name="Underline" bis_skin_checked="1" style="background-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); opacity: 1;"></div>
+              </div>
+            </a>
+          </div>
+          <div class="framer-1pxju5a-container" data-framer-name="Footer Link" name="Footer Link" bis_skin_checked="1">
+            <a name="Footer Link" class="framer-v7jB1 framer-7MEgY framer-1dpj37f framer-v-1dpj37f framer-4i0v70" data-framer-name="Default" href="https://web-designer-template.framer.website/services/seo-and-copy" style="background-color: rgba(0, 0, 0, 0); opacity: 1;">
+              <div class="framer-1ctq4wg" data-framer-name="Label" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+                <p class="framer-text framer-styles-preset-rfyyqh" data-styles-preset="xI8TKkvEj" dir="auto">SEO and copy</p>
+              </div>
+              <div class="framer-1impt5d" data-framer-name="Underline Clip" bis_skin_checked="1" style="opacity: 1;">
+                <div class="framer-1ailkel" data-framer-name="Underline" bis_skin_checked="1" style="background-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); opacity: 1;"></div>
+              </div>
+            </a>
+          </div>
+          <div class="framer-193mqgj-container" data-framer-name="Footer Link" name="Footer Link" bis_skin_checked="1">
+            <a name="Footer Link" class="framer-v7jB1 framer-7MEgY framer-1dpj37f framer-v-1dpj37f framer-4i0v70" data-framer-name="Default" href="https://web-designer-template.framer.website/services/landing-pages" style="background-color: rgba(0, 0, 0, 0); opacity: 1;">
+              <div class="framer-1ctq4wg" data-framer-name="Label" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+                <p class="framer-text framer-styles-preset-rfyyqh" data-styles-preset="xI8TKkvEj" dir="auto">Landing pages</p>
+              </div>
+              <div class="framer-1impt5d" data-framer-name="Underline Clip" bis_skin_checked="1" style="opacity: 1;">
+                <div class="framer-1ailkel" data-framer-name="Underline" bis_skin_checked="1" style="background-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); opacity: 1;"></div>
+              </div>
+            </a>
+          </div>
+          <div class="framer-1lts09g-container" data-framer-name="Footer Link" name="Footer Link" bis_skin_checked="1">
+            <a name="Footer Link" class="framer-v7jB1 framer-7MEgY framer-1dpj37f framer-v-1dpj37f framer-4i0v70" data-framer-name="Default" href="https://web-designer-template.framer.website/services/website-care" style="background-color: rgba(0, 0, 0, 0); opacity: 1;">
+              <div class="framer-1ctq4wg" data-framer-name="Label" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+                <p class="framer-text framer-styles-preset-rfyyqh" data-styles-preset="xI8TKkvEj" dir="auto">Website care</p>
+              </div>
+              <div class="framer-1impt5d" data-framer-name="Underline Clip" bis_skin_checked="1" style="opacity: 1;">
+                <div class="framer-1ailkel" data-framer-name="Underline" bis_skin_checked="1" style="background-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); opacity: 1;"></div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="framer-1wvz9vw" data-framer-name="Footer Col" bis_skin_checked="1">
+          <div class="framer-1psudgp" data-framer-name="Column Title" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none;">
+            <h2 class="framer-text framer-styles-preset-1jnmo3n" data-styles-preset="fIp0roDut" dir="auto" style="--framer-text-color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Studio</h2>
+          </div>
+          <div class="framer-16bvcvr-container" data-framer-name="Footer Link" name="Footer Link" bis_skin_checked="1">
+            <a name="Footer Link" class="framer-v7jB1 framer-7MEgY framer-1dpj37f framer-v-1dpj37f framer-4i0v70" data-framer-name="Default" href="https://web-designer-template.framer.website/work" style="background-color: rgba(0, 0, 0, 0); opacity: 1;">
+              <div class="framer-1ctq4wg" data-framer-name="Label" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+                <p class="framer-text framer-styles-preset-rfyyqh" data-styles-preset="xI8TKkvEj" dir="auto">Work</p>
+              </div>
+              <div class="framer-1impt5d" data-framer-name="Underline Clip" bis_skin_checked="1" style="opacity: 1;">
+                <div class="framer-1ailkel" data-framer-name="Underline" bis_skin_checked="1" style="background-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); opacity: 1;"></div>
+              </div>
+            </a>
+          </div>
+          <div class="framer-7towcy-container" data-framer-name="Footer Link" name="Footer Link" bis_skin_checked="1">
+            <a name="Footer Link" class="framer-v7jB1 framer-7MEgY framer-1dpj37f framer-v-1dpj37f framer-4i0v70" data-framer-name="Default" href="https://web-designer-template.framer.website/about" style="background-color: rgba(0, 0, 0, 0); opacity: 1;">
+              <div class="framer-1ctq4wg" data-framer-name="Label" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+                <p class="framer-text framer-styles-preset-rfyyqh" data-styles-preset="xI8TKkvEj" dir="auto">About</p>
+              </div>
+              <div class="framer-1impt5d" data-framer-name="Underline Clip" bis_skin_checked="1" style="opacity: 1;">
+                <div class="framer-1ailkel" data-framer-name="Underline" bis_skin_checked="1" style="background-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); opacity: 1;"></div>
+              </div>
+            </a>
+          </div>
+          <div class="framer-1djzv9g-container" data-framer-name="Footer Link" name="Footer Link" bis_skin_checked="1">
+            <a name="Footer Link" class="framer-v7jB1 framer-7MEgY framer-1dpj37f framer-v-1dpj37f framer-4i0v70" data-framer-name="Default" href="https://web-designer-template.framer.website/pricing" style="background-color: rgba(0, 0, 0, 0); opacity: 1;">
+              <div class="framer-1ctq4wg" data-framer-name="Label" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+                <p class="framer-text framer-styles-preset-rfyyqh" data-styles-preset="xI8TKkvEj" dir="auto">Pricing</p>
+              </div>
+              <div class="framer-1impt5d" data-framer-name="Underline Clip" bis_skin_checked="1" style="opacity: 1;">
+                <div class="framer-1ailkel" data-framer-name="Underline" bis_skin_checked="1" style="background-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); opacity: 1;"></div>
+              </div>
+            </a>
+          </div>
+          <div class="framer-1vp5ss-container" data-framer-name="Footer Link" name="Footer Link" bis_skin_checked="1">
+            <a name="Footer Link" class="framer-v7jB1 framer-7MEgY framer-1dpj37f framer-v-1dpj37f framer-4i0v70" data-framer-name="Default" href="https://web-designer-template.framer.website/blog" style="background-color: rgba(0, 0, 0, 0); opacity: 1;">
+              <div class="framer-1ctq4wg" data-framer-name="Label" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+                <p class="framer-text framer-styles-preset-rfyyqh" data-styles-preset="xI8TKkvEj" dir="auto">Blog</p>
+              </div>
+              <div class="framer-1impt5d" data-framer-name="Underline Clip" bis_skin_checked="1" style="opacity: 1;">
+                <div class="framer-1ailkel" data-framer-name="Underline" bis_skin_checked="1" style="background-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); opacity: 1;"></div>
+              </div>
+            </a>
+          </div>
+          <div class="framer-1atbm6y-container" data-framer-name="Footer Link" name="Footer Link" bis_skin_checked="1">
+            <a name="Footer Link" class="framer-v7jB1 framer-7MEgY framer-1dpj37f framer-v-1dpj37f framer-4i0v70" data-framer-name="Default" href="https://web-designer-template.framer.website/careers" style="background-color: rgba(0, 0, 0, 0); opacity: 1;">
+              <div class="framer-1ctq4wg" data-framer-name="Label" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+                <p class="framer-text framer-styles-preset-rfyyqh" data-styles-preset="xI8TKkvEj" dir="auto">Careers</p>
+              </div>
+              <div class="framer-1impt5d" data-framer-name="Underline Clip" bis_skin_checked="1" style="opacity: 1;">
+                <div class="framer-1ailkel" data-framer-name="Underline" bis_skin_checked="1" style="background-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); opacity: 1;"></div>
+              </div>
+            </a>
+          </div>
+          <div class="framer-plzoet-container" data-framer-name="Footer Link" name="Footer Link" bis_skin_checked="1">
+            <a name="Footer Link" class="framer-v7jB1 framer-7MEgY framer-1dpj37f framer-v-1dpj37f framer-4i0v70" data-framer-name="Default" href="https://web-designer-template.framer.website/contact" style="background-color: rgba(0, 0, 0, 0); opacity: 1;">
+              <div class="framer-1ctq4wg" data-framer-name="Label" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+                <p class="framer-text framer-styles-preset-rfyyqh" data-styles-preset="xI8TKkvEj" dir="auto">Contact</p>
+              </div>
+              <div class="framer-1impt5d" data-framer-name="Underline Clip" bis_skin_checked="1" style="opacity: 1;">
+                <div class="framer-1ailkel" data-framer-name="Underline" bis_skin_checked="1" style="background-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); opacity: 1;"></div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="framer-1378jvy" data-framer-name="Footer Col" bis_skin_checked="1">
+          <div class="framer-9g0lle" data-framer-name="Column Title" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none;">
+            <h2 class="framer-text framer-styles-preset-1jnmo3n" data-styles-preset="fIp0roDut" dir="auto" style="--framer-text-color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Contact</h2>
+          </div>
+          <div class="framer-m9aboz-container" data-framer-name="Footer Link" name="Footer Link" bis_skin_checked="1">
+            <a name="Footer Link" class="framer-v7jB1 framer-7MEgY framer-1dpj37f framer-v-1dpj37f framer-4i0v70" data-framer-name="Default" href="mailto:hello@hatch.studio" target="_blank" style="background-color: rgba(0, 0, 0, 0); opacity: 1;">
+              <div class="framer-1ctq4wg" data-framer-name="Label" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+                <p class="framer-text framer-styles-preset-rfyyqh" data-styles-preset="xI8TKkvEj" dir="auto">hello@hatch.studio</p>
+              </div>
+              <div class="framer-1impt5d" data-framer-name="Underline Clip" bis_skin_checked="1" style="opacity: 1;">
+                <div class="framer-1ailkel" data-framer-name="Underline" bis_skin_checked="1" style="background-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); opacity: 1;"></div>
+              </div>
+            </a>
+          </div>
+          <div class="framer-9e4uem-container" data-framer-name="Footer Link" name="Footer Link" bis_skin_checked="1">
+            <a name="Footer Link" class="framer-v7jB1 framer-7MEgY framer-1dpj37f framer-v-1dpj37f framer-4i0v70" data-framer-name="Default" href="tel:+15125550193" target="_blank" style="background-color: rgba(0, 0, 0, 0); opacity: 1;">
+              <div class="framer-1ctq4wg" data-framer-name="Label" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+                <p class="framer-text framer-styles-preset-rfyyqh" data-styles-preset="xI8TKkvEj" dir="auto">(512) 555-0193</p>
+              </div>
+              <div class="framer-1impt5d" data-framer-name="Underline Clip" bis_skin_checked="1" style="opacity: 1;">
+                <div class="framer-1ailkel" data-framer-name="Underline" bis_skin_checked="1" style="background-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); opacity: 1;"></div>
+              </div>
+            </a>
+          </div>
+          <div class="framer-1rcbegs" data-framer-name="Address Line" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none;">
+            <p class="framer-text framer-styles-preset-wq490r" data-styles-preset="mAQwoct8x" dir="auto">1100 East 5th Street, Suite 210, Austin, TX 78702</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="framer-s59vc7" data-border="true" data-framer-name="Bottom Bar" bis_skin_checked="1">
+      <div class="framer-tl304b" data-framer-name="Copyright" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none;">
+        <p class="framer-text framer-styles-preset-1qgharw" data-styles-preset="XS8gEIqxE" dir="auto">© 2026 Hatch Studio LLC. All rights reserved.</p>
+      </div>
+      <div class="framer-9e3h25" data-framer-name="Legal Links" bis_skin_checked="1">
+        <div class="framer-xqdz31-container" data-framer-name="Footer Link" name="Footer Link" bis_skin_checked="1">
+          <a name="Footer Link" class="framer-v7jB1 framer-7MEgY framer-1dpj37f framer-v-1dpj37f framer-4i0v70" data-framer-name="Default" href="https://web-designer-template.framer.website/privacy" style="background-color: rgba(0, 0, 0, 0); opacity: 1;">
+            <div class="framer-1ctq4wg" data-framer-name="Label" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+              <p class="framer-text framer-styles-preset-rfyyqh" data-styles-preset="xI8TKkvEj" dir="auto">Privacy</p>
+            </div>
+            <div class="framer-1impt5d" data-framer-name="Underline Clip" bis_skin_checked="1" style="opacity: 1;">
+              <div class="framer-1ailkel" data-framer-name="Underline" bis_skin_checked="1" style="background-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); opacity: 1;"></div>
+            </div>
+          </a>
+        </div>
+        <div class="framer-vf3k0z-container" data-framer-name="Footer Link" name="Footer Link" bis_skin_checked="1">
+          <a name="Footer Link" class="framer-v7jB1 framer-7MEgY framer-1dpj37f framer-v-1dpj37f framer-4i0v70" data-framer-name="Default" href="https://web-designer-template.framer.website/terms" style="background-color: rgba(0, 0, 0, 0); opacity: 1;">
+            <div class="framer-1ctq4wg" data-framer-name="Label" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none; opacity: 1;">
+              <p class="framer-text framer-styles-preset-rfyyqh" data-styles-preset="xI8TKkvEj" dir="auto">Terms</p>
+            </div>
+            <div class="framer-1impt5d" data-framer-name="Underline Clip" bis_skin_checked="1" style="opacity: 1;">
+              <div class="framer-1ailkel" data-framer-name="Underline" bis_skin_checked="1" style="background-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); opacity: 1;"></div>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="framer-19hq6ja" data-framer-name="Socials" bis_skin_checked="1">
+        <a aria-label="Hatch on LinkedIn" class="framer-1rgm5m3 framer-1yznx8a" data-border="true" data-framer-name="Social" href="https://www.linkedin.com/" target="_blank">
+          <div class="framer-rq1hf2" data-framer-name="Hover Fill" bis_skin_checked="1"></div>
+          <svg class="framer-wOUd9 framer-2ez6gq" role="presentation" viewBox="0 0 24 24">
+            <use href="#3416321359"></use>
+          </svg>
+        </a>
+        <a aria-label="Hatch on Dribbble" class="framer-1nw9tmh framer-1yznx8a" data-border="true" data-framer-name="Social" href="https://dribbble.com/" target="_blank">
+          <div class="framer-1nlx0hg" data-framer-name="Hover Fill" bis_skin_checked="1"></div>
+          <svg class="framer-8RZF8 framer-1apyk6m" role="presentation" viewBox="0 0 24 24">
+            <use href="#1645156316"></use>
+          </svg>
+        </a>
+        <a aria-label="Hatch on Instagram" class="framer-l7jqp0 framer-1yznx8a" data-border="true" data-framer-name="Social" href="https://www.instagram.com/" target="_blank">
+          <div class="framer-1sqmji6" data-framer-name="Hover Fill" bis_skin_checked="1"></div>
+          <svg class="framer-Tu4V5 framer-16ihina" role="presentation" viewBox="0 0 24 24">
+            <use href="#2988937525"></use>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+```
+
+## CSS rules that apply to this component (from the page's stylesheets)
+```css
+:root {
+  --framer-font-family-preview: ;
+  --framer-blockquote-font-family: ;
+  --framer-font-family: ;
+  --framer-font-style-preview: ;
+  --framer-blockquote-font-style: ;
+  --framer-font-style: ;
+  --framer-font-weight-preview: ;
+  --framer-blockquote-font-weight: ;
+  --framer-font-weight: ;
+  --framer-blockquote-text-color: ;
+  --framer-text-color: ;
+  --framer-blockquote-font-size: ;
+  --framer-font-size: ;
+  --framer-font-size-scale: ;
+  --framer-blockquote-letter-spacing: ;
+  --framer-letter-spacing: ;
+  --framer-blockquote-text-transform: ;
+  --framer-text-transform: ;
+  --framer-blockquote-text-decoration: ;
+  --framer-text-decoration: ;
+  --framer-blockquote-text-decoration-style: ;
+  --framer-text-decoration-style: ;
+  --framer-blockquote-text-decoration-color: ;
+  --framer-text-decoration-color: ;
+  --framer-blockquote-text-decoration-thickness: ;
+  --framer-text-decoration-thickness: ;
+  --framer-blockquote-text-decoration-skip-ink: ;
+  --framer-text-decoration-skip-ink: ;
+  --framer-blockquote-text-decoration-offset: ;
+  --framer-text-decoration-offset: ;
+  --framer-blockquote-line-height: ;
+  --framer-line-height: ;
+  --framer-blockquote-text-alignment: ;
+  --framer-text-alignment: ;
+  --framer-text-stroke-width: ;
+  --framer-text-stroke-color: ;
+  --framer-font-open-type-features: ;
+  --framer-font-variation-axes-preview: ;
+  --framer-font-variation-axes: ;
+  --framer-text-wrap-override: ;
+  --framer-text-wrap: ;
+  --framer-blockquote-text-background-color: ;
+  --framer-text-background-color: ;
+  --framer-blockquote-text-background-radius: ;
+  --framer-text-background-radius: ;
+  --framer-blockquote-text-background-corner-shape: ;
+  --framer-text-background-corner-shape: ;
+  --framer-blockquote-text-background-padding: ;
+  --framer-text-background-padding: ;
+  --token-55e31acd-f227-4e63-a3dd-2c5fede9eff6: #ff5a36;
+  --token-08df7120-b482-433c-a96e-0a10eaf6af46: #f3f3f1;
+  --overflow-clip-fallback: ;
+  --token-8caebc08-e092-48f1-830d-9f5e3f2e0c80: #e1e1dc;
+  --token-6ffdf947-9ddd-4b9b-874f-1118f381a949: #fff;
+  --token-b900aef7-a607-473e-99b8-c6a7eeedb202: #161616;
+  --token-c77b3c4e-0daf-46c6-a1b0-29156019496d: #666663;
+  --framer-will-change-effect-override: ;
+  --border-top-width: ;
+  --border-right-width: ;
+  --border-bottom-width: ;
+  --border-left-width: ;
+  --border-color: ;
+  --border-style: ;
+  --framer-will-change-override: none;
+  --token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab: #4a4a47;
+  --token-c91b39ba-3db8-4485-8e52-8e065c7457e6: #bd3412;
+  --framer-input-padding: ;
+  --framer-input-font-family: ;
+  --framer-input-font-weight: ;
+  --framer-input-font-size: ;
+  --framer-input-font-style: ;
+  --framer-input-font-color: ;
+  --framer-input-font-open-type-features: ;
+  --framer-input-font-variation-axes: ;
+  --framer-input-wrapper-height: ;
+  --framer-input-font-letter-spacing: ;
+  --framer-input-font-text-alignment: ;
+  --framer-input-font-line-height: ;
+  --framer-input-border-radius-top-left: ;
+  --framer-input-border-radius-top-right: ;
+  --framer-input-border-radius-bottom-right: ;
+  --framer-input-border-radius-bottom-left: ;
+  --framer-input-corner-shape: ;
+  --framer-input-border-color: ;
+  --framer-input-border-top-width: ;
+  --framer-input-border-right-width: ;
+  --framer-input-border-bottom-width: ;
+  --framer-input-border-left-width: ;
+  --framer-input-border-style: ;
+  --framer-input-box-shadow: ;
+  --framer-input-background: ;
+  --framer-input-placeholder-color: ;
+  --token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458: #fff;
+  --framer-icon-mask: ;
+  --framer-blockquote-text-color-rgb: ;
+  --framer-text-color-rgb: ;
+  --framer-text-stroke-color-rgb: ;
+  --text-truncation-display-inline-for-safari-16: ;
+  --text-truncation-line-break-for-safari-16: ;
+}
+
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+h1, h2, h3, h4, h5, h6, p, figure { margin: 0px; }
+body, input, textarea, select, button { font-family: sans-serif; font-size: 12px; }
+[data-framer-component-type] { position: absolute; }
+[data-framer-component-type="RichTextContainer"] { --framer-text-fill-shadow: initial; --framer-text-fill-text-shadow: initial; outline: none; flex-direction: column; flex-shrink: 0; justify-content: flex-start; display: flex; }
+p.framer-text, div.framer-text, figure.framer-text, h1.framer-text, h2.framer-text, h3.framer-text, h4.framer-text, h5.framer-text, h6.framer-text, ol.framer-text, ul.framer-text { margin: 0px; padding: 0px; }
+p.framer-text, div.framer-text, h1.framer-text, h2.framer-text, h3.framer-text, h4.framer-text, h5.framer-text, h6.framer-text, li.framer-text, ol.framer-text, ul.framer-text, mark.framer-text, span.framer-text:not([data-text-fill]) { font-family: var(--framer-font-family-preview,var(--framer-blockquote-font-family,var(--framer-font-family,Inter, Inter Placeholder, sans-serif))); font-style: var(--framer-font-style-preview,var(--framer-blockquote-font-style,var(--framer-font-style,normal))); font-weight: var(--framer-font-weight-preview,var(--framer-blockquote-font-weight,var(--framer-font-weight,400))); color: var(--framer-blockquote-text-color,var(--framer-text-color,#000)); font-size: calc(var(--framer-blockquote-font-size,var(--framer-font-size,16px)) * var(--framer-font-size-scale,1)); letter-spacing: var(--framer-blockquote-letter-spacing,var(--framer-letter-spacing,0)); text-transform: var(--framer-blockquote-text-transform,var(--framer-text-transform,none)); text-decoration-line: var(--framer-blockquote-text-decoration,var(--framer-text-decoration,initial)); text-decoration-style: var(--framer-blockquote-text-decoration-style,var(--framer-text-decoration-style,initial)); text-decoration-color: var(--framer-blockquote-text-decoration-color,var(--framer-text-decoration-color,initial)); text-decoration-thickness: var(--framer-blockquote-text-decoration-thickness,var(--framer-text-decoration-thickness,initial)); text-decoration-skip-ink: var(--framer-blockquote-text-decoration-skip-ink,var(--framer-text-decoration-skip-ink,initial)); text-underline-offset: var(--framer-blockquote-text-decoration-offset,var(--framer-text-decoration-offset,initial)); line-height: var(--framer-blockquote-line-height,var(--framer-line-height,1.2em)); text-align: var(--framer-blockquote-text-alignment,var(--framer-text-alignment,start)); -webkit-text-stroke-width: var(--framer-text-stroke-width,initial); -webkit-text-stroke-color: var(--framer-text-stroke-color,initial); font-feature-settings: var(--framer-font-open-type-features,initial); font-variation-settings: var(--framer-font-variation-axes-preview,var(--framer-font-variation-axes,normal)); text-wrap: var(--framer-text-wrap-override,var(--framer-text-wrap)); }
+mark.framer-text, p.framer-text, div.framer-text, h1.framer-text, h2.framer-text, h3.framer-text, h4.framer-text, h5.framer-text, h6.framer-text, li.framer-text, ol.framer-text, ul.framer-text { background-color: var(--framer-blockquote-text-background-color,var(--framer-text-background-color,initial)); border-radius: var(--framer-blockquote-text-background-radius,var(--framer-text-background-radius,initial)); corner-shape: var(--framer-blockquote-text-background-corner-shape,var(--framer-text-background-corner-shape,initial)); padding: var(--framer-blockquote-text-background-padding,var(--framer-text-background-padding,initial)); }
+[data-reset="button"] { background: 0px 0px; border-width: 0px; padding: 0px; }
+.framer-0TJ2O.framer-1yznx8a, .framer-0TJ2O .framer-1yznx8a { display: block; }
+.framer-0TJ2O .framer-za8ciz, .framer-0TJ2O .framer-886xry { cursor: pointer; flex-flow: row; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 8px; width: min-content; height: min-content; padding: 0px; text-decoration: none; display: flex; position: relative; }
+.framer-0TJ2O .framer-1pv1khl, .framer-0TJ2O .framer-1ao59t8 { background-color: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex: 0 0 auto; width: 24px; height: 24px; position: relative; mask: url("https://framerusercontent.com/images/mNJ1vdx6nmAqxNd2B3YJIXa7Rc.svg?width=24&height=24") 50% center / cover no-repeat alpha; }
+.framer-0TJ2O .framer-qr119v, .framer-0TJ2O .framer-1ott7k2, .framer-0TJ2O .framer-3upbiu { user-select: none; white-space: pre; flex: 0 0 auto; width: auto; height: auto; position: relative; }
+.framer-0TJ2O .framer-e7qo7q-container, .framer-0TJ2O .framer-1jlskc8-container, .framer-0TJ2O .framer-s6y3xr-container, .framer-0TJ2O .framer-1k58bqy-container, .framer-0TJ2O .framer-1l6pjte-container, .framer-0TJ2O .framer-jai7pz-container, .framer-0TJ2O .framer-wipt1g-container, .framer-0TJ2O .framer-12wps5y-container, .framer-0TJ2O .framer-mgayyi-container, .framer-0TJ2O .framer-br154t-container, .framer-0TJ2O .framer-tv4qra-container, .framer-0TJ2O .framer-o9qvp9-container, .framer-0TJ2O .framer-1pxju5a-container, .framer-0TJ2O .framer-193mqgj-container, .framer-0TJ2O .framer-1lts09g-container, .framer-0TJ2O .framer-16bvcvr-container, .framer-0TJ2O .framer-7towcy-container, .framer-0TJ2O .framer-1djzv9g-container, .framer-0TJ2O .framer-1vp5ss-container, .framer-0TJ2O .framer-1atbm6y-container, .framer-0TJ2O .framer-plzoet-container, .framer-0TJ2O .framer-m9aboz-container, .framer-0TJ2O .framer-9e4uem-container, .framer-0TJ2O .framer-xqdz31-container, .framer-0TJ2O .framer-vf3k0z-container { flex: 0 0 auto; width: auto; height: auto; position: relative; }
+.framer-0TJ2O .framer-1x0cr8z { background-color: var(--token-08df7120-b482-433c-a96e-0a10eaf6af46); height: min-content; overflow: var(--overflow-clip-fallback,clip); flex-flow: column; flex: 0 0 auto; order: 1004; place-content: center flex-start; align-items: center; gap: 0px; width: 100%; padding: 24px 70px 0px; display: flex; position: relative; }
+.framer-0TJ2O .framer-758q1g { flex-flow: column; flex: 0 0 auto; place-content: flex-start; align-items: flex-start; gap: 0px; width: 100%; max-width: 1300px; height: min-content; padding: 0px; display: flex; position: relative; }
+.framer-0TJ2O .framer-43fcqm { --border-bottom-width: 0px; --border-color: var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); --border-left-width: 0px; --border-right-width: 0px; --border-style: solid; --border-top-width: 1px; flex-flow: column; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 0px; width: 100%; height: min-content; padding: 130px 0px 110px; display: flex; position: relative; overflow: visible; }
+.framer-0TJ2O .framer-1p6tcnh { z-index: 2; flex-flow: row; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 8px; width: min-content; height: min-content; padding: 0px; display: flex; position: absolute; top: 112px; right: 120px; }
+.framer-0TJ2O .framer-m2rs9e { white-space: pre; flex: 0 0 auto; width: auto; height: auto; position: relative; }
+.framer-0TJ2O .framer-1bzkjyr-container { flex: 0 0 auto; width: 100%; height: auto; position: relative; }
+.framer-0TJ2O .framer-15eqlpy, .framer-0TJ2O .framer-cbweim { flex: 0 0 auto; width: 100%; height: 30px; position: relative; }
+.framer-0TJ2O .framer-ckcmyn { white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; flex: 0 0 auto; width: 100%; max-width: 560px; height: auto; position: relative; }
+.framer-0TJ2O .framer-avewho { flex: 0 0 auto; width: 100%; height: 48px; position: relative; }
+.framer-0TJ2O .framer-1szcpc6 { flex-flow: row; flex: 0 0 auto; place-content: flex-start; align-items: flex-start; gap: 80px; width: 100%; height: min-content; padding: 0px 0px 48px; display: flex; position: relative; }
+.framer-0TJ2O .framer-1th0ca8 { flex-flow: column; flex: 0 0 auto; place-content: flex-start; align-items: flex-start; gap: 20px; width: 400px; height: min-content; padding: 0px; display: flex; position: relative; }
+.framer-0TJ2O .framer-xtx8de { white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; flex: 0 0 auto; width: 100%; max-width: 340px; height: auto; position: relative; }
+.framer-0TJ2O .framer-1yvsob7, .framer-0TJ2O .framer-f58wgs, .framer-0TJ2O .framer-1psudgp, .framer-0TJ2O .framer-9g0lle { white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; flex: 0 0 auto; width: 100%; height: auto; position: relative; }
+.framer-0TJ2O .framer-1hg9g2g { flex-flow: row; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 8px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; }
+.framer-0TJ2O .framer-1px0ytb { --framer-input-background: var(--token-6ffdf947-9ddd-4b9b-874f-1118f381a949); --framer-input-border-bottom-width: 1px; --framer-input-border-color: var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); --framer-input-border-left-width: 1px; --framer-input-border-radius-bottom-left: 10px; --framer-input-border-radius-bottom-right: 10px; --framer-input-border-radius-top-left: 10px; --framer-input-border-radius-top-right: 10px; --framer-input-border-right-width: 1px; --framer-input-border-style: solid; --framer-input-border-top-width: 1px; --framer-input-focused-border-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-input-focused-border-style: solid; --framer-input-focused-border-width: 1px; --framer-input-font-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-input-font-family: "General Sans"; --framer-input-font-letter-spacing: 0em; --framer-input-font-line-height: 1.4em; --framer-input-font-size: 16px; --framer-input-font-weight: 400; --framer-input-icon-mask-image: none; --framer-input-padding: 12px 14px 12px 14px; --framer-input-placeholder-color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d); flex: 1 0 0px; width: 1px; height: 48px; position: relative; }
+.framer-0TJ2O .framer-1wx8ra1-container { flex: 0 0 auto; width: 128px; height: 48px; position: relative; }
+.framer-0TJ2O .framer-1wtyyu7 { flex: 1 0 0px; grid-template-rows: repeat(1, min-content); grid-template-columns: repeat(3, minmax(150px, 1fr)); grid-auto-rows: min-content; justify-content: center; gap: 32px; width: 1px; height: min-content; padding: 0px; display: grid; position: relative; }
+.framer-0TJ2O .framer-1j63hfm, .framer-0TJ2O .framer-1wvz9vw, .framer-0TJ2O .framer-1378jvy { flex-flow: column; flex: 0 0 auto; place-content: flex-start; place-self: start; align-items: flex-start; gap: 2px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; }
+.framer-0TJ2O .framer-1rcbegs { white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; flex: 0 0 auto; width: 100%; max-width: 220px; height: auto; position: relative; }
+.framer-0TJ2O .framer-s59vc7 { --border-bottom-width: 0px; --border-color: var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); --border-left-width: 0px; --border-right-width: 0px; --border-style: solid; --border-top-width: 1px; flex-flow: row; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 24px; width: 100%; height: min-content; padding: 22px 0px 84px; display: flex; position: relative; }
+.framer-0TJ2O .framer-tl304b { white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; flex: 1 0 0px; width: 1px; height: auto; position: relative; }
+.framer-0TJ2O .framer-9e3h25 { flex-flow: row; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 20px; width: min-content; height: min-content; padding: 0px; display: flex; position: relative; }
+.framer-0TJ2O .framer-19hq6ja { flex-flow: row; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 8px; width: min-content; height: min-content; padding: 0px; display: flex; position: relative; }
+.framer-0TJ2O .framer-1rgm5m3, .framer-0TJ2O .framer-1nw9tmh, .framer-0TJ2O .framer-l7jqp0 { --border-bottom-width: 1px; --border-color: var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); --border-left-width: 1px; --border-right-width: 1px; --border-style: solid; --border-top-width: 1px; background-color: var(--token-6ffdf947-9ddd-4b9b-874f-1118f381a949); cursor: pointer; border-radius: 10px; flex-flow: row; flex: 0 0 auto; place-content: center; align-items: center; gap: 0px; width: 38px; height: 38px; padding: 0px; text-decoration: none; display: flex; position: relative; }
+.framer-0TJ2O .framer-rq1hf2, .framer-0TJ2O .framer-1nlx0hg, .framer-0TJ2O .framer-1sqmji6 { background-color: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); opacity: 0; will-change: var(--framer-will-change-effect-override,transform); border-radius: 9px; flex: 0 0 auto; position: absolute; inset: 0px; }
+.framer-0TJ2O .framer-2ez6gq, .framer-0TJ2O .framer-1apyk6m, .framer-0TJ2O .framer-16ihina { --1m973uw: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --js9iwy: 1.5; pointer-events: none; flex: 0 0 auto; width: 16px; height: auto; position: relative; }
+.framer-z7Ewm .framer-styles-preset-1qgharw:not(.rich-text-wrapper), .framer-z7Ewm .framer-styles-preset-1qgharw.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.4em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+.framer-0TJ2O[data-border="true"]::after, .framer-0TJ2O [data-border="true"]::after { content: ""; border-width: var(--border-top-width,0) var(--border-right-width,0) var(--border-bottom-width,0) var(--border-left-width,0); border-color: var(--border-color,none); border-style: var(--border-style,none); box-sizing: border-box; border-radius: inherit; corner-shape: inherit; pointer-events: none; width: 100%; height: 100%; position: absolute; top: 0px; left: 0px; }
+.framer-v7jB1.framer-4i0v70, .framer-v7jB1 .framer-4i0v70 { display: block; }
+.framer-v7jB1.framer-1dpj37f { cursor: pointer; flex-flow: column; place-content: flex-start; align-items: flex-start; gap: 0px; width: min-content; height: min-content; padding: 8px 0px; text-decoration: none; display: flex; position: relative; }
+.framer-v7jB1 .framer-1ctq4wg { user-select: none; white-space: pre; flex: 0 0 auto; width: auto; height: auto; position: relative; }
+.framer-v7jB1 .framer-1impt5d { height: 1px; overflow: var(--overflow-clip-fallback,clip); flex: 0 0 auto; position: absolute; bottom: 4px; left: 0px; right: 0px; }
+.framer-v7jB1 .framer-1ailkel { flex: 0 0 auto; width: 100%; height: 1px; position: absolute; top: 0px; left: -100%; }
+.framer-7MEgY .framer-styles-preset-rfyyqh:not(.rich-text-wrapper), .framer-7MEgY .framer-styles-preset-rfyyqh.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 500; --framer-letter-spacing: -.005em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+.framer-EOZkx.framer-1qgncov, .framer-EOZkx .framer-1qgncov { display: block; }
+.framer-EOZkx.framer-1d7hn51 { cursor: pointer; height: 46px; overflow: var(--overflow-clip-fallback,clip); will-change: var(--framer-will-change-override,transform); flex-flow: row; place-content: center; align-items: center; gap: 6px; width: min-content; padding: 0px 22px; text-decoration: none; display: flex; position: relative; }
+.framer-EOZkx .framer-it4rew { pointer-events: none; flex: 0 0 auto; height: 360px; position: absolute; top: 56px; left: -40px; right: -40px; }
+.framer-EOZkx .framer-111kfzu { pointer-events: none; flex: 0 0 auto; position: absolute; inset: -5px; }
+.framer-EOZkx .framer-wy4vlz { height: min-content; overflow: var(--overflow-clip-fallback,clip); flex-flow: column; flex: 0 0 auto; place-content: flex-start; align-items: flex-start; gap: 0px; width: min-content; padding: 0px; display: flex; position: relative; }
+.framer-EOZkx .framer-t6kr7h { user-select: none; white-space: pre; flex: 0 0 auto; width: auto; height: auto; position: relative; }
+.framer-EOZkx .framer-mxsczg { user-select: none; white-space: pre; flex: 0 0 auto; width: auto; height: auto; position: absolute; top: 0px; left: 0px; }
+.framer-EOZkx .framer-1mvchhm { user-select: none; white-space: pre; flex: 0 0 auto; width: auto; height: auto; position: absolute; top: 20px; left: 0px; }
+.framer-EOZkx[data-border="true"]::after, .framer-EOZkx [data-border="true"]::after { content: ""; border-width: var(--border-top-width,0) var(--border-right-width,0) var(--border-bottom-width,0) var(--border-left-width,0); border-color: var(--border-color,none); border-style: var(--border-style,none); box-sizing: border-box; border-radius: inherit; corner-shape: inherit; pointer-events: none; width: 100%; height: 100%; position: absolute; top: 0px; left: 0px; }
+.framer-UyKGg .framer-styles-preset-77jf6b:not(.rich-text-wrapper), .framer-UyKGg .framer-styles-preset-77jf6b.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 22px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 600; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 600; --framer-letter-spacing: -.04em; --framer-line-height: 1em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+.framer-kqXGu .framer-styles-preset-dijvbt:not(.rich-text-wrapper), .framer-kqXGu .framer-styles-preset-dijvbt.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 19px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -.01em; --framer-line-height: 1.55em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; --framer-text-wrap: pretty; }
+.framer-UypjI .framer-styles-preset-1jnmo3n:not(.rich-text-wrapper), .framer-UypjI .framer-styles-preset-1jnmo3n.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 500; --framer-letter-spacing: -.005em; --framer-line-height: 1.35em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+.framer-SqcxD .framer-styles-preset-wq490r:not(.rich-text-wrapper), .framer-SqcxD .framer-styles-preset-wq490r.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.5em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+.framer-Km6aL .framer-styles-preset-xn5z4d:not(.rich-text-wrapper), .framer-Km6aL .framer-styles-preset-xn5z4d.rich-text-wrapper p { --framer-font-family: "Nothing You Could Do", "Nothing You Could Do Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 22px; --framer-font-style: normal; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.25em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-c91b39ba-3db8-4485-8e52-8e065c7457e6); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+.framer-form-input { padding: var(--framer-input-padding); font-family: var(--framer-input-font-family); font-weight: var(--framer-input-font-weight); font-size: var(--framer-input-font-size); font-style: var(--framer-input-font-style); color: var(--framer-input-font-color); font-feature-settings: var(--framer-input-font-open-type-features); font-variation-settings: var(--framer-input-font-variation-axes); text-overflow: ellipsis; white-space: nowrap; width: 100%; height: var(--framer-input-wrapper-height,100%); letter-spacing: var(--framer-input-font-letter-spacing); text-align: var(--framer-input-font-text-alignment); line-height: var(--framer-input-font-line-height); background: 0px 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; overflow: hidden; }
+.framer-form-input-wrapper::after { content: ""; pointer-events: none; box-sizing: border-box; border-top-left-radius: var(--framer-input-border-radius-top-left); border-top-right-radius: var(--framer-input-border-radius-top-right); border-bottom-right-radius: var(--framer-input-border-radius-bottom-right); border-bottom-left-radius: var(--framer-input-border-radius-bottom-left); corner-shape: var(--framer-input-corner-shape); border-color: var(--framer-input-border-color); border-top-width: var(--framer-input-border-top-width); border-right-width: var(--framer-input-border-right-width); border-bottom-width: var(--framer-input-border-bottom-width); border-left-width: var(--framer-input-border-left-width); border-style: var(--framer-input-border-style); width: 100%; height: 100%; transition-duration: ; transition-timing-function: ; transition-delay: ; transition-behavior: ; transition-property: border-color, border-width, border-style, border-top-left-radius, border-top-right-radius, border-bottom-right-radius, border-bottom-left-radius, corner-shape; position: absolute; top: 0px; left: 0px; }
+.framer-form-input-wrapper { box-shadow: var(--framer-input-box-shadow); border-top-left-radius: var(--framer-input-border-radius-top-left); border-top-right-radius: var(--framer-input-border-radius-top-right); border-bottom-right-radius: var(--framer-input-border-radius-bottom-right); border-bottom-left-radius: var(--framer-input-border-radius-bottom-left); corner-shape: var(--framer-input-corner-shape); background: var(--framer-input-background); transition-duration: ; transition-timing-function: ; transition-delay: ; transition-behavior: ; transition-property: background, box-shadow; overflow: hidden; }
+.framer-form-text-input .framer-form-input::placeholder { color: var(--framer-input-placeholder-color); }
+.framer-form-text-input { padding: var(--framer-input-padding); align-items: center; display: flex; }
+.framer-form-text-input .framer-form-input { flex: 1 1 0%; width: auto; min-width: 0px; padding: 0px; }
+.framer-SqpYp.framer-1q8gz3z { cursor: pointer; height: 50px; overflow: var(--overflow-clip-fallback,clip); will-change: var(--framer-will-change-override,transform); flex-flow: row; place-content: center; align-items: center; gap: 8px; width: 360px; padding: 0px 22px; display: flex; position: relative; }
+.framer-SqpYp .framer-luoau { pointer-events: none; flex: 0 0 auto; height: 700px; position: absolute; top: 56px; left: -40px; right: -40px; }
+.framer-SqpYp .framer-ww67yt { user-select: none; white-space: pre; flex: 0 0 auto; width: auto; height: auto; position: relative; }
+.framer-vaUPW .framer-styles-preset-cv73fe:not(.rich-text-wrapper), .framer-vaUPW .framer-styles-preset-cv73fe.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 500; --framer-letter-spacing: -.005em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+.framer-wOUd9, .framer-8RZF8, .framer-Tu4V5 { aspect-ratio: 1 / 1; mask: var(--framer-icon-mask); width: 24px; display: block; }
+.framer-KFa5l .framer-styles-preset-10jw4ek:not(.rich-text-wrapper), .framer-KFa5l .framer-styles-preset-10jw4ek.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -.004em; --framer-line-height: 1.62em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; --framer-text-wrap: pretty; }
+
+@supports not (color:color(display-p3 1 1 1)) {
+  p.framer-text, div.framer-text, h1.framer-text, h2.framer-text, h3.framer-text, h4.framer-text, h5.framer-text, h6.framer-text, li.framer-text, ol.framer-text, ul.framer-text, span.framer-text:not([data-text-fill]) { color: var(--framer-blockquote-text-color-rgb,var(--framer-blockquote-text-color,var(--framer-text-color-rgb,var(--framer-text-color,#000)))); -webkit-text-stroke-color: var(--framer-text-stroke-color-rgb,var(--framer-text-stroke-color,initial)); }
+}
+
+@supports (background:-webkit-named-image(i)) and (not (contain-intrinsic-size:inherit)) {
+  div.framer-text, p.framer-text, h1.framer-text, h2.framer-text, h3.framer-text, h4.framer-text, h5.framer-text, h6.framer-text, ol.framer-text, ul.framer-text, li.framer-text, blockquote.framer-text, .framer-text.framer-image { display: var(--text-truncation-display-inline-for-safari-16,revert); }
+  div.framer-text::after, p.framer-text::after, h1.framer-text::after, h2.framer-text::after, h3.framer-text::after, h4.framer-text::after, h5.framer-text::after, h6.framer-text::after, ol.framer-text::after, ul.framer-text::after, li.framer-text::after, blockquote.framer-text::after, .framer-text.framer-image::after { content: var(--text-truncation-line-break-for-safari-16); white-space: pre; }
+}
+
+@media (max-width: 1199px) and (min-width: 810px) {
+  .framer-UyKGg .framer-styles-preset-77jf6b:not(.rich-text-wrapper), .framer-UyKGg .framer-styles-preset-77jf6b.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 22px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 600; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 600; --framer-letter-spacing: -.04em; --framer-line-height: 1em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-Km6aL .framer-styles-preset-xn5z4d:not(.rich-text-wrapper), .framer-Km6aL .framer-styles-preset-xn5z4d.rich-text-wrapper p { --framer-font-family: "Nothing You Could Do", "Nothing You Could Do Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 21px; --framer-font-style: normal; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.25em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-c91b39ba-3db8-4485-8e52-8e065c7457e6); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-kqXGu .framer-styles-preset-dijvbt:not(.rich-text-wrapper), .framer-kqXGu .framer-styles-preset-dijvbt.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 18px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -.01em; --framer-line-height: 1.55em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; --framer-text-wrap: pretty; }
+  .framer-KFa5l .framer-styles-preset-10jw4ek:not(.rich-text-wrapper), .framer-KFa5l .framer-styles-preset-10jw4ek.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -.004em; --framer-line-height: 1.62em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; --framer-text-wrap: pretty; }
+  .framer-UypjI .framer-styles-preset-1jnmo3n:not(.rich-text-wrapper), .framer-UypjI .framer-styles-preset-1jnmo3n.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 500; --framer-letter-spacing: -.005em; --framer-line-height: 1.35em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-SqcxD .framer-styles-preset-wq490r:not(.rich-text-wrapper), .framer-SqcxD .framer-styles-preset-wq490r.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.5em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-z7Ewm .framer-styles-preset-1qgharw:not(.rich-text-wrapper), .framer-z7Ewm .framer-styles-preset-1qgharw.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.4em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-7MEgY .framer-styles-preset-rfyyqh:not(.rich-text-wrapper), .framer-7MEgY .framer-styles-preset-rfyyqh.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 500; --framer-letter-spacing: -.005em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-7MEgY .framer-styles-preset-rfyyqh:not(.rich-text-wrapper), .framer-7MEgY .framer-styles-preset-rfyyqh.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 500; --framer-letter-spacing: -.005em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-vaUPW .framer-styles-preset-cv73fe:not(.rich-text-wrapper), .framer-vaUPW .framer-styles-preset-cv73fe.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 500; --framer-letter-spacing: -.005em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-UyKGg .framer-styles-preset-77jf6b:not(.rich-text-wrapper), .framer-UyKGg .framer-styles-preset-77jf6b.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 22px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 600; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 600; --framer-letter-spacing: -.04em; --framer-line-height: 1em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-UypjI .framer-styles-preset-1jnmo3n:not(.rich-text-wrapper), .framer-UypjI .framer-styles-preset-1jnmo3n.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 500; --framer-letter-spacing: -.005em; --framer-line-height: 1.35em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-SqcxD .framer-styles-preset-wq490r:not(.rich-text-wrapper), .framer-SqcxD .framer-styles-preset-wq490r.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.5em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-SqcxD .framer-styles-preset-wq490r:not(.rich-text-wrapper), .framer-SqcxD .framer-styles-preset-wq490r.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.5em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-kqXGu .framer-styles-preset-dijvbt:not(.rich-text-wrapper), .framer-kqXGu .framer-styles-preset-dijvbt.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 18px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -.01em; --framer-line-height: 1.55em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; --framer-text-wrap: pretty; }
+  .framer-UypjI .framer-styles-preset-1jnmo3n:not(.rich-text-wrapper), .framer-UypjI .framer-styles-preset-1jnmo3n.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 500; --framer-letter-spacing: -.005em; --framer-line-height: 1.35em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-KFa5l .framer-styles-preset-10jw4ek:not(.rich-text-wrapper), .framer-KFa5l .framer-styles-preset-10jw4ek.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -.004em; --framer-line-height: 1.62em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; --framer-text-wrap: pretty; }
+  .framer-Km6aL .framer-styles-preset-xn5z4d:not(.rich-text-wrapper), .framer-Km6aL .framer-styles-preset-xn5z4d.rich-text-wrapper p { --framer-font-family: "Nothing You Could Do", "Nothing You Could Do Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 21px; --framer-font-style: normal; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.25em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-c91b39ba-3db8-4485-8e52-8e065c7457e6); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-UypjI .framer-styles-preset-1jnmo3n:not(.rich-text-wrapper), .framer-UypjI .framer-styles-preset-1jnmo3n.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 500; --framer-letter-spacing: -.005em; --framer-line-height: 1.35em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-SqcxD .framer-styles-preset-wq490r:not(.rich-text-wrapper), .framer-SqcxD .framer-styles-preset-wq490r.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.5em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-KFa5l .framer-styles-preset-10jw4ek:not(.rich-text-wrapper), .framer-KFa5l .framer-styles-preset-10jw4ek.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -.004em; --framer-line-height: 1.62em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; --framer-text-wrap: pretty; }
+  .framer-Km6aL .framer-styles-preset-xn5z4d:not(.rich-text-wrapper), .framer-Km6aL .framer-styles-preset-xn5z4d.rich-text-wrapper p { --framer-font-family: "Nothing You Could Do", "Nothing You Could Do Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 21px; --framer-font-style: normal; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.25em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-c91b39ba-3db8-4485-8e52-8e065c7457e6); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-vaUPW .framer-styles-preset-cv73fe:not(.rich-text-wrapper), .framer-vaUPW .framer-styles-preset-cv73fe.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 500; --framer-letter-spacing: -.005em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-KFa5l .framer-styles-preset-10jw4ek:not(.rich-text-wrapper), .framer-KFa5l .framer-styles-preset-10jw4ek.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -.004em; --framer-line-height: 1.62em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; --framer-text-wrap: pretty; }
+}
+
+@media (max-width: 809px) and (min-width: 0) {
+  .framer-UyKGg .framer-styles-preset-77jf6b:not(.rich-text-wrapper), .framer-UyKGg .framer-styles-preset-77jf6b.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 21px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 600; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 600; --framer-letter-spacing: -.04em; --framer-line-height: 1em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-Km6aL .framer-styles-preset-xn5z4d:not(.rich-text-wrapper), .framer-Km6aL .framer-styles-preset-xn5z4d.rich-text-wrapper p { --framer-font-family: "Nothing You Could Do", "Nothing You Could Do Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 19px; --framer-font-style: normal; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.25em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-c91b39ba-3db8-4485-8e52-8e065c7457e6); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-kqXGu .framer-styles-preset-dijvbt:not(.rich-text-wrapper), .framer-kqXGu .framer-styles-preset-dijvbt.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 17px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -.01em; --framer-line-height: 1.55em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; --framer-text-wrap: pretty; }
+  .framer-KFa5l .framer-styles-preset-10jw4ek:not(.rich-text-wrapper), .framer-KFa5l .framer-styles-preset-10jw4ek.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -.004em; --framer-line-height: 1.62em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; --framer-text-wrap: pretty; }
+  .framer-UypjI .framer-styles-preset-1jnmo3n:not(.rich-text-wrapper), .framer-UypjI .framer-styles-preset-1jnmo3n.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 500; --framer-letter-spacing: -.005em; --framer-line-height: 1.35em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-SqcxD .framer-styles-preset-wq490r:not(.rich-text-wrapper), .framer-SqcxD .framer-styles-preset-wq490r.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.5em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-z7Ewm .framer-styles-preset-1qgharw:not(.rich-text-wrapper), .framer-z7Ewm .framer-styles-preset-1qgharw.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.4em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-7MEgY .framer-styles-preset-rfyyqh:not(.rich-text-wrapper), .framer-7MEgY .framer-styles-preset-rfyyqh.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 500; --framer-letter-spacing: -.005em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-7MEgY .framer-styles-preset-rfyyqh:not(.rich-text-wrapper), .framer-7MEgY .framer-styles-preset-rfyyqh.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 500; --framer-letter-spacing: -.005em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-vaUPW .framer-styles-preset-cv73fe:not(.rich-text-wrapper), .framer-vaUPW .framer-styles-preset-cv73fe.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 500; --framer-letter-spacing: -.005em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-UyKGg .framer-styles-preset-77jf6b:not(.rich-text-wrapper), .framer-UyKGg .framer-styles-preset-77jf6b.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 21px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 600; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 600; --framer-letter-spacing: -.04em; --framer-line-height: 1em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-UypjI .framer-styles-preset-1jnmo3n:not(.rich-text-wrapper), .framer-UypjI .framer-styles-preset-1jnmo3n.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 500; --framer-letter-spacing: -.005em; --framer-line-height: 1.35em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-SqcxD .framer-styles-preset-wq490r:not(.rich-text-wrapper), .framer-SqcxD .framer-styles-preset-wq490r.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.5em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-SqcxD .framer-styles-preset-wq490r:not(.rich-text-wrapper), .framer-SqcxD .framer-styles-preset-wq490r.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.5em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-kqXGu .framer-styles-preset-dijvbt:not(.rich-text-wrapper), .framer-kqXGu .framer-styles-preset-dijvbt.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 17px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -.01em; --framer-line-height: 1.55em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; --framer-text-wrap: pretty; }
+  .framer-UypjI .framer-styles-preset-1jnmo3n:not(.rich-text-wrapper), .framer-UypjI .framer-styles-preset-1jnmo3n.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 500; --framer-letter-spacing: -.005em; --framer-line-height: 1.35em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-KFa5l .framer-styles-preset-10jw4ek:not(.rich-text-wrapper), .framer-KFa5l .framer-styles-preset-10jw4ek.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -.004em; --framer-line-height: 1.62em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; --framer-text-wrap: pretty; }
+  .framer-Km6aL .framer-styles-preset-xn5z4d:not(.rich-text-wrapper), .framer-Km6aL .framer-styles-preset-xn5z4d.rich-text-wrapper p { --framer-font-family: "Nothing You Could Do", "Nothing You Could Do Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 19px; --framer-font-style: normal; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.25em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-c91b39ba-3db8-4485-8e52-8e065c7457e6); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-UypjI .framer-styles-preset-1jnmo3n:not(.rich-text-wrapper), .framer-UypjI .framer-styles-preset-1jnmo3n.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 500; --framer-letter-spacing: -.005em; --framer-line-height: 1.35em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-SqcxD .framer-styles-preset-wq490r:not(.rich-text-wrapper), .framer-SqcxD .framer-styles-preset-wq490r.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.5em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-KFa5l .framer-styles-preset-10jw4ek:not(.rich-text-wrapper), .framer-KFa5l .framer-styles-preset-10jw4ek.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -.004em; --framer-line-height: 1.62em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; --framer-text-wrap: pretty; }
+  .framer-Km6aL .framer-styles-preset-xn5z4d:not(.rich-text-wrapper), .framer-Km6aL .framer-styles-preset-xn5z4d.rich-text-wrapper p { --framer-font-family: "Nothing You Could Do", "Nothing You Could Do Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 19px; --framer-font-style: normal; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.25em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-c91b39ba-3db8-4485-8e52-8e065c7457e6); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-vaUPW .framer-styles-preset-cv73fe:not(.rich-text-wrapper), .framer-vaUPW .framer-styles-preset-cv73fe.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 500; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 500; --framer-letter-spacing: -.005em; --framer-line-height: 1.2em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-KFa5l .framer-styles-preset-10jw4ek:not(.rich-text-wrapper), .framer-KFa5l .framer-styles-preset-10jw4ek.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 16px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: -.004em; --framer-line-height: 1.62em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; --framer-text-wrap: pretty; }
+}
+
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  .framer-0TJ2O .framer-1x0cr8z { padding: 24px 32px 0px; }
+  .framer-0TJ2O .framer-43fcqm { padding: 100px 0px 90px; }
+  .framer-0TJ2O .framer-1p6tcnh { top: 80px; right: 24px; }
+  .framer-0TJ2O .framer-1szcpc6 { flex-direction: column; gap: 40px; }
+  .framer-0TJ2O .framer-1th0ca8 { width: 100%; }
+  .framer-0TJ2O .framer-1px0ytb { flex: 0 0 auto; width: 300px; }
+  .framer-0TJ2O .framer-1wtyyu7 { flex: 0 0 auto; grid-template-columns: repeat(3, minmax(100px, 1fr)); width: 100%; }
+}
+
+@media (max-width: 809.98px) {
+  .framer-0TJ2O .framer-1x0cr8z { padding: 24px 20px 0px; }
+  .framer-0TJ2O .framer-43fcqm { padding: 80px 0px 72px; }
+  .framer-0TJ2O .framer-1szcpc6 { flex-direction: column; gap: 32px; }
+  .framer-0TJ2O .framer-1th0ca8 { width: 100%; }
+  .framer-0TJ2O .framer-1wtyyu7 { flex: 0 0 auto; grid-template-columns: repeat(2, minmax(100px, 1fr)); width: 100%; }
+  .framer-0TJ2O .framer-s59vc7 { flex-direction: column; align-content: flex-start; align-items: flex-start; gap: 16px; }
+  .framer-0TJ2O .framer-tl304b { flex: 0 0 auto; width: 100%; }
+}
+```
+
+## @font-face used
+```css
+@font-face { font-family: "Nothing You Could Do"; src: url("https://fonts.gstatic.com/s/nothingyoucoulddo/v21/oY1B8fbBpaP5OX3DtrRYf_Q2BPB1SnfZb0OMl1ol2Ymo.woff2"); font-style: normal; font-weight: 400; }
+
+@font-face { font-family: "General Sans"; src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/3RZHWSNONLLWJK3RLPEKUZOMM56GO4LJ/BPDRY7AHVI3MCDXXVXTQQ76H3UXA63S3/SB2OEB6IKZPRR6JT4GFJ2TFT6HBB6AZN.woff2"); font-display: swap; font-style: normal; font-weight: 500; }
+
+@font-face { font-family: "General Sans"; src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/KWXO5X3YW4X7OLUMPO4X24HQJGJU7E2Q/VOWUQZS3YLP66ZHPTXAFSH6YACY4WJHT/NIQ54PVBBIWVK3PFSOIOUJSXIJ5WTNDP.woff2"); font-display: swap; font-style: normal; font-weight: 700; }
+
+@font-face { font-family: "General Sans"; src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/IZAMKIKJNFHYAA4XTXOGUSQUJWNXQHPE/2S5HU7TKNAV6MHTRNU2NPZD7U4OT6VKE/HCZ5OQRTYQOAVSHRS6UOFWUZ5CGI6JRO.woff2"); font-display: swap; font-style: italic; font-weight: 700; }
+
+@font-face { font-family: "General Sans"; src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/ST6AL2GVQRSWVDOXZNSHY2SMWYYSVFEK/WJ26NN5JS6IPLBXEKX7WHB7HACXDTAKH/H7W54QQR2V6KL5KMDA2PD2KSQRCZHPRE.woff2"); font-display: swap; font-style: italic; font-weight: 500; }
+
+@font-face { font-family: "General Sans"; src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/MFQT7HFGCR2L5ULQTW6YXYZXXHMPKLJ3/YWQ244D6TACUX5JBKATPOW5I5MGJ3G73/7YY3ZAAE3TRV2LANYOLXNHTPHLXVWTKH.woff2"); font-display: swap; font-style: normal; font-weight: 400; }
+
+@font-face { font-family: "General Sans"; src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/GQOITZI54NH6HDBP26XAMQYTXB4JQ3NQ/VY7SXNCPHYFLQTOFY72GM4OZTBH62U2D/AHPLTG2YASI4OYLGJV4CF3P25VBHPK5X.woff2"); font-display: swap; font-style: italic; font-weight: 400; }
+
+@font-face { font-family: "General Sans"; src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/K46YRH762FH3QJ25IQM3VAXAKCHEXXW4/ISLWQPUZHZF33LRIOTBMFOJL57GBGQ4B/3ZLMEXZEQPLTEPMHTQDAUXP5ZZXCZAEN.woff2"); font-display: swap; font-style: normal; font-weight: 600; }
+
+@font-face { font-family: "General Sans"; src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/T2VB54RK54AYH45QBSFO6FWJJBOGDZQS/WZUJLZL2KK72TQFDHQ6EV4KREZ7WEUL2/6FVUUVSLJPCCVHIJND4LQZIT4MFZBXYJ.woff2"); font-display: swap; font-style: italic; font-weight: 600; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/5vvr9Vy74if2I6bQbJvbw7SY1pQ.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+460-52F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/EOr0mi4hNtlgWNn9if640EZzXCo.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/Y9k9QrlZAqio88Klkmbd8VoMQc.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+1F00-1FFF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/OYrD2tBIBPvoJXiIHnLoOXnY9M.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+370-3FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/JeYwfuaPfZHQhEG8U5gtPDZ7WQ.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+100-24F, U+259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/b6Y37FthZeALduNqHicBT6FutY.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: "General Sans Placeholder"; src: local("Arial"); ascent-override: 99.89%; descent-override: 23.74%; line-gap-override: 9.89%; size-adjust: 101.11%; }
+
+@font-face { font-family: "Inter Placeholder"; src: local("Arial"); ascent-override: 89.79%; descent-override: 22.36%; line-gap-override: 0%; size-adjust: 107.89%; }
+```
+
+## Computed styles of the root element (reference)
+```css
+align-content: center;
+align-items: center;
+background-color: rgb(243, 243, 241);
+bottom: 0px;
+box-sizing: border-box;
+color-scheme: light;
+column-gap: 0px;
+display: flex;
+flex-direction: column;
+flex-shrink: 0;
+font-family: sans-serif;
+font-size: 12px;
+height: 1120.1px;
+justify-content: flow-start;
+left: 0px;
+min-block-size: auto;
+min-height: auto;
+min-inline-size: auto;
+min-width: auto;
+order: 1004;
+overflow-block: clip;
+overflow-inline: clip;
+overflow-x: clip;
+overflow-y: clip;
+padding-left: 70px;
+padding-right: 70px;
+padding-top: 24px;
+position: relative;
+right: 0px;
+row-gap: 0px;
+top: 0px;
+width: 1520.8px;
+--token-c77b3c4e-0daf-46c6-a1b0-29156019496d: #666663;
+--token-6ed4f146-9c65-4a34-9731-24bbc5cd2d84: #fff;
+--token-a6c4d3ac-e23d-40ec-a8aa-401fba6daf03: #1f9d55;
+--token-63bce5a2-cc9e-4b84-81ab-0136a9448f65: #177a42;
+--framer-will-change-filter-override: none;
+--token-35b122a8-143f-4bbe-9c30-d9676beab45c: #e2f4e8;
+--token-6264d4f3-d061-4025-a155-52f4aad9a04d: #fff;
+--token-ad05b486-ab67-4387-a0ab-aa7e8a1fbe03: #ffe7e0;
+--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80: #e1e1dc;
+--token-cc2bdc03-0702-46f4-97a6-e686dbe50809: #e9e9e5;
+--one-if-corner-shape-supported: 1;
+--token-6ffdf947-9ddd-4b9b-874f-1118f381a949: #fff;
+--framer-will-change-override: none;
+--token-b900aef7-a607-473e-99b8-c6a7eeedb202: #161616;
+--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6: #ff5a36;
+--token-c91b39ba-3db8-4485-8e52-8e065c7457e6: #bd3412;
+--token-08778633-4d6c-4acc-8dbc-1246ae67b46d: #ffffffd1;
+--token-4fd07fd4-ad9e-4778-b48f-b10f5ad495cd: #161616;
+--token-9e4da432-c526-4b1d-819d-4f3a1d217ab1: #ff5a36;
+--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458: #fff;
+--token-a7cb814b-9352-440e-969e-9a9a99a2306b: #ffffff3d;
+--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab: #4a4a47;
+--token-ab593aa5-be52-45df-9362-7b231be195b0: #cdcdc6;
+--token-08df7120-b482-433c-a96e-0a10eaf6af46: #f3f3f1;
+--framer-aspect-ratio-supported: auto;
+--token-60dcf757-8d59-4bbf-b536-cb09525c13d3: #b9b9b4;
+--token-ea8a9848-2ab8-4548-be31-fee844a56aac: #ffffffdb;
+```
+
+## Fonts
+Font stacks in use: sans-serif | "Nothing You Could Do", "Nothing You Could Do Placeholder", sans-serif | "General Sans", sans-serif | "General Sans", "General Sans Placeholder", sans-serif | "General Sans"
+
+
+## Assets
+Images: none
+

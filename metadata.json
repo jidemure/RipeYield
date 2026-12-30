@@ -1,0 +1,6 @@
+{
+  "name": "Ripeyield",
+  "description": "Websites, landing pages, sales funnels, web apps, and automations built by Joel Oris for US home service businesses — more calls, booked jobs, and less admin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

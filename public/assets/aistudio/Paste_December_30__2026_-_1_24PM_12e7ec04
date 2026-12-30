@@ -1,0 +1,1775 @@
+# Replicate this UI component
+
+Source page: https://web-designer-template.framer.website/
+Component: <div> — rendered size 1521×84px at a 1536px-wide viewport
+
+## Instructions for the coding agent
+Recreate this component as faithfully as possible in my project (use my existing framework / styling approach, e.g. React + Tailwind if that's what I use). Match layout, spacing, typography, colors, borders, shadows, hover/focus states, transitions and responsive behavior. Swap the sample text/images for placeholders unless told otherwise.
+
+## HTML
+```html
+<div role="region" aria-label="Client results" style="width: 100%; overflow: hidden; font-family: &quot;General Sans&quot;, sans-serif; padding: 24px 0px; border-bottom: 1px solid var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); mask-image: linear-gradient(90deg, transparent 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 88%, transparent 100%);">
+  <div style="display: flex; width: max-content; will-change: transform;">
+    <div role="list" style="display: flex; align-items: center; flex-shrink: 0;">
+      <div role="listitem" style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/6nqnabwYjZYlJWQaanxCrJKIIcs.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">+41% online bookings</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Sofia Marín, Olmo</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div role="listitem" style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/jyTtHvkvHmiE8xdcpYiFVtZ8aig.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">3x trip enquiries</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Daniel Osei, Saltway</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div role="listitem" style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/GpIYXxdgNLiP5XRngm8lXMs7SI4.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">+56% booked calls</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Mark Hendricks, Hale & Finch</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div role="listitem" style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/mQTirsRwVav0UEd8lmQrb30rZA.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">2x project enquiries</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Leah Brooks, Fold Architects</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div role="listitem" style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/wA9CEXveDii9wz4lLv1zUzgOVo.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">18k waitlist sign-ups</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Ethan Cole, Forkful</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div role="listitem" style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/WQilwZ242jaSJiJdpDcGWIzhsw.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">+27% direct bookings</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Elena Russo, Casa Orla</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+    </div>
+    <div aria-hidden="true" style="display: flex; align-items: center; flex-shrink: 0;">
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/6nqnabwYjZYlJWQaanxCrJKIIcs.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">+41% online bookings</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Sofia Marín, Olmo</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/jyTtHvkvHmiE8xdcpYiFVtZ8aig.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">3x trip enquiries</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Daniel Osei, Saltway</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/GpIYXxdgNLiP5XRngm8lXMs7SI4.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">+56% booked calls</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Mark Hendricks, Hale & Finch</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/mQTirsRwVav0UEd8lmQrb30rZA.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">2x project enquiries</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Leah Brooks, Fold Architects</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/wA9CEXveDii9wz4lLv1zUzgOVo.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">18k waitlist sign-ups</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Ethan Cole, Forkful</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/WQilwZ242jaSJiJdpDcGWIzhsw.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">+27% direct bookings</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Elena Russo, Casa Orla</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+    </div>
+    <div aria-hidden="true" style="display: flex; align-items: center; flex-shrink: 0;">
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/6nqnabwYjZYlJWQaanxCrJKIIcs.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">+41% online bookings</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Sofia Marín, Olmo</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/jyTtHvkvHmiE8xdcpYiFVtZ8aig.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">3x trip enquiries</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Daniel Osei, Saltway</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/GpIYXxdgNLiP5XRngm8lXMs7SI4.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">+56% booked calls</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Mark Hendricks, Hale & Finch</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/mQTirsRwVav0UEd8lmQrb30rZA.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">2x project enquiries</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Leah Brooks, Fold Architects</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/wA9CEXveDii9wz4lLv1zUzgOVo.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">18k waitlist sign-ups</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Ethan Cole, Forkful</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/WQilwZ242jaSJiJdpDcGWIzhsw.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">+27% direct bookings</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Elena Russo, Casa Orla</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+    </div>
+  </div>
+</div>
+```
+
+## CSS rules that apply to this component (from the page's stylesheets)
+```css
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+```
+
+## Computed styles of the root element (reference)
+```css
+border-bottom-color: rgb(225, 225, 220);
+border-bottom-style: solid;
+border-bottom-width: 0.8px;
+box-sizing: border-box;
+color-scheme: light;
+font-family: "General Sans", sans-serif;
+font-size: 12px;
+height: 83.8px;
+mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 88%, rgba(0, 0, 0, 0) 100%);
+overflow-block: hidden;
+overflow-inline: hidden;
+overflow-x: hidden;
+overflow-y: hidden;
+padding-bottom: 24px;
+padding-top: 24px;
+width: 1520.8px;
+--token-c77b3c4e-0daf-46c6-a1b0-29156019496d: #666663;
+--token-6ed4f146-9c65-4a34-9731-24bbc5cd2d84: #fff;
+--token-a6c4d3ac-e23d-40ec-a8aa-401fba6daf03: #1f9d55;
+--token-6264d4f3-d061-4025-a155-52f4aad9a04d: #fff;
+--token-63bce5a2-cc9e-4b84-81ab-0136a9448f65: #177a42;
+--token-35b122a8-143f-4bbe-9c30-d9676beab45c: #e2f4e8;
+--framer-will-change-filter-override: none;
+--token-ad05b486-ab67-4387-a0ab-aa7e8a1fbe03: #ffe7e0;
+--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80: #e1e1dc;
+--one-if-corner-shape-supported: 1;
+--token-cc2bdc03-0702-46f4-97a6-e686dbe50809: #e9e9e5;
+--token-6ffdf947-9ddd-4b9b-874f-1118f381a949: #fff;
+--framer-will-change-override: none;
+--token-b900aef7-a607-473e-99b8-c6a7eeedb202: #161616;
+--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6: #ff5a36;
+--token-c91b39ba-3db8-4485-8e52-8e065c7457e6: #bd3412;
+--token-08778633-4d6c-4acc-8dbc-1246ae67b46d: #ffffffd1;
+--token-4fd07fd4-ad9e-4778-b48f-b10f5ad495cd: #161616;
+--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458: #fff;
+--token-9e4da432-c526-4b1d-819d-4f3a1d217ab1: #ff5a36;
+--token-a7cb814b-9352-440e-969e-9a9a99a2306b: #ffffff3d;
+--token-ab593aa5-be52-45df-9362-7b231be195b0: #cdcdc6;
+--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab: #4a4a47;
+--token-08df7120-b482-433c-a96e-0a10eaf6af46: #f3f3f1;
+--framer-aspect-ratio-supported: auto;
+--token-60dcf757-8d59-4bbf-b536-cb09525c13d3: #b9b9b4;
+--token-ea8a9848-2ab8-4548-be31-fee844a56aac: #ffffffdb;
+```
+
+## Fonts
+Font stacks in use: "General Sans", sans-serif
+
+
+## Assets
+Images:
+- https://framerusercontent.com/images/6nqnabwYjZYlJWQaanxCrJKIIcs.jpg?width=200&height=200
+- https://framerusercontent.com/images/jyTtHvkvHmiE8xdcpYiFVtZ8aig.jpg?width=200&height=200
+- https://framerusercontent.com/images/GpIYXxdgNLiP5XRngm8lXMs7SI4.jpg?width=200&height=200
+- https://framerusercontent.com/images/mQTirsRwVav0UEd8lmQrb30rZA.jpg?width=200&height=200
+- https://framerusercontent.com/images/wA9CEXveDii9wz4lLv1zUzgOVo.jpg?width=200&height=200
+- https://framerusercontent.com/images/WQilwZ242jaSJiJdpDcGWIzhsw.jpg?width=200&height=200
+
+
+# Replicate this UI component
+
+Source page: https://web-designer-template.framer.website/
+Component: <div class="framer-1tcyt6w"> — rendered size 1521×494px at a 1536px-wide viewport
+
+## Instructions for the coding agent
+Recreate this component as faithfully as possible in my project (use my existing framework / styling approach, e.g. React + Tailwind if that's what I use). Match layout, spacing, typography, colors, borders, shadows, hover/focus states, transitions and responsive behavior. Swap the sample text/images for placeholders unless told otherwise.
+
+## HTML
+```html
+<div class="framer-1tcyt6w" data-framer-name="Quote Body">
+  <div class="framer-1fwzsu2" data-framer-name="Container">
+    <div class="framer-af0pgc-container" data-code-component-plugin-id="api" data-framer-name="Review Picker" name="Review Picker">
+      <div style="width: 100%; display: grid; grid-template-columns: minmax(0px, 1fr) 380px; gap: 90px; align-items: end; font-family: &quot;General Sans&quot;, sans-serif;">
+        <figure aria-live="polite" style="margin: 0px; opacity: 1; transform: translateY(0px); transition: opacity 0.26s, transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);">
+          <blockquote style="margin: 0px; font-size: 46px; font-weight: 500; line-height: 1.16; letter-spacing: -0.035em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); text-wrap: balance;">
+            “
+            Our old site was a PDF menu and a phone number. Now people book a table from Instagram in two taps, and Tuesday nights are full.
+            ”
+          </blockquote>
+          <figcaption style="display: flex; align-items: center; gap: 14px; margin-top: 36px; flex-wrap: wrap;">
+            <img src="https://framerusercontent.com/images/kGe5dF5DvzfYhDZeb4qv1QT75Y.jpg?width=900&height=1125" alt="" style="width: 52px; height: 52px; border-radius: 26px; object-fit: cover;">
+            <span style="display: flex; flex-direction: column; gap: 2px;">
+              <span style="font-size: 16px; font-weight: 500; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">Sofia Marín</span>
+              <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Owner, Olmo</span>
+            </span>
+            <span style="margin-left: auto; padding: 8px 14px; border-radius: 999px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); color: var(--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458); font-size: 15px; font-weight: 500; white-space: nowrap;">+41% online bookings</span>
+          </figcaption>
+        </figure>
+        <div>
+          <div role="tablist" aria-label="Client reviews" style="display: grid; grid-template-columns: repeat(3, 112px); gap: 12px; justify-content: start;">
+            <button type="button" role="tab" aria-selected="true" aria-label="Sofia Marín" style="position: relative; width: 112px; height: 112px; aspect-ratio: 1 / 1; padding: 0px; border: 0px; border-radius: 14px; background: var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); cursor: pointer; overflow: visible;">
+              <span style="position: absolute; inset: 0px; border-radius: 14px; background-image: url(&quot;https://framerusercontent.com/images/kGe5dF5DvzfYhDZeb4qv1QT75Y.jpg?width=900&height=1125&quot;); background-size: cover; background-position: center 25%; filter: none; opacity: 1; transform: scale(1); transition: filter 0.5s, opacity 0.5s, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);"></span>
+              <svg viewBox="0 0 36 36" aria-hidden="true" style="position: absolute; left: -6px; top: -6px; width: calc(100% + 12px); height: calc(100% + 12px); pointer-events: none;">
+                <rect x="1" y="1" width="34" height="34" rx="6" pathLength="100" fill="none" stroke="var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80)" stroke-width="1" vector-effect="non-scaling-stroke"></rect>
+                <rect x="1" y="1" width="34" height="34" rx="6" pathLength="100" fill="none" stroke="var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6)" stroke-width="2.5" stroke-dasharray="100" stroke-dashoffset="100" vector-effect="non-scaling-stroke"></rect>
+              </svg>
+            </button>
+            <button type="button" role="tab" aria-selected="false" aria-label="Daniel Osei" style="position: relative; width: 112px; height: 112px; aspect-ratio: 1 / 1; padding: 0px; border: 0px; border-radius: 14px; background: var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); cursor: pointer; overflow: visible;">
+              <span style="position: absolute; inset: 0px; border-radius: 14px; background-image: url(&quot;https://framerusercontent.com/images/Xh0IeAL7WPQKBGn5pvmveue4.jpg?width=900&height=1125&quot;); background-size: cover; background-position: center 25%; filter: grayscale(1); opacity: 0.55; transform: scale(0.94); transition: filter 0.5s, opacity 0.5s, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);"></span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" aria-label="Mark Hendricks" style="position: relative; width: 112px; height: 112px; aspect-ratio: 1 / 1; padding: 0px; border: 0px; border-radius: 14px; background: var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); cursor: pointer; overflow: visible;">
+              <span style="position: absolute; inset: 0px; border-radius: 14px; background-image: url(&quot;https://framerusercontent.com/images/trclrO63vgjhaXaS1FIce4FVNdg.jpg?width=900&height=1125&quot;); background-size: cover; background-position: center 25%; filter: grayscale(1); opacity: 0.55; transform: scale(0.94); transition: filter 0.5s, opacity 0.5s, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);"></span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" aria-label="Leah Brooks" style="position: relative; width: 112px; height: 112px; aspect-ratio: 1 / 1; padding: 0px; border: 0px; border-radius: 14px; background: var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); cursor: pointer; overflow: visible;">
+              <span style="position: absolute; inset: 0px; border-radius: 14px; background-image: url(&quot;https://framerusercontent.com/images/9ueBoNKl78haSBLWKn7XGMxxKI.jpg?width=900&height=1125&quot;); background-size: cover; background-position: center 25%; filter: grayscale(1); opacity: 0.55; transform: scale(0.94); transition: filter 0.5s, opacity 0.5s, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);"></span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" aria-label="Ethan Cole" style="position: relative; width: 112px; height: 112px; aspect-ratio: 1 / 1; padding: 0px; border: 0px; border-radius: 14px; background: var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); cursor: pointer; overflow: visible;">
+              <span style="position: absolute; inset: 0px; border-radius: 14px; background-image: url(&quot;https://framerusercontent.com/images/NWpN0R3LnMmTYKHokBrpn7Ey184.jpg?width=900&height=1125&quot;); background-size: cover; background-position: center 25%; filter: grayscale(1); opacity: 0.55; transform: scale(0.94); transition: filter 0.5s, opacity 0.5s, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);"></span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" aria-label="Elena Russo" style="position: relative; width: 112px; height: 112px; aspect-ratio: 1 / 1; padding: 0px; border: 0px; border-radius: 14px; background: var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); cursor: pointer; overflow: visible;">
+              <span style="position: absolute; inset: 0px; border-radius: 14px; background-image: url(&quot;https://framerusercontent.com/images/BbWF7IJqKdAGGKmniwD6ogPflNY.jpg?width=900&height=1125&quot;); background-size: cover; background-position: center 25%; filter: grayscale(1); opacity: 0.55; transform: scale(0.94); transition: filter 0.5s, opacity 0.5s, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);"></span>
+            </button>
+          </div>
+          <div style="display: flex; gap: 10px; margin-top: 22px;">
+            <button type="button" aria-label="Previous review" style="width: 44px; height: 44px; border-radius: 22px; border: 1px solid var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); background: none; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0px;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="transform: scaleX(-1);">
+                <path d="M3.5 11h14.3l-5.4-5.4 1.4-1.4 7.8 7.8-7.8 7.8-1.4-1.4 5.4-5.4H3.5z"></path>
+              </svg>
+            </button>
+            <button type="button" aria-label="Next review" style="width: 44px; height: 44px; border-radius: 22px; border: 1px solid var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); background: none; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0px;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="transform: none;">
+                <path d="M3.5 11h14.3l-5.4-5.4 1.4-1.4 7.8 7.8-7.8 7.8-1.4-1.4 5.4-5.4H3.5z"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+```
+
+## CSS rules that apply to this component (from the page's stylesheets)
+```css
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+h1, h2, h3, h4, h5, h6, p, figure { margin: 0px; }
+body, input, textarea, select, button { font-family: sans-serif; font-size: 12px; }
+.framer-XRpXv .framer-9o136a, .framer-XRpXv .framer-jb88ya, .framer-XRpXv .framer-1fwzsu2, .framer-XRpXv .framer-1rhhr61 { flex-flow: column; flex: 0 0 auto; place-content: flex-start; align-items: flex-start; gap: 0px; width: 100%; max-width: 1300px; height: min-content; padding: 0px; display: flex; position: relative; }
+.framer-XRpXv .framer-jzyf29-container, .framer-XRpXv .framer-1yxkkky-container, .framer-XRpXv .framer-m1mow8-container, .framer-XRpXv .framer-vf2k7d-container, .framer-XRpXv .framer-af0pgc-container, .framer-XRpXv .framer-1qwf76u-container, .framer-XRpXv .framer-1dqey8u-container, .framer-XRpXv .framer-10qh7np-container { flex: 0 0 auto; width: 100%; height: auto; position: relative; }
+.framer-XRpXv .framer-1tcyt6w { flex-flow: column; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 0px; width: 100%; height: min-content; padding: 96px 70px; display: flex; position: relative; }
+
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  .framer-XRpXv .framer-1tcyt6w { padding: 72px 32px; }
+}
+
+@media (max-width: 809.98px) {
+  .framer-XRpXv .framer-1tcyt6w { padding: 52px 20px; }
+}
+```
+
+## Computed styles of the root element (reference)
+```css
+align-content: center;
+align-items: center;
+bottom: 0px;
+box-sizing: border-box;
+color-scheme: light;
+column-gap: 0px;
+display: flex;
+flex-direction: column;
+flex-shrink: 0;
+font-family: sans-serif;
+font-size: 12px;
+height: 494px;
+justify-content: flow-start;
+left: 0px;
+min-block-size: auto;
+min-height: auto;
+min-inline-size: auto;
+min-width: auto;
+padding-bottom: 96px;
+padding-left: 70px;
+padding-right: 70px;
+padding-top: 96px;
+position: relative;
+right: 0px;
+row-gap: 0px;
+top: 0px;
+width: 1520.8px;
+--token-c77b3c4e-0daf-46c6-a1b0-29156019496d: #666663;
+--token-6ed4f146-9c65-4a34-9731-24bbc5cd2d84: #fff;
+--token-a6c4d3ac-e23d-40ec-a8aa-401fba6daf03: #1f9d55;
+--token-6264d4f3-d061-4025-a155-52f4aad9a04d: #fff;
+--token-63bce5a2-cc9e-4b84-81ab-0136a9448f65: #177a42;
+--token-35b122a8-143f-4bbe-9c30-d9676beab45c: #e2f4e8;
+--framer-will-change-filter-override: none;
+--token-ad05b486-ab67-4387-a0ab-aa7e8a1fbe03: #ffe7e0;
+--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80: #e1e1dc;
+--one-if-corner-shape-supported: 1;
+--token-cc2bdc03-0702-46f4-97a6-e686dbe50809: #e9e9e5;
+--token-6ffdf947-9ddd-4b9b-874f-1118f381a949: #fff;
+--framer-will-change-override: none;
+--token-b900aef7-a607-473e-99b8-c6a7eeedb202: #161616;
+--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6: #ff5a36;
+--token-c91b39ba-3db8-4485-8e52-8e065c7457e6: #bd3412;
+--token-08778633-4d6c-4acc-8dbc-1246ae67b46d: #ffffffd1;
+--token-4fd07fd4-ad9e-4778-b48f-b10f5ad495cd: #161616;
+--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458: #fff;
+--token-9e4da432-c526-4b1d-819d-4f3a1d217ab1: #ff5a36;
+--token-a7cb814b-9352-440e-969e-9a9a99a2306b: #ffffff3d;
+--token-ab593aa5-be52-45df-9362-7b231be195b0: #cdcdc6;
+--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab: #4a4a47;
+--token-08df7120-b482-433c-a96e-0a10eaf6af46: #f3f3f1;
+--framer-aspect-ratio-supported: auto;
+--token-60dcf757-8d59-4bbf-b536-cb09525c13d3: #b9b9b4;
+--token-ea8a9848-2ab8-4548-be31-fee844a56aac: #ffffffdb;
+```
+
+## Fonts
+Font stacks in use: sans-serif | "General Sans", sans-serif
+
+
+## Assets
+Images:
+- https://framerusercontent.com/images/kGe5dF5DvzfYhDZeb4qv1QT75Y.jpg?width=900&height=1125
+
+Background images:
+- https://framerusercontent.com/images/kGe5dF5DvzfYhDZeb4qv1QT75Y.jpg?width=900&height=1125
+- https://framerusercontent.com/images/Xh0IeAL7WPQKBGn5pvmveue4.jpg?width=900&height=1125
+- https://framerusercontent.com/images/trclrO63vgjhaXaS1FIce4FVNdg.jpg?width=900&height=1125
+- https://framerusercontent.com/images/9ueBoNKl78haSBLWKn7XGMxxKI.jpg?width=900&height=1125
+- https://framerusercontent.com/images/NWpN0R3LnMmTYKHokBrpn7Ey184.jpg?width=900&height=1125
+- https://framerusercontent.com/images/BbWF7IJqKdAGGKmniwD6ogPflNY.jpg?width=900&height=1125
+
+# Replicate this UI component
+
+Source page: https://web-designer-template.framer.website/
+Component: <div> — rendered size 1521×84px at a 1536px-wide viewport
+
+## Instructions for the coding agent
+Recreate this component as faithfully as possible in my project (use my existing framework / styling approach, e.g. React + Tailwind if that's what I use). Match layout, spacing, typography, colors, borders, shadows, hover/focus states, transitions and responsive behavior. Swap the sample text/images for placeholders unless told otherwise.
+
+## HTML
+```html
+<div role="region" aria-label="Client results" style="width: 100%; overflow: hidden; font-family: &quot;General Sans&quot;, sans-serif; padding: 24px 0px; border-top: 1px solid var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); mask-image: linear-gradient(90deg, transparent 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 88%, transparent 100%);">
+  <div style="display: flex; width: max-content; will-change: transform;">
+    <div role="list" style="display: flex; align-items: center; flex-shrink: 0;">
+      <div role="listitem" style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/WQilwZ242jaSJiJdpDcGWIzhsw.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">+27% direct bookings</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Elena Russo, Casa Orla</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div role="listitem" style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/mQTirsRwVav0UEd8lmQrb30rZA.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">2x project enquiries</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Leah Brooks, Fold Architects</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div role="listitem" style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/jyTtHvkvHmiE8xdcpYiFVtZ8aig.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">3x trip enquiries</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Daniel Osei, Saltway</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div role="listitem" style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/wA9CEXveDii9wz4lLv1zUzgOVo.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">18k waitlist sign-ups</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Ethan Cole, Forkful</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div role="listitem" style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/GpIYXxdgNLiP5XRngm8lXMs7SI4.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">+56% booked calls</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Mark Hendricks, Hale & Finch</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div role="listitem" style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/6nqnabwYjZYlJWQaanxCrJKIIcs.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">+41% online bookings</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Sofia Marín, Olmo</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+    </div>
+    <div aria-hidden="true" style="display: flex; align-items: center; flex-shrink: 0;">
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/WQilwZ242jaSJiJdpDcGWIzhsw.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">+27% direct bookings</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Elena Russo, Casa Orla</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/mQTirsRwVav0UEd8lmQrb30rZA.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">2x project enquiries</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Leah Brooks, Fold Architects</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/jyTtHvkvHmiE8xdcpYiFVtZ8aig.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">3x trip enquiries</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Daniel Osei, Saltway</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/wA9CEXveDii9wz4lLv1zUzgOVo.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">18k waitlist sign-ups</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Ethan Cole, Forkful</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/GpIYXxdgNLiP5XRngm8lXMs7SI4.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">+56% booked calls</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Mark Hendricks, Hale & Finch</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/6nqnabwYjZYlJWQaanxCrJKIIcs.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">+41% online bookings</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Sofia Marín, Olmo</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+    </div>
+    <div aria-hidden="true" style="display: flex; align-items: center; flex-shrink: 0;">
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/WQilwZ242jaSJiJdpDcGWIzhsw.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">+27% direct bookings</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Elena Russo, Casa Orla</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/mQTirsRwVav0UEd8lmQrb30rZA.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">2x project enquiries</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Leah Brooks, Fold Architects</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/jyTtHvkvHmiE8xdcpYiFVtZ8aig.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">3x trip enquiries</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Daniel Osei, Saltway</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/wA9CEXveDii9wz4lLv1zUzgOVo.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">18k waitlist sign-ups</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Ethan Cole, Forkful</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/GpIYXxdgNLiP5XRngm8lXMs7SI4.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">+56% booked calls</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Mark Hendricks, Hale & Finch</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+      <div style="display: flex; align-items: center; flex-shrink: 0;">
+        <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+          <img src="https://framerusercontent.com/images/6nqnabwYjZYlJWQaanxCrJKIIcs.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+          <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">+41% online bookings</span>
+          <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Sofia Marín, Olmo</span>
+        </div>
+        <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+      </div>
+    </div>
+  </div>
+</div>
+```
+
+## CSS rules that apply to this component (from the page's stylesheets)
+```css
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+```
+
+## Computed styles of the root element (reference)
+```css
+border-top-color: rgb(225, 225, 220);
+border-top-style: solid;
+border-top-width: 0.8px;
+box-sizing: border-box;
+color-scheme: light;
+font-family: "General Sans", sans-serif;
+font-size: 12px;
+height: 83.8px;
+mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 12%, rgb(0, 0, 0) 88%, rgba(0, 0, 0, 0) 100%);
+overflow-block: hidden;
+overflow-inline: hidden;
+overflow-x: hidden;
+overflow-y: hidden;
+padding-bottom: 24px;
+padding-top: 24px;
+width: 1520.8px;
+--token-c77b3c4e-0daf-46c6-a1b0-29156019496d: #666663;
+--token-6ed4f146-9c65-4a34-9731-24bbc5cd2d84: #fff;
+--token-a6c4d3ac-e23d-40ec-a8aa-401fba6daf03: #1f9d55;
+--token-6264d4f3-d061-4025-a155-52f4aad9a04d: #fff;
+--token-63bce5a2-cc9e-4b84-81ab-0136a9448f65: #177a42;
+--token-35b122a8-143f-4bbe-9c30-d9676beab45c: #e2f4e8;
+--framer-will-change-filter-override: none;
+--token-ad05b486-ab67-4387-a0ab-aa7e8a1fbe03: #ffe7e0;
+--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80: #e1e1dc;
+--one-if-corner-shape-supported: 1;
+--token-cc2bdc03-0702-46f4-97a6-e686dbe50809: #e9e9e5;
+--token-6ffdf947-9ddd-4b9b-874f-1118f381a949: #fff;
+--framer-will-change-override: none;
+--token-b900aef7-a607-473e-99b8-c6a7eeedb202: #161616;
+--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6: #ff5a36;
+--token-c91b39ba-3db8-4485-8e52-8e065c7457e6: #bd3412;
+--token-08778633-4d6c-4acc-8dbc-1246ae67b46d: #ffffffd1;
+--token-4fd07fd4-ad9e-4778-b48f-b10f5ad495cd: #161616;
+--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458: #fff;
+--token-9e4da432-c526-4b1d-819d-4f3a1d217ab1: #ff5a36;
+--token-a7cb814b-9352-440e-969e-9a9a99a2306b: #ffffff3d;
+--token-ab593aa5-be52-45df-9362-7b231be195b0: #cdcdc6;
+--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab: #4a4a47;
+--token-08df7120-b482-433c-a96e-0a10eaf6af46: #f3f3f1;
+--framer-aspect-ratio-supported: auto;
+--token-60dcf757-8d59-4bbf-b536-cb09525c13d3: #b9b9b4;
+--token-ea8a9848-2ab8-4548-be31-fee844a56aac: #ffffffdb;
+```
+
+## Fonts
+Font stacks in use: "General Sans", sans-serif
+
+
+## Assets
+Images:
+- https://framerusercontent.com/images/WQilwZ242jaSJiJdpDcGWIzhsw.jpg?width=200&height=200
+- https://framerusercontent.com/images/mQTirsRwVav0UEd8lmQrb30rZA.jpg?width=200&height=200
+- https://framerusercontent.com/images/jyTtHvkvHmiE8xdcpYiFVtZ8aig.jpg?width=200&height=200
+- https://framerusercontent.com/images/wA9CEXveDii9wz4lLv1zUzgOVo.jpg?width=200&height=200
+- https://framerusercontent.com/images/GpIYXxdgNLiP5XRngm8lXMs7SI4.jpg?width=200&height=200
+- https://framerusercontent.com/images/6nqnabwYjZYlJWQaanxCrJKIIcs.jpg?width=200&height=200
+
+# Replicate this UI component
+
+Source page: https://web-designer-template.framer.website/
+Component: <blockquote> — rendered size 830×213px at a 1536px-wide viewport
+
+## Instructions for the coding agent
+Recreate this component as faithfully as possible in my project (use my existing framework / styling approach, e.g. React + Tailwind if that's what I use). Match layout, spacing, typography, colors, borders, shadows, hover/focus states, transitions and responsive behavior. Swap the sample text/images for placeholders unless told otherwise.
+
+## HTML
+```html
+<blockquote style="margin: 0px; font-size: 46px; font-weight: 500; line-height: 1.16; letter-spacing: -0.035em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); text-wrap: balance;">
+  “
+  Our old site was a PDF menu and a phone number. Now people book a table from Instagram in two taps, and Tuesday nights are full.
+  ”
+</blockquote>
+```
+
+## CSS rules that apply to this component (from the page's stylesheets)
+```css
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+```
+
+## Computed styles of the root element (reference)
+```css
+border-bottom-color: rgb(22, 22, 22);
+border-left-color: rgb(22, 22, 22);
+border-right-color: rgb(22, 22, 22);
+border-top-color: rgb(22, 22, 22);
+box-sizing: border-box;
+caret-color: rgb(22, 22, 22);
+color: rgb(22, 22, 22);
+color-scheme: light;
+column-rule-color: rgb(22, 22, 22);
+font-family: "General Sans", sans-serif;
+font-size: 46px;
+font-weight: 500;
+height: 213.4px;
+letter-spacing: -1.61px;
+line-height: 53.36px;
+margin-bottom: 0px;
+margin-left: 0px;
+margin-right: 0px;
+margin-top: 0px;
+outline-color: rgb(22, 22, 22);
+row-rule-color: rgb(22, 22, 22);
+text-decoration-color: rgb(22, 22, 22);
+text-emphasis-color: rgb(22, 22, 22);
+text-wrap-style: balance;
+width: 830px;
+--token-c77b3c4e-0daf-46c6-a1b0-29156019496d: #666663;
+--token-6ed4f146-9c65-4a34-9731-24bbc5cd2d84: #fff;
+--token-a6c4d3ac-e23d-40ec-a8aa-401fba6daf03: #1f9d55;
+--token-6264d4f3-d061-4025-a155-52f4aad9a04d: #fff;
+--token-63bce5a2-cc9e-4b84-81ab-0136a9448f65: #177a42;
+--token-35b122a8-143f-4bbe-9c30-d9676beab45c: #e2f4e8;
+--framer-will-change-filter-override: none;
+--token-ad05b486-ab67-4387-a0ab-aa7e8a1fbe03: #ffe7e0;
+--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80: #e1e1dc;
+--one-if-corner-shape-supported: 1;
+--token-cc2bdc03-0702-46f4-97a6-e686dbe50809: #e9e9e5;
+--token-6ffdf947-9ddd-4b9b-874f-1118f381a949: #fff;
+--framer-will-change-override: none;
+--token-b900aef7-a607-473e-99b8-c6a7eeedb202: #161616;
+--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6: #ff5a36;
+--token-c91b39ba-3db8-4485-8e52-8e065c7457e6: #bd3412;
+--token-08778633-4d6c-4acc-8dbc-1246ae67b46d: #ffffffd1;
+--token-4fd07fd4-ad9e-4778-b48f-b10f5ad495cd: #161616;
+--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458: #fff;
+--token-9e4da432-c526-4b1d-819d-4f3a1d217ab1: #ff5a36;
+--token-a7cb814b-9352-440e-969e-9a9a99a2306b: #ffffff3d;
+--token-ab593aa5-be52-45df-9362-7b231be195b0: #cdcdc6;
+--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab: #4a4a47;
+--token-08df7120-b482-433c-a96e-0a10eaf6af46: #f3f3f1;
+--framer-aspect-ratio-supported: auto;
+--token-60dcf757-8d59-4bbf-b536-cb09525c13d3: #b9b9b4;
+--token-ea8a9848-2ab8-4548-be31-fee844a56aac: #ffffffdb;
+```
+
+## Fonts
+Font stacks in use: "General Sans", sans-serif
+
+
+## Assets
+Images: none
+
+# Replicate this UI component
+
+Source page: https://web-designer-template.framer.website/
+Component: <blockquote> — rendered size 830×213px at a 1536px-wide viewport
+
+## Instructions for the coding agent
+Recreate this component as faithfully as possible in my project (use my existing framework / styling approach, e.g. React + Tailwind if that's what I use). Match layout, spacing, typography, colors, borders, shadows, hover/focus states, transitions and responsive behavior. Swap the sample text/images for placeholders unless told otherwise.
+
+## HTML
+```html
+<blockquote style="margin: 0px; font-size: 46px; font-weight: 500; line-height: 1.16; letter-spacing: -0.035em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); text-wrap: balance;">
+  “
+  Our old site was a PDF menu and a phone number. Now people book a table from Instagram in two taps, and Tuesday nights are full.
+  ”
+</blockquote>
+```
+
+## CSS rules that apply to this component (from the page's stylesheets)
+```css
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+```
+
+## Computed styles of the root element (reference)
+```css
+border-bottom-color: rgb(22, 22, 22);
+border-left-color: rgb(22, 22, 22);
+border-right-color: rgb(22, 22, 22);
+border-top-color: rgb(22, 22, 22);
+box-sizing: border-box;
+caret-color: rgb(22, 22, 22);
+color: rgb(22, 22, 22);
+color-scheme: light;
+column-rule-color: rgb(22, 22, 22);
+font-family: "General Sans", sans-serif;
+font-size: 46px;
+font-weight: 500;
+height: 213.4px;
+letter-spacing: -1.61px;
+line-height: 53.36px;
+margin-bottom: 0px;
+margin-left: 0px;
+margin-right: 0px;
+margin-top: 0px;
+outline-color: rgb(22, 22, 22);
+row-rule-color: rgb(22, 22, 22);
+text-decoration-color: rgb(22, 22, 22);
+text-emphasis-color: rgb(22, 22, 22);
+text-wrap-style: balance;
+width: 830px;
+--token-c77b3c4e-0daf-46c6-a1b0-29156019496d: #666663;
+--token-6ed4f146-9c65-4a34-9731-24bbc5cd2d84: #fff;
+--token-a6c4d3ac-e23d-40ec-a8aa-401fba6daf03: #1f9d55;
+--token-6264d4f3-d061-4025-a155-52f4aad9a04d: #fff;
+--token-63bce5a2-cc9e-4b84-81ab-0136a9448f65: #177a42;
+--token-35b122a8-143f-4bbe-9c30-d9676beab45c: #e2f4e8;
+--framer-will-change-filter-override: none;
+--token-ad05b486-ab67-4387-a0ab-aa7e8a1fbe03: #ffe7e0;
+--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80: #e1e1dc;
+--one-if-corner-shape-supported: 1;
+--token-cc2bdc03-0702-46f4-97a6-e686dbe50809: #e9e9e5;
+--token-6ffdf947-9ddd-4b9b-874f-1118f381a949: #fff;
+--framer-will-change-override: none;
+--token-b900aef7-a607-473e-99b8-c6a7eeedb202: #161616;
+--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6: #ff5a36;
+--token-c91b39ba-3db8-4485-8e52-8e065c7457e6: #bd3412;
+--token-08778633-4d6c-4acc-8dbc-1246ae67b46d: #ffffffd1;
+--token-4fd07fd4-ad9e-4778-b48f-b10f5ad495cd: #161616;
+--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458: #fff;
+--token-9e4da432-c526-4b1d-819d-4f3a1d217ab1: #ff5a36;
+--token-a7cb814b-9352-440e-969e-9a9a99a2306b: #ffffff3d;
+--token-ab593aa5-be52-45df-9362-7b231be195b0: #cdcdc6;
+--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab: #4a4a47;
+--token-08df7120-b482-433c-a96e-0a10eaf6af46: #f3f3f1;
+--framer-aspect-ratio-supported: auto;
+--token-60dcf757-8d59-4bbf-b536-cb09525c13d3: #b9b9b4;
+--token-ea8a9848-2ab8-4548-be31-fee844a56aac: #ffffffdb;
+```
+
+## Fonts
+Font stacks in use: "General Sans", sans-serif
+
+
+## Assets
+Images: none
+
+# Replicate this UI component
+
+Source page: https://web-designer-template.framer.website/
+Component: <span> — rendered size 179×37px at a 1536px-wide viewport
+
+## Instructions for the coding agent
+Recreate this component as faithfully as possible in my project (use my existing framework / styling approach, e.g. React + Tailwind if that's what I use). Match layout, spacing, typography, colors, borders, shadows, hover/focus states, transitions and responsive behavior. Swap the sample text/images for placeholders unless told otherwise.
+
+## HTML
+```html
+<span style="margin-left: auto; padding: 8px 14px; border-radius: 999px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); color: var(--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458); font-size: 15px; font-weight: 500; white-space: nowrap;">+41% online bookings</span>
+```
+
+## CSS rules that apply to this component (from the page's stylesheets)
+```css
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+```
+
+## Computed styles of the root element (reference)
+```css
+background-color: rgb(255, 90, 54);
+border-bottom-color: rgb(255, 255, 255);
+border-bottom-left-radius: 999px;
+border-bottom-right-radius: 999px;
+border-left-color: rgb(255, 255, 255);
+border-right-color: rgb(255, 255, 255);
+border-top-color: rgb(255, 255, 255);
+border-top-left-radius: 999px;
+border-top-right-radius: 999px;
+box-sizing: border-box;
+caret-color: rgb(255, 255, 255);
+color: rgb(255, 255, 255);
+color-scheme: light;
+column-rule-color: rgb(255, 255, 255);
+display: block;
+font-family: "General Sans", sans-serif;
+font-size: 15px;
+font-weight: 500;
+height: 36.8px;
+margin-left: 481.087px;
+min-block-size: auto;
+min-height: auto;
+min-inline-size: auto;
+min-width: auto;
+outline-color: rgb(255, 255, 255);
+padding-bottom: 8px;
+padding-left: 14px;
+padding-right: 14px;
+padding-top: 8px;
+row-rule-color: rgb(255, 255, 255);
+text-decoration-color: rgb(255, 255, 255);
+text-emphasis-color: rgb(255, 255, 255);
+text-wrap-mode: nowrap;
+width: 179.45px;
+--token-c77b3c4e-0daf-46c6-a1b0-29156019496d: #666663;
+--token-6ed4f146-9c65-4a34-9731-24bbc5cd2d84: #fff;
+--token-a6c4d3ac-e23d-40ec-a8aa-401fba6daf03: #1f9d55;
+--token-6264d4f3-d061-4025-a155-52f4aad9a04d: #fff;
+--token-63bce5a2-cc9e-4b84-81ab-0136a9448f65: #177a42;
+--token-35b122a8-143f-4bbe-9c30-d9676beab45c: #e2f4e8;
+--framer-will-change-filter-override: none;
+--token-ad05b486-ab67-4387-a0ab-aa7e8a1fbe03: #ffe7e0;
+--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80: #e1e1dc;
+--one-if-corner-shape-supported: 1;
+--token-cc2bdc03-0702-46f4-97a6-e686dbe50809: #e9e9e5;
+--token-6ffdf947-9ddd-4b9b-874f-1118f381a949: #fff;
+--framer-will-change-override: none;
+--token-b900aef7-a607-473e-99b8-c6a7eeedb202: #161616;
+--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6: #ff5a36;
+--token-c91b39ba-3db8-4485-8e52-8e065c7457e6: #bd3412;
+--token-08778633-4d6c-4acc-8dbc-1246ae67b46d: #ffffffd1;
+--token-4fd07fd4-ad9e-4778-b48f-b10f5ad495cd: #161616;
+--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458: #fff;
+--token-9e4da432-c526-4b1d-819d-4f3a1d217ab1: #ff5a36;
+--token-a7cb814b-9352-440e-969e-9a9a99a2306b: #ffffff3d;
+--token-ab593aa5-be52-45df-9362-7b231be195b0: #cdcdc6;
+--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab: #4a4a47;
+--token-08df7120-b482-433c-a96e-0a10eaf6af46: #f3f3f1;
+--framer-aspect-ratio-supported: auto;
+--token-60dcf757-8d59-4bbf-b536-cb09525c13d3: #b9b9b4;
+--token-ea8a9848-2ab8-4548-be31-fee844a56aac: #ffffffdb;
+```
+
+## Fonts
+Font stacks in use: "General Sans", sans-serif
+
+
+## Assets
+Images: none
+
+xxxxxxx
+# Replicate this UI component
+
+Source page: https://web-designer-template.framer.website/
+Component: <span> — rendered size 179×37px at a 1536px-wide viewport
+
+## Instructions for the coding agent
+Recreate this component as faithfully as possible in my project (use my existing framework / styling approach, e.g. React + Tailwind if that's what I use). Match layout, spacing, typography, colors, borders, shadows, hover/focus states, transitions and responsive behavior. Swap the sample text/images for placeholders unless told otherwise.
+
+## HTML
+```html
+<span style="margin-left: auto; padding: 8px 14px; border-radius: 999px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); color: var(--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458); font-size: 15px; font-weight: 500; white-space: nowrap;">+41% online bookings</span>
+```
+
+## CSS rules that apply to this component (from the page's stylesheets)
+```css
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+```
+
+## Computed styles of the root element (reference)
+```css
+background-color: rgb(255, 90, 54);
+border-bottom-color: rgb(255, 255, 255);
+border-bottom-left-radius: 999px;
+border-bottom-right-radius: 999px;
+border-left-color: rgb(255, 255, 255);
+border-right-color: rgb(255, 255, 255);
+border-top-color: rgb(255, 255, 255);
+border-top-left-radius: 999px;
+border-top-right-radius: 999px;
+box-sizing: border-box;
+caret-color: rgb(255, 255, 255);
+color: rgb(255, 255, 255);
+color-scheme: light;
+column-rule-color: rgb(255, 255, 255);
+display: block;
+font-family: "General Sans", sans-serif;
+font-size: 15px;
+font-weight: 500;
+height: 36.8px;
+margin-left: 481.087px;
+min-block-size: auto;
+min-height: auto;
+min-inline-size: auto;
+min-width: auto;
+outline-color: rgb(255, 255, 255);
+padding-bottom: 8px;
+padding-left: 14px;
+padding-right: 14px;
+padding-top: 8px;
+row-rule-color: rgb(255, 255, 255);
+text-decoration-color: rgb(255, 255, 255);
+text-emphasis-color: rgb(255, 255, 255);
+text-wrap-mode: nowrap;
+width: 179.45px;
+--token-c77b3c4e-0daf-46c6-a1b0-29156019496d: #666663;
+--token-6ed4f146-9c65-4a34-9731-24bbc5cd2d84: #fff;
+--token-a6c4d3ac-e23d-40ec-a8aa-401fba6daf03: #1f9d55;
+--token-6264d4f3-d061-4025-a155-52f4aad9a04d: #fff;
+--token-63bce5a2-cc9e-4b84-81ab-0136a9448f65: #177a42;
+--token-35b122a8-143f-4bbe-9c30-d9676beab45c: #e2f4e8;
+--framer-will-change-filter-override: none;
+--token-ad05b486-ab67-4387-a0ab-aa7e8a1fbe03: #ffe7e0;
+--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80: #e1e1dc;
+--one-if-corner-shape-supported: 1;
+--token-cc2bdc03-0702-46f4-97a6-e686dbe50809: #e9e9e5;
+--token-6ffdf947-9ddd-4b9b-874f-1118f381a949: #fff;
+--framer-will-change-override: none;
+--token-b900aef7-a607-473e-99b8-c6a7eeedb202: #161616;
+--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6: #ff5a36;
+--token-c91b39ba-3db8-4485-8e52-8e065c7457e6: #bd3412;
+--token-08778633-4d6c-4acc-8dbc-1246ae67b46d: #ffffffd1;
+--token-4fd07fd4-ad9e-4778-b48f-b10f5ad495cd: #161616;
+--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458: #fff;
+--token-9e4da432-c526-4b1d-819d-4f3a1d217ab1: #ff5a36;
+--token-a7cb814b-9352-440e-969e-9a9a99a2306b: #ffffff3d;
+--token-ab593aa5-be52-45df-9362-7b231be195b0: #cdcdc6;
+--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab: #4a4a47;
+--token-08df7120-b482-433c-a96e-0a10eaf6af46: #f3f3f1;
+--framer-aspect-ratio-supported: auto;
+--token-60dcf757-8d59-4bbf-b536-cb09525c13d3: #b9b9b4;
+--token-ea8a9848-2ab8-4548-be31-fee844a56aac: #ffffffdb;
+```
+
+## Fonts
+Font stacks in use: "General Sans", sans-serif
+
+
+## Assets
+Images: none
+
+# Replicate this UI component
+
+Source page: https://web-designer-template.framer.website/
+Component: <div> — rendered size 380×44px at a 1536px-wide viewport
+
+## Instructions for the coding agent
+Recreate this component as faithfully as possible in my project (use my existing framework / styling approach, e.g. React + Tailwind if that's what I use). Match layout, spacing, typography, colors, borders, shadows, hover/focus states, transitions and responsive behavior. Swap the sample text/images for placeholders unless told otherwise.
+
+## HTML
+```html
+<div style="display: flex; gap: 10px; margin-top: 22px;">
+  <button type="button" aria-label="Previous review" style="width: 44px; height: 44px; border-radius: 22px; border: 1px solid var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); background: none; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0px;">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="transform: scaleX(-1);">
+      <path d="M3.5 11h14.3l-5.4-5.4 1.4-1.4 7.8 7.8-7.8 7.8-1.4-1.4 5.4-5.4H3.5z"></path>
+    </svg>
+  </button>
+  <button type="button" aria-label="Next review" style="width: 44px; height: 44px; border-radius: 22px; border: 1px solid var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); background: none; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0px;">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="transform: none;">
+      <path d="M3.5 11h14.3l-5.4-5.4 1.4-1.4 7.8 7.8-7.8 7.8-1.4-1.4 5.4-5.4H3.5z"></path>
+    </svg>
+  </button>
+</div>
+```
+
+## CSS rules that apply to this component (from the page's stylesheets)
+```css
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+body, input, textarea, select, button { font-family: sans-serif; font-size: 12px; }
+```
+
+## Computed styles of the root element (reference)
+```css
+box-sizing: border-box;
+color-scheme: light;
+column-gap: 10px;
+display: flex;
+font-family: "General Sans", sans-serif;
+font-size: 12px;
+height: 44px;
+margin-top: 22px;
+row-gap: 10px;
+width: 380px;
+--token-c77b3c4e-0daf-46c6-a1b0-29156019496d: #666663;
+--token-6ed4f146-9c65-4a34-9731-24bbc5cd2d84: #fff;
+--token-a6c4d3ac-e23d-40ec-a8aa-401fba6daf03: #1f9d55;
+--token-6264d4f3-d061-4025-a155-52f4aad9a04d: #fff;
+--token-63bce5a2-cc9e-4b84-81ab-0136a9448f65: #177a42;
+--token-35b122a8-143f-4bbe-9c30-d9676beab45c: #e2f4e8;
+--framer-will-change-filter-override: none;
+--token-ad05b486-ab67-4387-a0ab-aa7e8a1fbe03: #ffe7e0;
+--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80: #e1e1dc;
+--one-if-corner-shape-supported: 1;
+--token-cc2bdc03-0702-46f4-97a6-e686dbe50809: #e9e9e5;
+--token-6ffdf947-9ddd-4b9b-874f-1118f381a949: #fff;
+--framer-will-change-override: none;
+--token-b900aef7-a607-473e-99b8-c6a7eeedb202: #161616;
+--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6: #ff5a36;
+--token-c91b39ba-3db8-4485-8e52-8e065c7457e6: #bd3412;
+--token-08778633-4d6c-4acc-8dbc-1246ae67b46d: #ffffffd1;
+--token-4fd07fd4-ad9e-4778-b48f-b10f5ad495cd: #161616;
+--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458: #fff;
+--token-9e4da432-c526-4b1d-819d-4f3a1d217ab1: #ff5a36;
+--token-a7cb814b-9352-440e-969e-9a9a99a2306b: #ffffff3d;
+--token-ab593aa5-be52-45df-9362-7b231be195b0: #cdcdc6;
+--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab: #4a4a47;
+--token-08df7120-b482-433c-a96e-0a10eaf6af46: #f3f3f1;
+--framer-aspect-ratio-supported: auto;
+--token-60dcf757-8d59-4bbf-b536-cb09525c13d3: #b9b9b4;
+--token-ea8a9848-2ab8-4548-be31-fee844a56aac: #ffffffdb;
+```
+
+## Fonts
+Font stacks in use: "General Sans", sans-serif | sans-serif
+
+
+## Assets
+Images: none
+
+# Replicate this UI component
+
+Source page: https://web-designer-template.framer.website/
+Component: <button> — rendered size 44×44px at a 1536px-wide viewport
+
+## Instructions for the coding agent
+Recreate this component as faithfully as possible in my project (use my existing framework / styling approach, e.g. React + Tailwind if that's what I use). Match layout, spacing, typography, colors, borders, shadows, hover/focus states, transitions and responsive behavior. Swap the sample text/images for placeholders unless told otherwise.
+
+## HTML
+```html
+<button type="button" aria-label="Previous review" style="width: 44px; height: 44px; border-radius: 22px; border: 1px solid var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); background: none; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0px;">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="transform: scaleX(-1);">
+    <path d="M3.5 11h14.3l-5.4-5.4 1.4-1.4 7.8 7.8-7.8 7.8-1.4-1.4 5.4-5.4H3.5z"></path>
+  </svg>
+</button>
+```
+
+## CSS rules that apply to this component (from the page's stylesheets)
+```css
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+body, input, textarea, select, button { font-family: sans-serif; font-size: 12px; }
+```
+
+## Computed styles of the root element (reference)
+```css
+align-items: center;
+background-color: rgba(0, 0, 0, 0);
+border-bottom-color: rgb(225, 225, 220);
+border-bottom-left-radius: 22px;
+border-bottom-right-radius: 22px;
+border-bottom-style: solid;
+border-bottom-width: 0.8px;
+border-left-color: rgb(225, 225, 220);
+border-left-style: solid;
+border-left-width: 0.8px;
+border-right-color: rgb(225, 225, 220);
+border-right-style: solid;
+border-right-width: 0.8px;
+border-top-color: rgb(225, 225, 220);
+border-top-left-radius: 22px;
+border-top-right-radius: 22px;
+border-top-style: solid;
+border-top-width: 0.8px;
+caret-color: rgb(22, 22, 22);
+color: rgb(22, 22, 22);
+color-scheme: light;
+column-rule-color: rgb(22, 22, 22);
+cursor: pointer;
+display: flex;
+font-family: sans-serif;
+font-size: 12px;
+height: 44px;
+justify-content: center;
+min-block-size: auto;
+min-height: auto;
+min-inline-size: auto;
+min-width: auto;
+outline-color: rgb(22, 22, 22);
+padding-bottom: 0px;
+padding-left: 0px;
+padding-right: 0px;
+padding-top: 0px;
+row-rule-color: rgb(22, 22, 22);
+text-decoration-color: rgb(22, 22, 22);
+text-emphasis-color: rgb(22, 22, 22);
+width: 44px;
+--token-c77b3c4e-0daf-46c6-a1b0-29156019496d: #666663;
+--token-6ed4f146-9c65-4a34-9731-24bbc5cd2d84: #fff;
+--token-a6c4d3ac-e23d-40ec-a8aa-401fba6daf03: #1f9d55;
+--token-6264d4f3-d061-4025-a155-52f4aad9a04d: #fff;
+--token-63bce5a2-cc9e-4b84-81ab-0136a9448f65: #177a42;
+--token-35b122a8-143f-4bbe-9c30-d9676beab45c: #e2f4e8;
+--framer-will-change-filter-override: none;
+--token-ad05b486-ab67-4387-a0ab-aa7e8a1fbe03: #ffe7e0;
+--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80: #e1e1dc;
+--one-if-corner-shape-supported: 1;
+--token-cc2bdc03-0702-46f4-97a6-e686dbe50809: #e9e9e5;
+--token-6ffdf947-9ddd-4b9b-874f-1118f381a949: #fff;
+--framer-will-change-override: none;
+--token-b900aef7-a607-473e-99b8-c6a7eeedb202: #161616;
+--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6: #ff5a36;
+--token-c91b39ba-3db8-4485-8e52-8e065c7457e6: #bd3412;
+--token-08778633-4d6c-4acc-8dbc-1246ae67b46d: #ffffffd1;
+--token-4fd07fd4-ad9e-4778-b48f-b10f5ad495cd: #161616;
+--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458: #fff;
+--token-9e4da432-c526-4b1d-819d-4f3a1d217ab1: #ff5a36;
+--token-a7cb814b-9352-440e-969e-9a9a99a2306b: #ffffff3d;
+--token-ab593aa5-be52-45df-9362-7b231be195b0: #cdcdc6;
+--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab: #4a4a47;
+--token-08df7120-b482-433c-a96e-0a10eaf6af46: #f3f3f1;
+--framer-aspect-ratio-supported: auto;
+--token-60dcf757-8d59-4bbf-b536-cb09525c13d3: #b9b9b4;
+--token-ea8a9848-2ab8-4548-be31-fee844a56aac: #ffffffdb;
+```
+
+## Fonts
+Font stacks in use: sans-serif
+
+
+## Assets
+Images: none
+
+# Replicate this UI component
+
+Source page: https://web-designer-template.framer.website/
+Component: <button> — rendered size 44×44px at a 1536px-wide viewport
+
+## Instructions for the coding agent
+Recreate this component as faithfully as possible in my project (use my existing framework / styling approach, e.g. React + Tailwind if that's what I use). Match layout, spacing, typography, colors, borders, shadows, hover/focus states, transitions and responsive behavior. Swap the sample text/images for placeholders unless told otherwise.
+
+## HTML
+```html
+<button type="button" aria-label="Previous review" style="width: 44px; height: 44px; border-radius: 22px; border: 1px solid var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); background: none; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202); cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0px;">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="transform: scaleX(-1);">
+    <path d="M3.5 11h14.3l-5.4-5.4 1.4-1.4 7.8 7.8-7.8 7.8-1.4-1.4 5.4-5.4H3.5z"></path>
+  </svg>
+</button>
+```
+
+## CSS rules that apply to this component (from the page's stylesheets)
+```css
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+body, input, textarea, select, button { font-family: sans-serif; font-size: 12px; }
+```
+
+## Computed styles of the root element (reference)
+```css
+align-items: center;
+background-color: rgba(0, 0, 0, 0);
+border-bottom-color: rgb(225, 225, 220);
+border-bottom-left-radius: 22px;
+border-bottom-right-radius: 22px;
+border-bottom-style: solid;
+border-bottom-width: 0.8px;
+border-left-color: rgb(225, 225, 220);
+border-left-style: solid;
+border-left-width: 0.8px;
+border-right-color: rgb(225, 225, 220);
+border-right-style: solid;
+border-right-width: 0.8px;
+border-top-color: rgb(225, 225, 220);
+border-top-left-radius: 22px;
+border-top-right-radius: 22px;
+border-top-style: solid;
+border-top-width: 0.8px;
+caret-color: rgb(22, 22, 22);
+color: rgb(22, 22, 22);
+color-scheme: light;
+column-rule-color: rgb(22, 22, 22);
+cursor: pointer;
+display: flex;
+font-family: sans-serif;
+font-size: 12px;
+height: 44px;
+justify-content: center;
+min-block-size: auto;
+min-height: auto;
+min-inline-size: auto;
+min-width: auto;
+outline-color: rgb(22, 22, 22);
+padding-bottom: 0px;
+padding-left: 0px;
+padding-right: 0px;
+padding-top: 0px;
+row-rule-color: rgb(22, 22, 22);
+text-decoration-color: rgb(22, 22, 22);
+text-emphasis-color: rgb(22, 22, 22);
+width: 44px;
+--token-c77b3c4e-0daf-46c6-a1b0-29156019496d: #666663;
+--token-6ed4f146-9c65-4a34-9731-24bbc5cd2d84: #fff;
+--token-a6c4d3ac-e23d-40ec-a8aa-401fba6daf03: #1f9d55;
+--token-6264d4f3-d061-4025-a155-52f4aad9a04d: #fff;
+--token-63bce5a2-cc9e-4b84-81ab-0136a9448f65: #177a42;
+--token-35b122a8-143f-4bbe-9c30-d9676beab45c: #e2f4e8;
+--framer-will-change-filter-override: none;
+--token-ad05b486-ab67-4387-a0ab-aa7e8a1fbe03: #ffe7e0;
+--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80: #e1e1dc;
+--one-if-corner-shape-supported: 1;
+--token-cc2bdc03-0702-46f4-97a6-e686dbe50809: #e9e9e5;
+--token-6ffdf947-9ddd-4b9b-874f-1118f381a949: #fff;
+--framer-will-change-override: none;
+--token-b900aef7-a607-473e-99b8-c6a7eeedb202: #161616;
+--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6: #ff5a36;
+--token-c91b39ba-3db8-4485-8e52-8e065c7457e6: #bd3412;
+--token-08778633-4d6c-4acc-8dbc-1246ae67b46d: #ffffffd1;
+--token-4fd07fd4-ad9e-4778-b48f-b10f5ad495cd: #161616;
+--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458: #fff;
+--token-9e4da432-c526-4b1d-819d-4f3a1d217ab1: #ff5a36;
+--token-a7cb814b-9352-440e-969e-9a9a99a2306b: #ffffff3d;
+--token-ab593aa5-be52-45df-9362-7b231be195b0: #cdcdc6;
+--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab: #4a4a47;
+--token-08df7120-b482-433c-a96e-0a10eaf6af46: #f3f3f1;
+--framer-aspect-ratio-supported: auto;
+--token-60dcf757-8d59-4bbf-b536-cb09525c13d3: #b9b9b4;
+--token-ea8a9848-2ab8-4548-be31-fee844a56aac: #ffffffdb;
+```
+
+## Fonts
+Font stacks in use: sans-serif
+
+
+## Assets
+Images: none
+
+# Replicate this UI component
+
+Source page: https://web-designer-template.framer.website/
+Component: <svg> — rendered size 16×16px at a 1536px-wide viewport
+
+## Instructions for the coding agent
+Recreate this component as faithfully as possible in my project (use my existing framework / styling approach, e.g. React + Tailwind if that's what I use). Match layout, spacing, typography, colors, borders, shadows, hover/focus states, transitions and responsive behavior. Swap the sample text/images for placeholders unless told otherwise.
+
+## HTML
+```html
+<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="transform: scaleX(-1);">
+  <path d="M3.5 11h14.3l-5.4-5.4 1.4-1.4 7.8 7.8-7.8 7.8-1.4-1.4 5.4-5.4H3.5z"></path>
+</svg>
+```
+
+## CSS rules that apply to this component (from the page's stylesheets)
+```css
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+```
+
+## Computed styles of the root element (reference)
+```css
+border-bottom-color: rgb(22, 22, 22);
+border-left-color: rgb(22, 22, 22);
+border-right-color: rgb(22, 22, 22);
+border-top-color: rgb(22, 22, 22);
+box-sizing: border-box;
+caret-color: rgb(22, 22, 22);
+color: rgb(22, 22, 22);
+color-scheme: light;
+column-rule-color: rgb(22, 22, 22);
+cursor: pointer;
+display: block;
+fill: rgb(22, 22, 22);
+font-family: sans-serif;
+font-size: 12px;
+height: 16px;
+min-block-size: auto;
+min-height: auto;
+min-inline-size: auto;
+min-width: auto;
+outline-color: rgb(22, 22, 22);
+row-rule-color: rgb(22, 22, 22);
+text-align: center;
+text-decoration-color: rgb(22, 22, 22);
+text-emphasis-color: rgb(22, 22, 22);
+transform: matrix(-1, 0, 0, 1, 0, 0);
+width: 16px;
+--token-c77b3c4e-0daf-46c6-a1b0-29156019496d: #666663;
+--token-6ed4f146-9c65-4a34-9731-24bbc5cd2d84: #fff;
+--token-a6c4d3ac-e23d-40ec-a8aa-401fba6daf03: #1f9d55;
+--token-6264d4f3-d061-4025-a155-52f4aad9a04d: #fff;
+--token-63bce5a2-cc9e-4b84-81ab-0136a9448f65: #177a42;
+--token-35b122a8-143f-4bbe-9c30-d9676beab45c: #e2f4e8;
+--framer-will-change-filter-override: none;
+--token-ad05b486-ab67-4387-a0ab-aa7e8a1fbe03: #ffe7e0;
+--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80: #e1e1dc;
+--one-if-corner-shape-supported: 1;
+--token-cc2bdc03-0702-46f4-97a6-e686dbe50809: #e9e9e5;
+--token-6ffdf947-9ddd-4b9b-874f-1118f381a949: #fff;
+--framer-will-change-override: none;
+--token-b900aef7-a607-473e-99b8-c6a7eeedb202: #161616;
+--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6: #ff5a36;
+--token-c91b39ba-3db8-4485-8e52-8e065c7457e6: #bd3412;
+--token-08778633-4d6c-4acc-8dbc-1246ae67b46d: #ffffffd1;
+--token-4fd07fd4-ad9e-4778-b48f-b10f5ad495cd: #161616;
+--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458: #fff;
+--token-9e4da432-c526-4b1d-819d-4f3a1d217ab1: #ff5a36;
+--token-a7cb814b-9352-440e-969e-9a9a99a2306b: #ffffff3d;
+--token-ab593aa5-be52-45df-9362-7b231be195b0: #cdcdc6;
+--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab: #4a4a47;
+--token-08df7120-b482-433c-a96e-0a10eaf6af46: #f3f3f1;
+--framer-aspect-ratio-supported: auto;
+--token-60dcf757-8d59-4bbf-b536-cb09525c13d3: #b9b9b4;
+--token-ea8a9848-2ab8-4548-be31-fee844a56aac: #ffffffdb;
+```
+
+## Fonts
+Font stacks in use: sans-serif
+
+
+## Assets
+Images: none
+
+# Replicate this UI component
+
+Source page: https://web-designer-template.framer.website/
+Component: <div> — rendered size 380×236px at a 1536px-wide viewport
+
+## Instructions for the coding agent
+Recreate this component as faithfully as possible in my project (use my existing framework / styling approach, e.g. React + Tailwind if that's what I use). Match layout, spacing, typography, colors, borders, shadows, hover/focus states, transitions and responsive behavior. Swap the sample text/images for placeholders unless told otherwise.
+
+## HTML
+```html
+<div role="tablist" aria-label="Client reviews" style="display: grid; grid-template-columns: repeat(3, 112px); gap: 12px; justify-content: start;">
+  <button type="button" role="tab" aria-selected="true" aria-label="Sofia Marín" style="position: relative; width: 112px; height: 112px; aspect-ratio: 1 / 1; padding: 0px; border: 0px; border-radius: 14px; background: var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); cursor: pointer; overflow: visible;">
+    <span style="position: absolute; inset: 0px; border-radius: 14px; background-image: url(&quot;https://framerusercontent.com/images/kGe5dF5DvzfYhDZeb4qv1QT75Y.jpg?width=900&height=1125&quot;); background-size: cover; background-position: center 25%; filter: none; opacity: 1; transform: scale(1); transition: filter 0.5s, opacity 0.5s, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);"></span>
+    <svg viewBox="0 0 36 36" aria-hidden="true" style="position: absolute; left: -6px; top: -6px; width: calc(100% + 12px); height: calc(100% + 12px); pointer-events: none;">
+      <rect x="1" y="1" width="34" height="34" rx="6" pathLength="100" fill="none" stroke="var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80)" stroke-width="1" vector-effect="non-scaling-stroke"></rect>
+      <rect x="1" y="1" width="34" height="34" rx="6" pathLength="100" fill="none" stroke="var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6)" stroke-width="2.5" stroke-dasharray="100" stroke-dashoffset="100" vector-effect="non-scaling-stroke"></rect>
+    </svg>
+  </button>
+  <button type="button" role="tab" aria-selected="false" aria-label="Daniel Osei" style="position: relative; width: 112px; height: 112px; aspect-ratio: 1 / 1; padding: 0px; border: 0px; border-radius: 14px; background: var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); cursor: pointer; overflow: visible;">
+    <span style="position: absolute; inset: 0px; border-radius: 14px; background-image: url(&quot;https://framerusercontent.com/images/Xh0IeAL7WPQKBGn5pvmveue4.jpg?width=900&height=1125&quot;); background-size: cover; background-position: center 25%; filter: grayscale(1); opacity: 0.55; transform: scale(0.94); transition: filter 0.5s, opacity 0.5s, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);"></span>
+  </button>
+  <button type="button" role="tab" aria-selected="false" aria-label="Mark Hendricks" style="position: relative; width: 112px; height: 112px; aspect-ratio: 1 / 1; padding: 0px; border: 0px; border-radius: 14px; background: var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); cursor: pointer; overflow: visible;">
+    <span style="position: absolute; inset: 0px; border-radius: 14px; background-image: url(&quot;https://framerusercontent.com/images/trclrO63vgjhaXaS1FIce4FVNdg.jpg?width=900&height=1125&quot;); background-size: cover; background-position: center 25%; filter: grayscale(1); opacity: 0.55; transform: scale(0.94); transition: filter 0.5s, opacity 0.5s, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);"></span>
+  </button>
+  <button type="button" role="tab" aria-selected="false" aria-label="Leah Brooks" style="position: relative; width: 112px; height: 112px; aspect-ratio: 1 / 1; padding: 0px; border: 0px; border-radius: 14px; background: var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); cursor: pointer; overflow: visible;">
+    <span style="position: absolute; inset: 0px; border-radius: 14px; background-image: url(&quot;https://framerusercontent.com/images/9ueBoNKl78haSBLWKn7XGMxxKI.jpg?width=900&height=1125&quot;); background-size: cover; background-position: center 25%; filter: grayscale(1); opacity: 0.55; transform: scale(0.94); transition: filter 0.5s, opacity 0.5s, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);"></span>
+  </button>
+  <button type="button" role="tab" aria-selected="false" aria-label="Ethan Cole" style="position: relative; width: 112px; height: 112px; aspect-ratio: 1 / 1; padding: 0px; border: 0px; border-radius: 14px; background: var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); cursor: pointer; overflow: visible;">
+    <span style="position: absolute; inset: 0px; border-radius: 14px; background-image: url(&quot;https://framerusercontent.com/images/NWpN0R3LnMmTYKHokBrpn7Ey184.jpg?width=900&height=1125&quot;); background-size: cover; background-position: center 25%; filter: grayscale(1); opacity: 0.55; transform: scale(0.94); transition: filter 0.5s, opacity 0.5s, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);"></span>
+  </button>
+  <button type="button" role="tab" aria-selected="false" aria-label="Elena Russo" style="position: relative; width: 112px; height: 112px; aspect-ratio: 1 / 1; padding: 0px; border: 0px; border-radius: 14px; background: var(--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80); cursor: pointer; overflow: visible;">
+    <span style="position: absolute; inset: 0px; border-radius: 14px; background-image: url(&quot;https://framerusercontent.com/images/BbWF7IJqKdAGGKmniwD6ogPflNY.jpg?width=900&height=1125&quot;); background-size: cover; background-position: center 25%; filter: grayscale(1); opacity: 0.55; transform: scale(0.94); transition: filter 0.5s, opacity 0.5s, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);"></span>
+  </button>
+</div>
+```
+
+## CSS rules that apply to this component (from the page's stylesheets)
+```css
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+body, input, textarea, select, button { font-family: sans-serif; font-size: 12px; }
+```
+
+## Computed styles of the root element (reference)
+```css
+box-sizing: border-box;
+color-scheme: light;
+column-gap: 12px;
+display: grid;
+font-family: "General Sans", sans-serif;
+font-size: 12px;
+grid-template-columns: 112px 112px 112px;
+grid-template-rows: 112px 112px;
+height: 236px;
+justify-content: start;
+row-gap: 12px;
+width: 380px;
+--token-c77b3c4e-0daf-46c6-a1b0-29156019496d: #666663;
+--token-6ed4f146-9c65-4a34-9731-24bbc5cd2d84: #fff;
+--token-a6c4d3ac-e23d-40ec-a8aa-401fba6daf03: #1f9d55;
+--token-6264d4f3-d061-4025-a155-52f4aad9a04d: #fff;
+--token-63bce5a2-cc9e-4b84-81ab-0136a9448f65: #177a42;
+--token-35b122a8-143f-4bbe-9c30-d9676beab45c: #e2f4e8;
+--framer-will-change-filter-override: none;
+--token-ad05b486-ab67-4387-a0ab-aa7e8a1fbe03: #ffe7e0;
+--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80: #e1e1dc;
+--one-if-corner-shape-supported: 1;
+--token-cc2bdc03-0702-46f4-97a6-e686dbe50809: #e9e9e5;
+--token-6ffdf947-9ddd-4b9b-874f-1118f381a949: #fff;
+--framer-will-change-override: none;
+--token-b900aef7-a607-473e-99b8-c6a7eeedb202: #161616;
+--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6: #ff5a36;
+--token-c91b39ba-3db8-4485-8e52-8e065c7457e6: #bd3412;
+--token-08778633-4d6c-4acc-8dbc-1246ae67b46d: #ffffffd1;
+--token-4fd07fd4-ad9e-4778-b48f-b10f5ad495cd: #161616;
+--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458: #fff;
+--token-9e4da432-c526-4b1d-819d-4f3a1d217ab1: #ff5a36;
+--token-a7cb814b-9352-440e-969e-9a9a99a2306b: #ffffff3d;
+--token-ab593aa5-be52-45df-9362-7b231be195b0: #cdcdc6;
+--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab: #4a4a47;
+--token-08df7120-b482-433c-a96e-0a10eaf6af46: #f3f3f1;
+--framer-aspect-ratio-supported: auto;
+--token-60dcf757-8d59-4bbf-b536-cb09525c13d3: #b9b9b4;
+--token-ea8a9848-2ab8-4548-be31-fee844a56aac: #ffffffdb;
+```
+
+## Fonts
+Font stacks in use: "General Sans", sans-serif | sans-serif
+
+
+## Assets
+Images: none
+
+Background images:
+- https://framerusercontent.com/images/kGe5dF5DvzfYhDZeb4qv1QT75Y.jpg?width=900&height=1125
+- https://framerusercontent.com/images/Xh0IeAL7WPQKBGn5pvmveue4.jpg?width=900&height=1125
+- https://framerusercontent.com/images/trclrO63vgjhaXaS1FIce4FVNdg.jpg?width=900&height=1125
+- https://framerusercontent.com/images/9ueBoNKl78haSBLWKn7XGMxxKI.jpg?width=900&height=1125
+- https://framerusercontent.com/images/NWpN0R3LnMmTYKHokBrpn7Ey184.jpg?width=900&height=1125
+- https://framerusercontent.com/images/BbWF7IJqKdAGGKmniwD6ogPflNY.jpg?width=900&height=1125
+
+# Replicate this UI component
+
+Source page: https://web-designer-template.framer.website/
+Component: <span> — rendered size 105×105px at a 1536px-wide viewport
+
+## Instructions for the coding agent
+Recreate this component as faithfully as possible in my project (use my existing framework / styling approach, e.g. React + Tailwind if that's what I use). Match layout, spacing, typography, colors, borders, shadows, hover/focus states, transitions and responsive behavior. Swap the sample text/images for placeholders unless told otherwise.
+
+## HTML
+```html
+<span style="position: absolute; inset: 0px; border-radius: 14px; background-image: url(&quot;https://framerusercontent.com/images/Xh0IeAL7WPQKBGn5pvmveue4.jpg?width=900&height=1125&quot;); background-size: cover; background-position: center 25%; filter: grayscale(1); opacity: 0.55; transform: scale(0.94); transition: filter 0.5s, opacity 0.5s, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);"></span>
+```
+
+## CSS rules that apply to this component (from the page's stylesheets)
+```css
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+```
+
+## Computed styles of the root element (reference)
+```css
+background-image: url("https://framerusercontent.com/images/Xh0IeAL7WPQKBGn5pvmveue4.jpg?width=900&height=1125");
+background-position: 50% 25%;
+background-size: cover;
+border-bottom-left-radius: 14px;
+border-bottom-right-radius: 14px;
+border-top-left-radius: 14px;
+border-top-right-radius: 14px;
+bottom: 0px;
+box-sizing: border-box;
+color-scheme: light;
+cursor: pointer;
+display: block;
+filter: grayscale(1);
+font-family: sans-serif;
+font-size: 12px;
+height: 112px;
+left: 0px;
+opacity: 0.55;
+position: absolute;
+right: 0px;
+text-align: center;
+top: 0px;
+transform: matrix(0.94, 0, 0, 0.94, 0, 0);
+transition-behavior: normal, normal, normal;
+transition-delay: 0s, 0s, 0s;
+transition-duration: 0.5s, 0.5s, 0.6s;
+transition-property: filter, opacity, transform;
+transition-timing-function: ease, ease, cubic-bezier(0.16, 1, 0.3, 1);
+width: 112px;
+--token-c77b3c4e-0daf-46c6-a1b0-29156019496d: #666663;
+--token-6ed4f146-9c65-4a34-9731-24bbc5cd2d84: #fff;
+--token-a6c4d3ac-e23d-40ec-a8aa-401fba6daf03: #1f9d55;
+--token-6264d4f3-d061-4025-a155-52f4aad9a04d: #fff;
+--token-63bce5a2-cc9e-4b84-81ab-0136a9448f65: #177a42;
+--token-35b122a8-143f-4bbe-9c30-d9676beab45c: #e2f4e8;
+--framer-will-change-filter-override: none;
+--token-ad05b486-ab67-4387-a0ab-aa7e8a1fbe03: #ffe7e0;
+--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80: #e1e1dc;
+--one-if-corner-shape-supported: 1;
+--token-cc2bdc03-0702-46f4-97a6-e686dbe50809: #e9e9e5;
+--token-6ffdf947-9ddd-4b9b-874f-1118f381a949: #fff;
+--framer-will-change-override: none;
+--token-b900aef7-a607-473e-99b8-c6a7eeedb202: #161616;
+--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6: #ff5a36;
+--token-c91b39ba-3db8-4485-8e52-8e065c7457e6: #bd3412;
+--token-08778633-4d6c-4acc-8dbc-1246ae67b46d: #ffffffd1;
+--token-4fd07fd4-ad9e-4778-b48f-b10f5ad495cd: #161616;
+--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458: #fff;
+--token-9e4da432-c526-4b1d-819d-4f3a1d217ab1: #ff5a36;
+--token-a7cb814b-9352-440e-969e-9a9a99a2306b: #ffffff3d;
+--token-ab593aa5-be52-45df-9362-7b231be195b0: #cdcdc6;
+--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab: #4a4a47;
+--token-08df7120-b482-433c-a96e-0a10eaf6af46: #f3f3f1;
+--framer-aspect-ratio-supported: auto;
+--token-60dcf757-8d59-4bbf-b536-cb09525c13d3: #b9b9b4;
+--token-ea8a9848-2ab8-4548-be31-fee844a56aac: #ffffffdb;
+```
+
+## Fonts
+Font stacks in use: sans-serif
+
+
+## Assets
+Images: none
+
+Background images:
+- https://framerusercontent.com/images/Xh0IeAL7WPQKBGn5pvmveue4.jpg?width=900&height=1125
+
+# Replicate this UI component
+
+Source page: https://web-designer-template.framer.website/
+Component: <span> — rendered size 112×112px at a 1536px-wide viewport
+
+## Instructions for the coding agent
+Recreate this component as faithfully as possible in my project (use my existing framework / styling approach, e.g. React + Tailwind if that's what I use). Match layout, spacing, typography, colors, borders, shadows, hover/focus states, transitions and responsive behavior. Swap the sample text/images for placeholders unless told otherwise.
+
+## HTML
+```html
+<span style="position: absolute; inset: 0px; border-radius: 14px; background-image: url(&quot;https://framerusercontent.com/images/kGe5dF5DvzfYhDZeb4qv1QT75Y.jpg?width=900&height=1125&quot;); background-size: cover; background-position: center 25%; filter: none; opacity: 1; transform: scale(1); transition: filter 0.5s, opacity 0.5s, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);"></span>
+```
+
+## CSS rules that apply to this component (from the page's stylesheets)
+```css
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+```
+
+## Computed styles of the root element (reference)
+```css
+background-image: url("https://framerusercontent.com/images/kGe5dF5DvzfYhDZeb4qv1QT75Y.jpg?width=900&height=1125");
+background-position: 50% 25%;
+background-size: cover;
+border-bottom-left-radius: 14px;
+border-bottom-right-radius: 14px;
+border-top-left-radius: 14px;
+border-top-right-radius: 14px;
+bottom: 0px;
+box-sizing: border-box;
+color-scheme: light;
+cursor: pointer;
+display: block;
+font-family: sans-serif;
+font-size: 12px;
+height: 112px;
+left: 0px;
+position: absolute;
+right: 0px;
+text-align: center;
+top: 0px;
+transform: matrix(1, 0, 0, 1, 0, 0);
+transition-behavior: normal, normal, normal;
+transition-delay: 0s, 0s, 0s;
+transition-duration: 0.5s, 0.5s, 0.6s;
+transition-property: filter, opacity, transform;
+transition-timing-function: ease, ease, cubic-bezier(0.16, 1, 0.3, 1);
+width: 112px;
+--token-c77b3c4e-0daf-46c6-a1b0-29156019496d: #666663;
+--token-6ed4f146-9c65-4a34-9731-24bbc5cd2d84: #fff;
+--token-a6c4d3ac-e23d-40ec-a8aa-401fba6daf03: #1f9d55;
+--token-6264d4f3-d061-4025-a155-52f4aad9a04d: #fff;
+--token-63bce5a2-cc9e-4b84-81ab-0136a9448f65: #177a42;
+--token-35b122a8-143f-4bbe-9c30-d9676beab45c: #e2f4e8;
+--framer-will-change-filter-override: none;
+--token-ad05b486-ab67-4387-a0ab-aa7e8a1fbe03: #ffe7e0;
+--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80: #e1e1dc;
+--one-if-corner-shape-supported: 1;
+--token-cc2bdc03-0702-46f4-97a6-e686dbe50809: #e9e9e5;
+--token-6ffdf947-9ddd-4b9b-874f-1118f381a949: #fff;
+--framer-will-change-override: none;
+--token-b900aef7-a607-473e-99b8-c6a7eeedb202: #161616;
+--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6: #ff5a36;
+--token-c91b39ba-3db8-4485-8e52-8e065c7457e6: #bd3412;
+--token-08778633-4d6c-4acc-8dbc-1246ae67b46d: #ffffffd1;
+--token-4fd07fd4-ad9e-4778-b48f-b10f5ad495cd: #161616;
+--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458: #fff;
+--token-9e4da432-c526-4b1d-819d-4f3a1d217ab1: #ff5a36;
+--token-a7cb814b-9352-440e-969e-9a9a99a2306b: #ffffff3d;
+--token-ab593aa5-be52-45df-9362-7b231be195b0: #cdcdc6;
+--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab: #4a4a47;
+--token-08df7120-b482-433c-a96e-0a10eaf6af46: #f3f3f1;
+--framer-aspect-ratio-supported: auto;
+--token-60dcf757-8d59-4bbf-b536-cb09525c13d3: #b9b9b4;
+--token-ea8a9848-2ab8-4548-be31-fee844a56aac: #ffffffdb;
+```
+
+## Fonts
+Font stacks in use: sans-serif
+
+
+## Assets
+Images: none
+
+Background images:
+- https://framerusercontent.com/images/kGe5dF5DvzfYhDZeb4qv1QT75Y.jpg?width=900&height=1125
+
+# Replicate this UI component
+
+Source page: https://web-designer-template.framer.website/
+Component: <div> — rendered size 411×35px at a 1536px-wide viewport
+
+## Instructions for the coding agent
+Recreate this component as faithfully as possible in my project (use my existing framework / styling approach, e.g. React + Tailwind if that's what I use). Match layout, spacing, typography, colors, borders, shadows, hover/focus states, transitions and responsive behavior. Swap the sample text/images for placeholders unless told otherwise.
+
+## HTML
+```html
+<div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+  <img src="https://framerusercontent.com/images/jyTtHvkvHmiE8xdcpYiFVtZ8aig.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+  <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">3x trip enquiries</span>
+  <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Daniel Osei, Saltway</span>
+</div>
+```
+
+## CSS rules that apply to this component (from the page's stylesheets)
+```css
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+```
+
+## Computed styles of the root element (reference)
+```css
+align-items: center;
+box-sizing: border-box;
+color-scheme: light;
+column-gap: 14px;
+display: flex;
+font-family: "General Sans", sans-serif;
+font-size: 12px;
+height: 35px;
+min-block-size: auto;
+min-height: auto;
+min-inline-size: auto;
+min-width: auto;
+padding-left: 28px;
+padding-right: 28px;
+row-gap: 14px;
+text-wrap-mode: nowrap;
+width: 411.175px;
+--token-c77b3c4e-0daf-46c6-a1b0-29156019496d: #666663;
+--token-6ed4f146-9c65-4a34-9731-24bbc5cd2d84: #fff;
+--token-a6c4d3ac-e23d-40ec-a8aa-401fba6daf03: #1f9d55;
+--token-6264d4f3-d061-4025-a155-52f4aad9a04d: #fff;
+--token-63bce5a2-cc9e-4b84-81ab-0136a9448f65: #177a42;
+--token-35b122a8-143f-4bbe-9c30-d9676beab45c: #e2f4e8;
+--framer-will-change-filter-override: none;
+--token-ad05b486-ab67-4387-a0ab-aa7e8a1fbe03: #ffe7e0;
+--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80: #e1e1dc;
+--one-if-corner-shape-supported: 1;
+--token-cc2bdc03-0702-46f4-97a6-e686dbe50809: #e9e9e5;
+--token-6ffdf947-9ddd-4b9b-874f-1118f381a949: #fff;
+--framer-will-change-override: none;
+--token-b900aef7-a607-473e-99b8-c6a7eeedb202: #161616;
+--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6: #ff5a36;
+--token-c91b39ba-3db8-4485-8e52-8e065c7457e6: #bd3412;
+--token-08778633-4d6c-4acc-8dbc-1246ae67b46d: #ffffffd1;
+--token-4fd07fd4-ad9e-4778-b48f-b10f5ad495cd: #161616;
+--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458: #fff;
+--token-9e4da432-c526-4b1d-819d-4f3a1d217ab1: #ff5a36;
+--token-a7cb814b-9352-440e-969e-9a9a99a2306b: #ffffff3d;
+--token-ab593aa5-be52-45df-9362-7b231be195b0: #cdcdc6;
+--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab: #4a4a47;
+--token-08df7120-b482-433c-a96e-0a10eaf6af46: #f3f3f1;
+--framer-aspect-ratio-supported: auto;
+--token-60dcf757-8d59-4bbf-b536-cb09525c13d3: #b9b9b4;
+--token-ea8a9848-2ab8-4548-be31-fee844a56aac: #ffffffdb;
+```
+
+## Fonts
+Font stacks in use: "General Sans", sans-serif
+
+
+## Assets
+Images:
+- https://framerusercontent.com/images/jyTtHvkvHmiE8xdcpYiFVtZ8aig.jpg?width=200&height=200
+
+# Replicate this UI component
+
+Source page: https://web-designer-template.framer.website/
+Component: <div> — rendered size 508×35px at a 1536px-wide viewport
+
+## Instructions for the coding agent
+Recreate this component as faithfully as possible in my project (use my existing framework / styling approach, e.g. React + Tailwind if that's what I use). Match layout, spacing, typography, colors, borders, shadows, hover/focus states, transitions and responsive behavior. Swap the sample text/images for placeholders unless told otherwise.
+
+## HTML
+```html
+<div role="listitem" style="display: flex; align-items: center; flex-shrink: 0;">
+  <div style="display: flex; align-items: center; gap: 14px; white-space: nowrap; padding: 0px 28px;">
+    <img src="https://framerusercontent.com/images/mQTirsRwVav0UEd8lmQrb30rZA.jpg?width=200&height=200" alt="" style="width: 35px; height: 35px; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+    <span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em; color: var(--token-b900aef7-a607-473e-99b8-c6a7eeedb202);">2x project enquiries</span>
+    <span style="font-size: 15px; color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">Leah Brooks, Fold Architects</span>
+  </div>
+  <span style="width: 6px; height: 6px; border-radius: 3px; background: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex-shrink: 0;"></span>
+</div>
+```
+
+## CSS rules that apply to this component (from the page's stylesheets)
+```css
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+```
+
+## Computed styles of the root element (reference)
+```css
+align-items: center;
+box-sizing: border-box;
+color-scheme: light;
+display: flex;
+flex-shrink: 0;
+font-family: "General Sans", sans-serif;
+font-size: 12px;
+height: 35px;
+min-block-size: auto;
+min-height: auto;
+min-inline-size: auto;
+min-width: auto;
+width: 508.263px;
+--token-c77b3c4e-0daf-46c6-a1b0-29156019496d: #666663;
+--token-6ed4f146-9c65-4a34-9731-24bbc5cd2d84: #fff;
+--token-a6c4d3ac-e23d-40ec-a8aa-401fba6daf03: #1f9d55;
+--token-6264d4f3-d061-4025-a155-52f4aad9a04d: #fff;
+--token-63bce5a2-cc9e-4b84-81ab-0136a9448f65: #177a42;
+--token-35b122a8-143f-4bbe-9c30-d9676beab45c: #e2f4e8;
+--framer-will-change-filter-override: none;
+--token-ad05b486-ab67-4387-a0ab-aa7e8a1fbe03: #ffe7e0;
+--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80: #e1e1dc;
+--one-if-corner-shape-supported: 1;
+--token-cc2bdc03-0702-46f4-97a6-e686dbe50809: #e9e9e5;
+--token-6ffdf947-9ddd-4b9b-874f-1118f381a949: #fff;
+--framer-will-change-override: none;
+--token-b900aef7-a607-473e-99b8-c6a7eeedb202: #161616;
+--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6: #ff5a36;
+--token-c91b39ba-3db8-4485-8e52-8e065c7457e6: #bd3412;
+--token-08778633-4d6c-4acc-8dbc-1246ae67b46d: #ffffffd1;
+--token-4fd07fd4-ad9e-4778-b48f-b10f5ad495cd: #161616;
+--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458: #fff;
+--token-9e4da432-c526-4b1d-819d-4f3a1d217ab1: #ff5a36;
+--token-a7cb814b-9352-440e-969e-9a9a99a2306b: #ffffff3d;
+--token-ab593aa5-be52-45df-9362-7b231be195b0: #cdcdc6;
+--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab: #4a4a47;
+--token-08df7120-b482-433c-a96e-0a10eaf6af46: #f3f3f1;
+--framer-aspect-ratio-supported: auto;
+--token-60dcf757-8d59-4bbf-b536-cb09525c13d3: #b9b9b4;
+--token-ea8a9848-2ab8-4548-be31-fee844a56aac: #ffffffdb;
+```
+
+## Fonts
+Font stacks in use: "General Sans", sans-serif
+
+
+## Assets
+Images:
+- https://framerusercontent.com/images/mQTirsRwVav0UEd8lmQrb30rZA.jpg?width=200&height=200
+
+

@@ -1,0 +1,307 @@
+# Replicate this UI component
+
+Source page: https://web-designer-template.framer.website/
+Component: <div class="framer-12ek81u"> — rendered size 1521×52px at a 1536px-wide viewport
+
+## Instructions for the coding agent
+Recreate this component as faithfully as possible in my project (use my existing framework / styling approach, e.g. React + Tailwind if that's what I use). Match layout, spacing, typography, colors, borders, shadows, hover/focus states, transitions and responsive behavior. Swap the sample text/images for placeholders unless told otherwise.
+
+## HTML
+```html
+<div class="framer-12ek81u" data-framer-name="Trust Row" bis_skin_checked="1">
+  <div class="framer-1hffdp4" data-framer-appear-id="1hffdp4" data-framer-name="Rating" bis_skin_checked="1" style="opacity: 1; transform: none; will-change: transform;">
+    <div class="framer-z1224t" data-framer-name="Stars" bis_skin_checked="1">
+      <div class="framer-cbwapr" data-framer-name="Star" bis_skin_checked="1"></div>
+      <div class="framer-bsvaew" data-framer-name="Star" bis_skin_checked="1"></div>
+      <div class="framer-k67pag" data-framer-name="Star" bis_skin_checked="1"></div>
+      <div class="framer-auq9at" data-framer-name="Star" bis_skin_checked="1"></div>
+      <div class="framer-1xlgle" data-framer-name="Star" bis_skin_checked="1"></div>
+    </div>
+    <div class="framer-cuq1av" data-framer-name="Rating Text" data-framer-component-type="RichTextContainer" bis_skin_checked="1" style="transform: none;">
+      <p class="framer-text framer-styles-preset-wq490r" data-styles-preset="mAQwoct8x" dir="auto" style="--framer-text-color: var(--token-c77b3c4e-0daf-46c6-a1b0-29156019496d);">4.9 from 62 reviews</p>
+    </div>
+  </div>
+  <div class="framer-1o2wst2" data-framer-name="Logo Ticker" bis_skin_checked="1" style="overflow-x: clip; display: flex; position: relative;">
+    <ul style="display: flex; position: relative; list-style-type: none; padding: 0px; margin: 0px; justify-content: flex-start; flex-direction: row; gap: 96px; opacity: 1; align-items: center; width: 100%; height: 100%; max-height: 100%; max-width: 100%; transform: translateX(-1824px); will-change: transform;">
+      <li class="ticker-item" aria-hidden="false" aria-posinset="1" aria-setsize="8" data-item-index="0" style="flex-grow: 0; flex-shrink: 0; position: relative; height: fit-content; width: fit-content; transform: translateX(1824px);">
+        <div class="framer-1a2v07r" data-framer-name="Client Logo" bis_skin_checked="1">
+          <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+            <img decoding="auto" loading="lazy" width="600" height="136" sizes="132px" srcset="https://framerusercontent.com/images/q7MgArcvDNk7LzHqK88UJZNzYs0.svg?scale-down-to=512&width=600&height=136 512w, https://framerusercontent.com/images/q7MgArcvDNk7LzHqK88UJZNzYs0.svg?width=600&height=136 600w" src="https://framerusercontent.com/images/q7MgArcvDNk7LzHqK88UJZNzYs0.svg?width=600&height=136" alt="Olmo logo" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
+          </div>
+        </div>
+      </li>
+      <li class="ticker-item" aria-hidden="false" aria-posinset="2" aria-setsize="8" data-item-index="1" style="flex-grow: 0; flex-shrink: 0; position: relative; height: fit-content; width: fit-content; transform: translateX(1824px);">
+        <div class="framer-1ujbfp4" data-framer-name="Client Logo" bis_skin_checked="1">
+          <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+            <img decoding="auto" loading="lazy" width="600" height="136" sizes="132px" srcset="https://framerusercontent.com/images/VkJXwivuUZtJWjLAl6hZcveOua8.svg?scale-down-to=512&width=600&height=136 512w, https://framerusercontent.com/images/VkJXwivuUZtJWjLAl6hZcveOua8.svg?width=600&height=136 600w" src="https://framerusercontent.com/images/VkJXwivuUZtJWjLAl6hZcveOua8.svg?width=600&height=136" alt="Saltway logo" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
+          </div>
+        </div>
+      </li>
+      <li class="ticker-item" aria-hidden="false" aria-posinset="3" aria-setsize="8" data-item-index="2" style="flex-grow: 0; flex-shrink: 0; position: relative; height: fit-content; width: fit-content; transform: translateX(1824px);">
+        <div class="framer-nr0cqa" data-framer-name="Client Logo" bis_skin_checked="1">
+          <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+            <img decoding="auto" loading="lazy" width="600" height="136" sizes="132px" srcset="https://framerusercontent.com/images/Dj53KKkDZsgtsWmF6KSBDTm0XM.svg?scale-down-to=512&width=600&height=136 512w, https://framerusercontent.com/images/Dj53KKkDZsgtsWmF6KSBDTm0XM.svg?width=600&height=136 600w" src="https://framerusercontent.com/images/Dj53KKkDZsgtsWmF6KSBDTm0XM.svg?width=600&height=136" alt="Hale & Finch logo" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
+          </div>
+        </div>
+      </li>
+      <li class="ticker-item" aria-hidden="false" aria-posinset="4" aria-setsize="8" data-item-index="3" style="flex-grow: 0; flex-shrink: 0; position: relative; height: fit-content; width: fit-content; transform: translateX(1824px);">
+        <div class="framer-1h7y5kh" data-framer-name="Client Logo" bis_skin_checked="1">
+          <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+            <img decoding="auto" loading="lazy" width="600" height="136" sizes="132px" srcset="https://framerusercontent.com/images/4poKpj09gseq8gDoQIO7G1dac.svg?scale-down-to=512&width=600&height=136 512w, https://framerusercontent.com/images/4poKpj09gseq8gDoQIO7G1dac.svg?width=600&height=136 600w" src="https://framerusercontent.com/images/4poKpj09gseq8gDoQIO7G1dac.svg?width=600&height=136" alt="Keel Partners logo" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
+          </div>
+        </div>
+      </li>
+      <li class="ticker-item" aria-hidden="false" aria-posinset="5" aria-setsize="8" data-item-index="4" style="flex-grow: 0; flex-shrink: 0; position: relative; height: fit-content; width: fit-content; transform: translateX(1824px);">
+        <div class="framer-1m777jl" data-framer-name="Client Logo" bis_skin_checked="1">
+          <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+            <img decoding="auto" loading="lazy" width="600" height="136" sizes="132px" srcset="https://framerusercontent.com/images/v3jBOJ9RZPGr3FaOwFy1v2Q32Ak.svg?scale-down-to=512&width=600&height=136 512w, https://framerusercontent.com/images/v3jBOJ9RZPGr3FaOwFy1v2Q32Ak.svg?width=600&height=136 600w" src="https://framerusercontent.com/images/v3jBOJ9RZPGr3FaOwFy1v2Q32Ak.svg?width=600&height=136" alt="Fold Architects logo" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
+          </div>
+        </div>
+      </li>
+      <li class="ticker-item" aria-hidden="false" aria-posinset="6" aria-setsize="8" data-item-index="5" style="flex-grow: 0; flex-shrink: 0; position: relative; height: fit-content; width: fit-content; transform: translateX(1824px);">
+        <div class="framer-thzy5j" data-framer-name="Client Logo" bis_skin_checked="1">
+          <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+            <img decoding="auto" loading="lazy" width="600" height="136" sizes="132px" srcset="https://framerusercontent.com/images/339BbcC1Rzzn7qXXHS4mL5hz4.svg?scale-down-to=512&width=600&height=136 512w, https://framerusercontent.com/images/339BbcC1Rzzn7qXXHS4mL5hz4.svg?width=600&height=136 600w" src="https://framerusercontent.com/images/339BbcC1Rzzn7qXXHS4mL5hz4.svg?width=600&height=136" alt="Forkful logo" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
+          </div>
+        </div>
+      </li>
+      <li class="ticker-item" aria-hidden="false" aria-posinset="7" aria-setsize="8" data-item-index="6" style="flex-grow: 0; flex-shrink: 0; position: relative; height: fit-content; width: fit-content; transform: translateX(1824px);">
+        <div class="framer-w5lfbv" data-framer-name="Client Logo" bis_skin_checked="1">
+          <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+            <img decoding="auto" loading="lazy" width="600" height="136" sizes="132px" srcset="https://framerusercontent.com/images/1MHQZtl5TUmKLSSvLvRhkEE3o.svg?scale-down-to=512&width=600&height=136 512w, https://framerusercontent.com/images/1MHQZtl5TUmKLSSvLvRhkEE3o.svg?width=600&height=136 600w" src="https://framerusercontent.com/images/1MHQZtl5TUmKLSSvLvRhkEE3o.svg?width=600&height=136" alt="Casa Orla logo" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
+          </div>
+        </div>
+      </li>
+      <li class="ticker-item" aria-hidden="false" aria-posinset="8" aria-setsize="8" data-item-index="7" style="flex-grow: 0; flex-shrink: 0; position: relative; height: fit-content; width: fit-content; transform: translateX(1824px);">
+        <div class="framer-1yz6imb" data-framer-name="Client Logo" bis_skin_checked="1">
+          <div data-framer-background-image-wrapper="true" bis_skin_checked="1" style="position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px;">
+            <img decoding="auto" loading="lazy" width="600" height="136" sizes="132px" srcset="https://framerusercontent.com/images/TkZNfCf6oIgZHxmbo4hrsBx191M.svg?scale-down-to=512&width=600&height=136 512w, https://framerusercontent.com/images/TkZNfCf6oIgZHxmbo4hrsBx191M.svg?width=600&height=136 600w" src="https://framerusercontent.com/images/TkZNfCf6oIgZHxmbo4hrsBx191M.svg?width=600&height=136" alt="Ridgeline Homes logo" style="display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover;">
+          </div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</div>
+```
+
+## CSS rules that apply to this component (from the page's stylesheets)
+```css
+:root {
+  --framer-font-family-preview: ;
+  --framer-blockquote-font-family: ;
+  --framer-font-family: ;
+  --framer-font-style-preview: ;
+  --framer-blockquote-font-style: ;
+  --framer-font-style: ;
+  --framer-font-weight-preview: ;
+  --framer-blockquote-font-weight: ;
+  --framer-font-weight: ;
+  --framer-blockquote-text-color: ;
+  --framer-text-color: ;
+  --framer-blockquote-font-size: ;
+  --framer-font-size: ;
+  --framer-font-size-scale: ;
+  --framer-blockquote-letter-spacing: ;
+  --framer-letter-spacing: ;
+  --framer-blockquote-text-transform: ;
+  --framer-text-transform: ;
+  --framer-blockquote-text-decoration: ;
+  --framer-text-decoration: ;
+  --framer-blockquote-text-decoration-style: ;
+  --framer-text-decoration-style: ;
+  --framer-blockquote-text-decoration-color: ;
+  --framer-text-decoration-color: ;
+  --framer-blockquote-text-decoration-thickness: ;
+  --framer-text-decoration-thickness: ;
+  --framer-blockquote-text-decoration-skip-ink: ;
+  --framer-text-decoration-skip-ink: ;
+  --framer-blockquote-text-decoration-offset: ;
+  --framer-text-decoration-offset: ;
+  --framer-blockquote-line-height: ;
+  --framer-line-height: ;
+  --framer-blockquote-text-alignment: ;
+  --framer-text-alignment: ;
+  --framer-text-stroke-width: ;
+  --framer-text-stroke-color: ;
+  --framer-font-open-type-features: ;
+  --framer-font-variation-axes-preview: ;
+  --framer-font-variation-axes: ;
+  --framer-text-wrap-override: ;
+  --framer-text-wrap: ;
+  --framer-blockquote-text-background-color: ;
+  --framer-text-background-color: ;
+  --framer-blockquote-text-background-radius: ;
+  --framer-text-background-radius: ;
+  --framer-blockquote-text-background-corner-shape: ;
+  --framer-text-background-corner-shape: ;
+  --framer-blockquote-text-background-padding: ;
+  --framer-text-background-padding: ;
+  --framer-will-change-effect-override: ;
+  --token-55e31acd-f227-4e63-a3dd-2c5fede9eff6: #ff5a36;
+  --overflow-clip-fallback: ;
+  --token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab: #4a4a47;
+  --framer-blockquote-text-color-rgb: ;
+  --framer-text-color-rgb: ;
+  --framer-text-stroke-color-rgb: ;
+  --text-truncation-display-inline-for-safari-16: ;
+  --text-truncation-line-break-for-safari-16: ;
+}
+
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+h1, h2, h3, h4, h5, h6, p, figure { margin: 0px; }
+[data-framer-component-type] { position: absolute; }
+[data-framer-component-type="RichTextContainer"] { --framer-text-fill-shadow: initial; --framer-text-fill-text-shadow: initial; outline: none; flex-direction: column; flex-shrink: 0; justify-content: flex-start; display: flex; }
+p.framer-text, div.framer-text, figure.framer-text, h1.framer-text, h2.framer-text, h3.framer-text, h4.framer-text, h5.framer-text, h6.framer-text, ol.framer-text, ul.framer-text { margin: 0px; padding: 0px; }
+p.framer-text, div.framer-text, h1.framer-text, h2.framer-text, h3.framer-text, h4.framer-text, h5.framer-text, h6.framer-text, li.framer-text, ol.framer-text, ul.framer-text, mark.framer-text, span.framer-text:not([data-text-fill]) { font-family: var(--framer-font-family-preview,var(--framer-blockquote-font-family,var(--framer-font-family,Inter, Inter Placeholder, sans-serif))); font-style: var(--framer-font-style-preview,var(--framer-blockquote-font-style,var(--framer-font-style,normal))); font-weight: var(--framer-font-weight-preview,var(--framer-blockquote-font-weight,var(--framer-font-weight,400))); color: var(--framer-blockquote-text-color,var(--framer-text-color,#000)); font-size: calc(var(--framer-blockquote-font-size,var(--framer-font-size,16px)) * var(--framer-font-size-scale,1)); letter-spacing: var(--framer-blockquote-letter-spacing,var(--framer-letter-spacing,0)); text-transform: var(--framer-blockquote-text-transform,var(--framer-text-transform,none)); text-decoration-line: var(--framer-blockquote-text-decoration,var(--framer-text-decoration,initial)); text-decoration-style: var(--framer-blockquote-text-decoration-style,var(--framer-text-decoration-style,initial)); text-decoration-color: var(--framer-blockquote-text-decoration-color,var(--framer-text-decoration-color,initial)); text-decoration-thickness: var(--framer-blockquote-text-decoration-thickness,var(--framer-text-decoration-thickness,initial)); text-decoration-skip-ink: var(--framer-blockquote-text-decoration-skip-ink,var(--framer-text-decoration-skip-ink,initial)); text-underline-offset: var(--framer-blockquote-text-decoration-offset,var(--framer-text-decoration-offset,initial)); line-height: var(--framer-blockquote-line-height,var(--framer-line-height,1.2em)); text-align: var(--framer-blockquote-text-alignment,var(--framer-text-alignment,start)); -webkit-text-stroke-width: var(--framer-text-stroke-width,initial); -webkit-text-stroke-color: var(--framer-text-stroke-color,initial); font-feature-settings: var(--framer-font-open-type-features,initial); font-variation-settings: var(--framer-font-variation-axes-preview,var(--framer-font-variation-axes,normal)); text-wrap: var(--framer-text-wrap-override,var(--framer-text-wrap)); }
+mark.framer-text, p.framer-text, div.framer-text, h1.framer-text, h2.framer-text, h3.framer-text, h4.framer-text, h5.framer-text, h6.framer-text, li.framer-text, ol.framer-text, ul.framer-text { background-color: var(--framer-blockquote-text-background-color,var(--framer-text-background-color,initial)); border-radius: var(--framer-blockquote-text-background-radius,var(--framer-text-background-radius,initial)); corner-shape: var(--framer-blockquote-text-background-corner-shape,var(--framer-text-background-corner-shape,initial)); padding: var(--framer-blockquote-text-background-padding,var(--framer-text-background-padding,initial)); }
+.framer-XRpXv .framer-1ny0diq, .framer-XRpXv .framer-1ubq44e, .framer-XRpXv .framer-duolm3, .framer-XRpXv .framer-139x9ye, .framer-XRpXv .framer-cuq1av, .framer-XRpXv .framer-x1jfm4, .framer-XRpXv .framer-g1gzae, .framer-XRpXv .framer-1tkoog3, .framer-XRpXv .framer-1b5g50l { white-space: pre; flex: 0 0 auto; width: auto; height: auto; position: relative; }
+.framer-XRpXv .framer-12ek81u { flex-flow: row; flex: 0 0 auto; place-content: center; align-items: center; gap: 56px; width: 100%; height: min-content; padding: 22px 70px 0px; display: flex; position: relative; }
+.framer-XRpXv .framer-1hffdp4 { will-change: var(--framer-will-change-effect-override,transform); flex-flow: row; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 10px; width: min-content; height: min-content; padding: 0px; display: flex; position: relative; }
+.framer-XRpXv .framer-z1224t { flex-flow: row; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 2px; width: min-content; height: min-content; padding: 0px; display: flex; position: relative; }
+.framer-XRpXv .framer-cbwapr, .framer-XRpXv .framer-bsvaew, .framer-XRpXv .framer-k67pag, .framer-XRpXv .framer-auq9at, .framer-XRpXv .framer-1xlgle { background-color: var(--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6); flex: 0 0 auto; width: 14px; height: 14px; position: relative; mask: url("https://framerusercontent.com/images/YqvnPzf6GCBXmXgEtgfMy66PEE.svg?width=24&height=24") 50% center / cover no-repeat alpha; }
+.framer-XRpXv .framer-1o2wst2 { height: min-content; overflow: var(--overflow-clip-fallback,clip); flex-flow: row; flex: 1 0 0px; place-content: center flex-start; align-items: center; gap: 96px; width: 1px; padding: 0px; display: flex; position: relative; mask: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 14%, rgb(0, 0, 0) 86%, rgba(0, 0, 0, 0) 100%); }
+.framer-XRpXv .framer-1a2v07r, .framer-XRpXv .framer-1ujbfp4, .framer-XRpXv .framer-nr0cqa, .framer-XRpXv .framer-1h7y5kh, .framer-XRpXv .framer-1m777jl, .framer-XRpXv .framer-thzy5j, .framer-XRpXv .framer-w5lfbv, .framer-XRpXv .framer-1yz6imb { flex: 0 0 auto; width: 132px; height: 30px; position: relative; }
+.framer-SqcxD .framer-styles-preset-wq490r:not(.rich-text-wrapper), .framer-SqcxD .framer-styles-preset-wq490r.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.5em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+
+@supports not (color:color(display-p3 1 1 1)) {
+  p.framer-text, div.framer-text, h1.framer-text, h2.framer-text, h3.framer-text, h4.framer-text, h5.framer-text, h6.framer-text, li.framer-text, ol.framer-text, ul.framer-text, span.framer-text:not([data-text-fill]) { color: var(--framer-blockquote-text-color-rgb,var(--framer-blockquote-text-color,var(--framer-text-color-rgb,var(--framer-text-color,#000)))); -webkit-text-stroke-color: var(--framer-text-stroke-color-rgb,var(--framer-text-stroke-color,initial)); }
+}
+
+@supports (background:-webkit-named-image(i)) and (not (contain-intrinsic-size:inherit)) {
+  div.framer-text, p.framer-text, h1.framer-text, h2.framer-text, h3.framer-text, h4.framer-text, h5.framer-text, h6.framer-text, ol.framer-text, ul.framer-text, li.framer-text, blockquote.framer-text, .framer-text.framer-image { display: var(--text-truncation-display-inline-for-safari-16,revert); }
+  div.framer-text::after, p.framer-text::after, h1.framer-text::after, h2.framer-text::after, h3.framer-text::after, h4.framer-text::after, h5.framer-text::after, h6.framer-text::after, ol.framer-text::after, ul.framer-text::after, li.framer-text::after, blockquote.framer-text::after, .framer-text.framer-image::after { content: var(--text-truncation-line-break-for-safari-16); white-space: pre; }
+}
+
+@media (max-width: 1199px) and (min-width: 810px) {
+  .framer-SqcxD .framer-styles-preset-wq490r:not(.rich-text-wrapper), .framer-SqcxD .framer-styles-preset-wq490r.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.5em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-SqcxD .framer-styles-preset-wq490r:not(.rich-text-wrapper), .framer-SqcxD .framer-styles-preset-wq490r.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.5em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-SqcxD .framer-styles-preset-wq490r:not(.rich-text-wrapper), .framer-SqcxD .framer-styles-preset-wq490r.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.5em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-SqcxD .framer-styles-preset-wq490r:not(.rich-text-wrapper), .framer-SqcxD .framer-styles-preset-wq490r.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.5em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+}
+
+@media (max-width: 809px) and (min-width: 0) {
+  .framer-SqcxD .framer-styles-preset-wq490r:not(.rich-text-wrapper), .framer-SqcxD .framer-styles-preset-wq490r.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.5em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-SqcxD .framer-styles-preset-wq490r:not(.rich-text-wrapper), .framer-SqcxD .framer-styles-preset-wq490r.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.5em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-SqcxD .framer-styles-preset-wq490r:not(.rich-text-wrapper), .framer-SqcxD .framer-styles-preset-wq490r.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.5em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+  .framer-SqcxD .framer-styles-preset-wq490r:not(.rich-text-wrapper), .framer-SqcxD .framer-styles-preset-wq490r.rich-text-wrapper p { --framer-font-family: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-bold-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-family-italic: "General Sans", "General Sans Placeholder", sans-serif; --framer-font-open-type-features: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on; --framer-font-size: 15px; --framer-font-style: normal; --framer-font-style-bold: normal; --framer-font-style-bold-italic: italic; --framer-font-style-italic: italic; --framer-font-variation-axes: normal; --framer-font-weight: 400; --framer-font-weight-bold: 700; --framer-font-weight-bold-italic: 700; --framer-font-weight-italic: 400; --framer-letter-spacing: 0em; --framer-line-height: 1.5em; --framer-paragraph-spacing: 20px; --framer-text-alignment: start; --framer-text-color: var(--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab); --framer-text-decoration: none; --framer-text-stroke-color: initial; --framer-text-stroke-width: initial; --framer-text-transform: none; }
+}
+
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  .framer-XRpXv .framer-12ek81u { gap: 32px; padding: 22px 32px 0px; }
+}
+
+@media (max-width: 809.98px) {
+  .framer-XRpXv .framer-12ek81u { flex-direction: column; gap: 18px; padding: 22px 20px 0px; }
+  .framer-XRpXv .framer-1o2wst2 { flex: 0 0 auto; gap: 56px; width: 100%; }
+  .framer-XRpXv .framer-1a2v07r, .framer-XRpXv .framer-1ujbfp4, .framer-XRpXv .framer-nr0cqa, .framer-XRpXv .framer-1h7y5kh, .framer-XRpXv .framer-1m777jl, .framer-XRpXv .framer-thzy5j, .framer-XRpXv .framer-w5lfbv, .framer-XRpXv .framer-1yz6imb { width: 112px; height: 26px; }
+}
+```
+
+## @font-face used
+```css
+@font-face { font-family: "General Sans"; src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/3RZHWSNONLLWJK3RLPEKUZOMM56GO4LJ/BPDRY7AHVI3MCDXXVXTQQ76H3UXA63S3/SB2OEB6IKZPRR6JT4GFJ2TFT6HBB6AZN.woff2"); font-display: swap; font-style: normal; font-weight: 500; }
+
+@font-face { font-family: "General Sans"; src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/KWXO5X3YW4X7OLUMPO4X24HQJGJU7E2Q/VOWUQZS3YLP66ZHPTXAFSH6YACY4WJHT/NIQ54PVBBIWVK3PFSOIOUJSXIJ5WTNDP.woff2"); font-display: swap; font-style: normal; font-weight: 700; }
+
+@font-face { font-family: "General Sans"; src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/IZAMKIKJNFHYAA4XTXOGUSQUJWNXQHPE/2S5HU7TKNAV6MHTRNU2NPZD7U4OT6VKE/HCZ5OQRTYQOAVSHRS6UOFWUZ5CGI6JRO.woff2"); font-display: swap; font-style: italic; font-weight: 700; }
+
+@font-face { font-family: "General Sans"; src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/ST6AL2GVQRSWVDOXZNSHY2SMWYYSVFEK/WJ26NN5JS6IPLBXEKX7WHB7HACXDTAKH/H7W54QQR2V6KL5KMDA2PD2KSQRCZHPRE.woff2"); font-display: swap; font-style: italic; font-weight: 500; }
+
+@font-face { font-family: "General Sans"; src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/MFQT7HFGCR2L5ULQTW6YXYZXXHMPKLJ3/YWQ244D6TACUX5JBKATPOW5I5MGJ3G73/7YY3ZAAE3TRV2LANYOLXNHTPHLXVWTKH.woff2"); font-display: swap; font-style: normal; font-weight: 400; }
+
+@font-face { font-family: "General Sans"; src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/GQOITZI54NH6HDBP26XAMQYTXB4JQ3NQ/VY7SXNCPHYFLQTOFY72GM4OZTBH62U2D/AHPLTG2YASI4OYLGJV4CF3P25VBHPK5X.woff2"); font-display: swap; font-style: italic; font-weight: 400; }
+
+@font-face { font-family: "General Sans"; src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/K46YRH762FH3QJ25IQM3VAXAKCHEXXW4/ISLWQPUZHZF33LRIOTBMFOJL57GBGQ4B/3ZLMEXZEQPLTEPMHTQDAUXP5ZZXCZAEN.woff2"); font-display: swap; font-style: normal; font-weight: 600; }
+
+@font-face { font-family: "General Sans"; src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/T2VB54RK54AYH45QBSFO6FWJJBOGDZQS/WZUJLZL2KK72TQFDHQ6EV4KREZ7WEUL2/6FVUUVSLJPCCVHIJND4LQZIT4MFZBXYJ.woff2"); font-display: swap; font-style: italic; font-weight: 600; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/5vvr9Vy74if2I6bQbJvbw7SY1pQ.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+460-52F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/EOr0mi4hNtlgWNn9if640EZzXCo.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/Y9k9QrlZAqio88Klkmbd8VoMQc.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+1F00-1FFF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/OYrD2tBIBPvoJXiIHnLoOXnY9M.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+370-3FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/JeYwfuaPfZHQhEG8U5gtPDZ7WQ.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+100-24F, U+259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F, U+2070, U+2074-207E, U+2080-208E, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Inter; src: url("https://framerusercontent.com/assets/b6Y37FthZeALduNqHicBT6FutY.woff2"); font-display: swap; font-style: normal; font-weight: 400; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: "General Sans Placeholder"; src: local("Arial"); ascent-override: 99.89%; descent-override: 23.74%; line-gap-override: 9.89%; size-adjust: 101.11%; }
+
+@font-face { font-family: "Inter Placeholder"; src: local("Arial"); ascent-override: 89.79%; descent-override: 22.36%; line-gap-override: 0%; size-adjust: 107.89%; }
+```
+
+## Computed styles of the root element (reference)
+```css
+align-content: center;
+align-items: center;
+bottom: 0px;
+box-sizing: border-box;
+color-scheme: light;
+column-gap: 56px;
+display: flex;
+flex-shrink: 0;
+font-family: sans-serif;
+font-size: 12px;
+height: 52px;
+justify-content: center;
+left: 0px;
+min-block-size: auto;
+min-height: auto;
+min-inline-size: auto;
+min-width: auto;
+padding-left: 70px;
+padding-right: 70px;
+padding-top: 22px;
+position: relative;
+right: 0px;
+row-gap: 56px;
+top: 0px;
+width: 1520.8px;
+--token-c77b3c4e-0daf-46c6-a1b0-29156019496d: #666663;
+--token-6ed4f146-9c65-4a34-9731-24bbc5cd2d84: #fff;
+--token-a6c4d3ac-e23d-40ec-a8aa-401fba6daf03: #1f9d55;
+--token-63bce5a2-cc9e-4b84-81ab-0136a9448f65: #177a42;
+--framer-will-change-filter-override: none;
+--token-35b122a8-143f-4bbe-9c30-d9676beab45c: #e2f4e8;
+--token-6264d4f3-d061-4025-a155-52f4aad9a04d: #fff;
+--token-ad05b486-ab67-4387-a0ab-aa7e8a1fbe03: #ffe7e0;
+--token-8caebc08-e092-48f1-830d-9f5e3f2e0c80: #e1e1dc;
+--token-cc2bdc03-0702-46f4-97a6-e686dbe50809: #e9e9e5;
+--one-if-corner-shape-supported: 1;
+--token-6ffdf947-9ddd-4b9b-874f-1118f381a949: #fff;
+--framer-will-change-override: none;
+--token-b900aef7-a607-473e-99b8-c6a7eeedb202: #161616;
+--token-55e31acd-f227-4e63-a3dd-2c5fede9eff6: #ff5a36;
+--token-c91b39ba-3db8-4485-8e52-8e065c7457e6: #bd3412;
+--token-08778633-4d6c-4acc-8dbc-1246ae67b46d: #ffffffd1;
+--token-4fd07fd4-ad9e-4778-b48f-b10f5ad495cd: #161616;
+--token-9e4da432-c526-4b1d-819d-4f3a1d217ab1: #ff5a36;
+--token-6ca2fab5-ea9a-45e0-b9b2-8c8c71f02458: #fff;
+--token-a7cb814b-9352-440e-969e-9a9a99a2306b: #ffffff3d;
+--token-e9f9f619-5ea2-4ff3-a0b0-9aeb4e23e9ab: #4a4a47;
+--token-ab593aa5-be52-45df-9362-7b231be195b0: #cdcdc6;
+--token-08df7120-b482-433c-a96e-0a10eaf6af46: #f3f3f1;
+--framer-aspect-ratio-supported: auto;
+--token-60dcf757-8d59-4bbf-b536-cb09525c13d3: #b9b9b4;
+--token-ea8a9848-2ab8-4548-be31-fee844a56aac: #ffffffdb;
+```
+
+## Fonts
+Font stacks in use: sans-serif | "General Sans", "General Sans Placeholder", sans-serif
+
+
+## Assets
+Images:
+- https://framerusercontent.com/images/q7MgArcvDNk7LzHqK88UJZNzYs0.svg?scale-down-to=512&width=600&height=136
+- https://framerusercontent.com/images/VkJXwivuUZtJWjLAl6hZcveOua8.svg?scale-down-to=512&width=600&height=136
+- https://framerusercontent.com/images/Dj53KKkDZsgtsWmF6KSBDTm0XM.svg?scale-down-to=512&width=600&height=136
+- https://framerusercontent.com/images/4poKpj09gseq8gDoQIO7G1dac.svg?scale-down-to=512&width=600&height=136
+- https://framerusercontent.com/images/v3jBOJ9RZPGr3FaOwFy1v2Q32Ak.svg?scale-down-to=512&width=600&height=136
+- https://framerusercontent.com/images/339BbcC1Rzzn7qXXHS4mL5hz4.svg?scale-down-to=512&width=600&height=136
+- https://framerusercontent.com/images/1MHQZtl5TUmKLSSvLvRhkEE3o.svg?scale-down-to=512&width=600&height=136
+- https://framerusercontent.com/images/TkZNfCf6oIgZHxmbo4hrsBx191M.svg?scale-down-to=512&width=600&height=136
+
