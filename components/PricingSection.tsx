@@ -87,7 +87,7 @@ export function PricingSection() {
                 return (
                   <div
                     key={`${selectedService.id}-${tier.tier}`}
-                    className={`flex min-h-[470px] w-full flex-col items-start rounded-[24px] p-[28px] min-[810px]:p-[34px] ${
+                    className={`flex min-h-[470px] w-full flex-col items-start rounded-[22px] p-[28px] min-[810px]:p-[34px] ${
                       isDark
                         ? 'bg-[var(--bg-dark-card)] text-[#F1F3EE] ring-1 ring-[var(--border-divider)] shadow-[var(--shadow-float)]'
                         : 'bg-[var(--bg-surface)] text-[var(--text-primary)] border border-[var(--border-hairline)] shadow-[var(--shadow-nav)]'
@@ -127,7 +127,7 @@ export function PricingSection() {
 
                     <div
                       aria-hidden="true"
-                      className={`my-6 h-[1px] w-full ${
+                      className={`my-5 h-[1px] w-full ${
                         isDark ? 'bg-white/15' : 'bg-[var(--border-hairline)]'
                       }`}
                     />
@@ -160,7 +160,7 @@ export function PricingSection() {
                             ) : (
                               <X
                                 className={`mt-0.5 h-4 w-4 shrink-0 ${
-                                  isDark ? 'text-red-400' : 'text-red-600 dark:text-red-400'
+                                  isDark ? 'text-[#8D9A91]' : 'text-[var(--text-muted)]'
                                 }`}
                                 strokeWidth={2.2}
                                 aria-hidden="true"
@@ -198,7 +198,7 @@ export function PricingSection() {
                 <h3 className="font-display text-[21px] sm:text-[23px] font-medium tracking-[-0.025em] text-[var(--text-primary)]">
                   Need only specific features?
                 </h3>
-                <p className="mt-1.5 text-[15px] leading-[1.6] text-[var(--text-muted)]">
+                <p className="mt-1.5 text-[15px] leading-[1.6] text-[var(--text-secondary)] text-pretty">
                   {BUSINESS.paymentTerms}
                 </p>
               </div>

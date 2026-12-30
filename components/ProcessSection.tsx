@@ -12,7 +12,6 @@ import {
 } from 'motion/react';
 import { PROCESS_STEPS } from '@/lib/ripeyield-data';
 import { KineticButton } from './KineticButton';
-import { SectionKicker } from './SectionHeader';
 import { ToolsLogoStrip } from './ToolsSection';
 import { useRipeyield } from './ThemeAndLocaleProvider';
 
@@ -211,8 +210,6 @@ export function ProcessSection() {
           <div className="flex w-full flex-col items-center gap-[20px] min-[810px]:sticky min-[810px]:top-[88px] min-[810px]:gap-[24px]">
             {/* Centered Header Block */}
             <div className="flex w-full max-w-[700px] flex-col items-center gap-[12px] px-2 text-center">
-              <SectionKicker label="Process" />
-
               <h2 className="font-display text-[32px] font-medium leading-[1.15] tracking-[-0.03em] text-[var(--text-primary)] text-balance sm:text-[40px] min-[1200px]:text-[52px]">
                 Simple steps from quote to launch
               </h2>
@@ -482,7 +479,7 @@ export function ProcessSection() {
                           onClick={() => handleSelectStep(idx)}
                           aria-pressed={isActive}
                           aria-label={`Go to step ${step.step}: ${step.title}`}
-                          className="flex h-[22px] w-[22px] cursor-pointer items-center justify-center rounded-full"
+                          className="flex h-[22px] w-[22px] cursor-pointer items-center justify-center rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]"
                         >
                           <span
                             className={`block h-[8px] w-[8px] rounded-full transition-all duration-200 ${

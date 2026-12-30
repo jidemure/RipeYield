@@ -417,7 +417,7 @@ export function AdminInbox() {
             type="button"
             onClick={() => setMobileMenuOpen(false)}
             aria-label="Close sidebar menu"
-            className="inline-flex h-8 w-8 items-center justify-center rounded-[8px] text-[#A8B3AB] hover:bg-white/10 hover:text-white lg:hidden cursor-pointer"
+            className="inline-flex h-8 w-8 items-center justify-center rounded-[8px] text-[#A8B3AB] hover:bg-white/10 hover:text-white lg:hidden cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5FBF8A]"
           >
             <X className="h-4 w-4" aria-hidden="true" />
           </button>
@@ -438,8 +438,8 @@ export function AdminInbox() {
                 }}
                 className={
                   active
-                    ? 'flex w-full items-center justify-between rounded-[10px] bg-[#1D3227] px-3.5 py-2.5 text-[14px] font-medium text-[#5FBF8A] ring-1 ring-[#5FBF8A]/25 cursor-pointer'
-                    : 'flex w-full items-center justify-between rounded-[10px] px-3.5 py-2.5 text-[14px] font-medium text-[#A8B3AB] hover:bg-white/5 hover:text-[#F1F3EE] cursor-pointer'
+                    ? 'flex w-full items-center justify-between rounded-[10px] bg-[#1D3227] px-3.5 py-2.5 text-[14px] font-medium text-[#5FBF8A] ring-1 ring-[#5FBF8A]/25 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5FBF8A]'
+                    : 'flex w-full items-center justify-between rounded-[10px] px-3.5 py-2.5 text-[14px] font-medium text-[#A8B3AB] hover:bg-white/5 hover:text-[#F1F3EE] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5FBF8A]'
                 }
               >
                 <span className="flex items-center gap-3">
@@ -467,7 +467,7 @@ export function AdminInbox() {
       <div className="space-y-2 border-t border-white/10 p-3">
         <Link
           href="/"
-          className="flex w-full items-center gap-3 rounded-[10px] px-3.5 py-2.5 text-[14px] font-medium text-[#A8B3AB] no-underline hover:bg-white/5 hover:text-[#F1F3EE]"
+          className="flex w-full items-center gap-3 rounded-[10px] px-3.5 py-2.5 text-[14px] font-medium text-[#A8B3AB] no-underline hover:bg-white/5 hover:text-[#F1F3EE] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5FBF8A]"
         >
           <ArrowLeft className="h-4 w-4 shrink-0" aria-hidden="true" />
           <span>Back to website</span>
@@ -482,7 +482,7 @@ export function AdminInbox() {
             <button
               type="button"
               onClick={() => void handleSignOut()}
-              className="mt-2.5 flex w-full items-center justify-center gap-2 rounded-[8px] border border-white/15 px-3 py-1.5 text-[12px] font-medium text-[#F1F3EE] hover:bg-white/10 cursor-pointer"
+              className="mt-2.5 flex w-full items-center justify-center gap-2 rounded-[8px] border border-white/15 px-3 py-1.5 text-[12px] font-medium text-[#F1F3EE] hover:bg-white/10 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5FBF8A]"
             >
               <LogOut className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Sign out</span>
@@ -619,7 +619,7 @@ export function AdminInbox() {
                     value={loginEmail}
                     onChange={(e) => setLoginEmail(e.target.value)}
                     placeholder={BUSINESS.email}
-                    className="h-[46px] w-full rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-canvas)] px-3.5 text-[15px] text-[var(--text-primary)] focus:border-[var(--color-primary)] focus:outline-none"
+                    className="h-[46px] w-full rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-canvas)] px-3.5 text-[15px] text-[var(--text-primary)] focus:border-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]/40"
                   />
                 </div>
 
@@ -637,7 +637,7 @@ export function AdminInbox() {
                     value={loginPassword}
                     onChange={(e) => setLoginPassword(e.target.value)}
                     placeholder="Enter your password"
-                    className="h-[46px] w-full rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-canvas)] px-3.5 text-[15px] text-[var(--text-primary)] focus:border-[var(--color-primary)] focus:outline-none"
+                    className="h-[46px] w-full rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-canvas)] px-3.5 text-[15px] text-[var(--text-primary)] focus:border-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]/40"
                   />
                 </div>
 
@@ -653,7 +653,7 @@ export function AdminInbox() {
                 <button
                   type="submit"
                   disabled={signingIn}
-                  className="h-[46px] w-full rounded-[10px] bg-[var(--color-primary)] text-[15px] font-medium text-[var(--color-primary-fg)] hover:bg-[var(--color-primary-hover)] disabled:opacity-60 cursor-pointer"
+                  className="h-[46px] w-full rounded-[10px] bg-[var(--color-primary)] text-[15px] font-medium text-[var(--color-primary-fg)] hover:bg-[var(--color-primary-hover)] disabled:opacity-60 transition-colors active:scale-[0.985] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bg-surface)]"
                 >
                   {signingIn ? 'Signing in…' : 'Sign in'}
                 </button>
@@ -710,7 +710,7 @@ export function AdminInbox() {
               type="button"
               onClick={toggleTheme}
               aria-label={`Switch to ${theme === 'light' ? 'dark' : 'light'} theme`}
-              className="inline-flex h-9 w-9 items-center justify-center rounded-[10px] border border-[var(--border-hairline)] bg-[var(--bg-canvas)] text-[var(--text-primary)] hover:bg-[var(--color-primary-soft)] hover:text-[var(--color-primary)] cursor-pointer"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-[10px] border border-[var(--border-hairline)] bg-[var(--bg-canvas)] text-[var(--text-primary)] hover:bg-[var(--color-primary-soft)] hover:text-[var(--color-primary)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]"
             >
               {theme === 'light' ? (
                 <Moon className="h-4 w-4" aria-hidden="true" />
@@ -721,7 +721,7 @@ export function AdminInbox() {
             <button
               type="button"
               onClick={() => void loadSubmissions()}
-              className="inline-flex h-9 items-center gap-1.5 rounded-[10px] border border-[var(--border-hairline)] bg-[var(--bg-canvas)] px-3 text-[13px] font-medium text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)] cursor-pointer"
+              className="inline-flex h-9 items-center gap-1.5 rounded-[10px] border border-[var(--border-hairline)] bg-[var(--bg-canvas)] px-3 text-[13px] font-medium text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]"
             >
               <RefreshCw className={`h-3.5 w-3.5 ${loading ? 'animate-spin' : ''}`} aria-hidden="true" />
               <span className="hidden sm:inline">Refresh</span>
@@ -729,7 +729,7 @@ export function AdminInbox() {
             <button
               type="button"
               onClick={() => void handleDownloadCsv()}
-              className="inline-flex h-9 items-center gap-1.5 rounded-[10px] bg-[var(--color-primary)] px-3 text-[13px] font-medium text-[var(--color-primary-fg)] hover:bg-[var(--color-primary-hover)] cursor-pointer"
+              className="inline-flex h-9 items-center gap-1.5 rounded-[10px] bg-[var(--color-primary)] px-3 text-[13px] font-medium text-[var(--color-primary-fg)] hover:bg-[var(--color-primary-hover)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bg-surface)]"
             >
               <Download className="h-3.5 w-3.5" aria-hidden="true" />
               <span className="hidden sm:inline">Export CSV</span>
@@ -916,7 +916,7 @@ export function AdminInbox() {
                       value={searchQuery}
                       onChange={(e) => setSearchQuery(e.target.value)}
                       placeholder="Search name, business, email, ref…"
-                      className="h-[42px] w-full rounded-[10px] border border-[var(--border-hairline)] bg-[var(--bg-surface)] pl-9 pr-3 text-[14px] text-[var(--text-primary)] focus:border-[var(--color-primary)] focus:outline-none"
+                      className="h-[42px] w-full rounded-[10px] border border-[var(--border-hairline)] bg-[var(--bg-surface)] pl-9 pr-3 text-[14px] text-[var(--text-primary)] focus:border-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]/40"
                     />
                   </div>
                   <div className="flex flex-wrap items-center gap-1.5">
@@ -927,8 +927,8 @@ export function AdminInbox() {
                         onClick={() => setStatusFilter(s)}
                         className={
                           statusFilter === s
-                            ? 'rounded-[8px] bg-[var(--color-primary)] px-3 py-1.5 text-[13px] font-medium capitalize text-[var(--color-primary-fg)] cursor-pointer'
-                            : 'rounded-[8px] border border-[var(--border-hairline)] bg-[var(--bg-surface)] px-3 py-1.5 text-[13px] font-medium capitalize text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer'
+                            ? 'rounded-[8px] bg-[var(--color-primary)] px-3 py-1.5 text-[13px] font-medium capitalize text-[var(--color-primary-fg)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]'
+                            : 'rounded-[8px] border border-[var(--border-hairline)] bg-[var(--bg-surface)] px-3 py-1.5 text-[13px] font-medium capitalize text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]'
                         }
                       >
                         {s}
@@ -1041,7 +1041,7 @@ export function AdminInbox() {
                               onChange={(e) =>
                                 void handleStatusChange(q.referenceId, e.target.value as StatusValue)
                               }
-                              className="h-[38px] rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 text-[13px] font-medium text-[var(--text-primary)] cursor-pointer"
+                              className="h-[38px] rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 text-[13px] font-medium text-[var(--text-primary)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]"
                             >
                               {STATUS_OPTIONS.map((opt) => (
                                 <option key={opt.value} value={opt.value}>
@@ -1055,14 +1055,14 @@ export function AdminInbox() {
                                 <button
                                   type="button"
                                   onClick={() => void handleDelete(q.referenceId)}
-                                  className="h-[36px] flex-1 rounded-[8px] bg-red-700 px-2.5 text-[12px] font-medium text-white cursor-pointer"
+                                  className="h-[36px] flex-1 rounded-[8px] bg-red-700 px-2.5 text-[12px] font-medium text-white cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500"
                                 >
                                   Confirm
                                 </button>
                                 <button
                                   type="button"
                                   onClick={() => setConfirmDeleteRef(null)}
-                                  className="h-[36px] rounded-[8px] border border-[var(--border-hairline)] px-2 text-[12px] text-[var(--text-secondary)] cursor-pointer"
+                                  className="h-[36px] rounded-[8px] border border-[var(--border-hairline)] px-2 text-[12px] text-[var(--text-secondary)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]"
                                 >
                                   Cancel
                                 </button>
@@ -1071,7 +1071,7 @@ export function AdminInbox() {
                               <button
                                 type="button"
                                 onClick={() => setConfirmDeleteRef(q.referenceId)}
-                                className="inline-flex h-[36px] items-center justify-center gap-1.5 rounded-[10px] border border-[var(--border-hairline)] px-3 text-[13px] font-medium text-[var(--text-muted)] hover:border-red-300 hover:text-red-700 dark:hover:text-red-300 cursor-pointer"
+                                className="inline-flex h-[36px] items-center justify-center gap-1.5 rounded-[10px] border border-[var(--border-hairline)] px-3 text-[13px] font-medium text-[var(--text-muted)] hover:border-red-300 hover:text-red-700 dark:hover:text-red-300 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]"
                               >
                                 <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
                                 <span>Delete</span>
@@ -1100,7 +1100,7 @@ export function AdminInbox() {
                       value={searchQuery}
                       onChange={(e) => setSearchQuery(e.target.value)}
                       placeholder="Search messages…"
-                      className="h-[42px] w-full rounded-[10px] border border-[var(--border-hairline)] bg-[var(--bg-surface)] pl-9 pr-3 text-[14px] text-[var(--text-primary)] focus:border-[var(--color-primary)] focus:outline-none"
+                      className="h-[42px] w-full rounded-[10px] border border-[var(--border-hairline)] bg-[var(--bg-surface)] pl-9 pr-3 text-[14px] text-[var(--text-primary)] focus:border-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]/40"
                     />
                   </div>
                   <div className="flex flex-wrap items-center gap-1.5">
@@ -1111,8 +1111,8 @@ export function AdminInbox() {
                         onClick={() => setStatusFilter(s)}
                         className={
                           statusFilter === s
-                            ? 'rounded-[8px] bg-[var(--color-primary)] px-3 py-1.5 text-[13px] font-medium capitalize text-[var(--color-primary-fg)] cursor-pointer'
-                            : 'rounded-[8px] border border-[var(--border-hairline)] bg-[var(--bg-surface)] px-3 py-1.5 text-[13px] font-medium capitalize text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer'
+                            ? 'rounded-[8px] bg-[var(--color-primary)] px-3 py-1.5 text-[13px] font-medium capitalize text-[var(--color-primary-fg)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]'
+                            : 'rounded-[8px] border border-[var(--border-hairline)] bg-[var(--bg-surface)] px-3 py-1.5 text-[13px] font-medium capitalize text-[var(--text-secondary)] hover:text-[var(--text-primary)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]'
                         }
                       >
                         {s}
@@ -1179,7 +1179,7 @@ export function AdminInbox() {
                               onChange={(e) =>
                                 void handleStatusChange(m.referenceId, e.target.value as StatusValue)
                               }
-                              className="h-[38px] rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 text-[13px] font-medium text-[var(--text-primary)] cursor-pointer"
+                              className="h-[38px] rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 text-[13px] font-medium text-[var(--text-primary)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]"
                             >
                               {STATUS_OPTIONS.map((opt) => (
                                 <option key={opt.value} value={opt.value}>
@@ -1192,14 +1192,14 @@ export function AdminInbox() {
                                 <button
                                   type="button"
                                   onClick={() => void handleDelete(m.referenceId)}
-                                  className="h-[36px] flex-1 rounded-[8px] bg-red-700 px-2.5 text-[12px] font-medium text-white cursor-pointer"
+                                  className="h-[36px] flex-1 rounded-[8px] bg-red-700 px-2.5 text-[12px] font-medium text-white cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500"
                                 >
                                   Confirm
                                 </button>
                                 <button
                                   type="button"
                                   onClick={() => setConfirmDeleteRef(null)}
-                                  className="h-[36px] rounded-[8px] border border-[var(--border-hairline)] px-2 text-[12px] text-[var(--text-secondary)] cursor-pointer"
+                                  className="h-[36px] rounded-[8px] border border-[var(--border-hairline)] px-2 text-[12px] text-[var(--text-secondary)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]"
                                 >
                                   Cancel
                                 </button>
@@ -1208,7 +1208,7 @@ export function AdminInbox() {
                               <button
                                 type="button"
                                 onClick={() => setConfirmDeleteRef(m.referenceId)}
-                                className="inline-flex h-[36px] items-center justify-center gap-1.5 rounded-[10px] border border-[var(--border-hairline)] px-3 text-[13px] font-medium text-[var(--text-muted)] hover:border-red-300 hover:text-red-700 dark:hover:text-red-300 cursor-pointer"
+                                className="inline-flex h-[36px] items-center justify-center gap-1.5 rounded-[10px] border border-[var(--border-hairline)] px-3 text-[13px] font-medium text-[var(--text-muted)] hover:border-red-300 hover:text-red-700 dark:hover:text-red-300 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]"
                               >
                                 <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
                                 <span>Delete</span>
@@ -1309,7 +1309,7 @@ export function AdminInbox() {
                         <button
                           type="button"
                           onClick={() => void copyText(webhookUrl, 'webhook')}
-                          className="inline-flex h-[40px] shrink-0 items-center justify-center gap-2 rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-surface)] px-4 text-[13px] font-medium text-[var(--text-primary)] hover:bg-[var(--color-primary-soft)] hover:text-[var(--color-primary)] cursor-pointer"
+                          className="inline-flex h-[40px] shrink-0 items-center justify-center gap-2 rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-surface)] px-4 text-[13px] font-medium text-[var(--text-primary)] hover:bg-[var(--color-primary-soft)] hover:text-[var(--color-primary)] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]"
                         >
                           {copiedKey === 'webhook' ? (
                             <>

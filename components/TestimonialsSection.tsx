@@ -188,7 +188,7 @@ export function TestimonialsSection() {
                         className={`relative block h-full w-full overflow-hidden rounded-[14px] transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] ${
                           isActive
                             ? 'opacity-100 scale-100 grayscale-0'
-                            : 'opacity-55 scale-[0.94] grayscale hover:opacity-85 hover:grayscale-[0.3]'
+                            : 'opacity-55 dark:opacity-65 scale-[0.94] grayscale hover:opacity-85 dark:hover:opacity-90 hover:grayscale-[0.3]'
                         }`}
                       >
                         <Image

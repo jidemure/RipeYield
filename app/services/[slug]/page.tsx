@@ -364,8 +364,8 @@ export default async function ServiceDetailPage({
                                   <X
                                     className={
                                       isDark
-                                        ? 'mt-0.5 h-4 w-4 shrink-0 text-red-400'
-                                        : 'mt-0.5 h-4 w-4 shrink-0 text-red-600 dark:text-red-400'
+                                        ? 'mt-0.5 h-4 w-4 shrink-0 text-[#8D9A91]'
+                                        : 'mt-0.5 h-4 w-4 shrink-0 text-[var(--text-muted)]'
                                     }
                                     strokeWidth={2.2}
                                     aria-hidden="true"

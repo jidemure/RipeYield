@@ -70,7 +70,7 @@ export function HeroSection() {
           <span className="text-[var(--color-primary)]">booked jobs</span>
         </h1>
 
-        <p className="mt-5 sm:mt-6 max-w-[58ch] text-[16px] sm:text-[18px] leading-[1.58] text-[var(--text-secondary)]">
+        <p className="mt-5 sm:mt-6 max-w-[58ch] text-[16px] sm:text-[18px] leading-[1.58] text-[var(--text-secondary)] text-pretty">
           Ripeyield builds contractor websites, landing pages, sales funnels, custom web apps, and
           missed-call text-back automation for US home service businesses so you win more calls
           and spend less time on office work.

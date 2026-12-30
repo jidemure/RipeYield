@@ -5,7 +5,6 @@ import { Plus } from 'lucide-react';
 import { FAQS } from '@/lib/ripeyield-data';
 import { KineticButton } from './KineticButton';
 import { Reveal } from './Reveal';
-import { SectionKicker } from './SectionHeader';
 import { useRipeyield } from './ThemeAndLocaleProvider';
 
 export function FaqSection() {
@@ -21,13 +20,12 @@ export function FaqSection() {
             className="flex w-full shrink-0 flex-col items-start min-[1200px]:w-[400px]"
           >
             <div className="min-w-0 w-full text-left">
-              <SectionKicker label="FAQs" className="mb-3" />
               <h2 className="font-display text-[34px] font-medium leading-[1.06] tracking-[-0.04em] text-[var(--text-primary)] [text-wrap:balance] min-[810px]:text-[42px] min-[1200px]:text-[52px]">
                 Questions
               </h2>
             </div>
 
-            <p className="mt-5 w-full text-[16px] leading-[1.62] text-[var(--text-muted)] [text-wrap:pretty]">
+            <p className="mt-5 w-full text-[16px] leading-[1.62] text-[var(--text-secondary)] [text-wrap:pretty]">
               Direct answers on fixed pricing, build timelines, client ownership, and working
               together remotely.
             </p>
@@ -46,7 +44,7 @@ export function FaqSection() {
               const isOpen = openFaq === item.id;
               return (
                 <Reveal key={item.id} delayMs={index * 25} className="w-full">
-                  <div className="w-full overflow-clip rounded-[16px] border border-[var(--border-hairline)] bg-[var(--bg-surface)] transition-colors duration-200 hover:border-[var(--border-strong)]">
+                  <div className="w-full overflow-clip rounded-[18px] border border-[var(--border-hairline)] bg-[var(--bg-surface)] transition-colors duration-200 hover:border-[var(--border-strong)]">
                     <h3 className="m-0">
                       <button
                         type="button"
@@ -84,7 +82,7 @@ export function FaqSection() {
                       }`}
                     >
                       <div className="overflow-hidden">
-                        <p className="px-[24px] pb-[22px] pr-[24px] min-[810px]:pr-[64px] text-[15px] min-[810px]:text-[16px] leading-[1.62] text-[var(--text-secondary)] [text-wrap:pretty]">
+                        <p className="px-[24px] pb-[22px] min-[810px]:pr-[64px] text-[15px] min-[810px]:text-[16px] leading-[1.62] text-[var(--text-secondary)] [text-wrap:pretty]">
                           {item.answer}
                         </p>
                       </div>

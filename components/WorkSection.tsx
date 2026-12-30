@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
@@ -12,8 +12,18 @@ type FilterKey = 'All' | 'Website' | 'Landing Page' | 'Funnel' | 'Web App';
 
 export function WorkSection() {
   const [filter, setFilter] = useState<FilterKey>('All');
+  const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
 
   const filters: FilterKey[] = ['All', 'Website', 'Landing Page', 'Funnel', 'Web App'];
+
+  const handleTabKeyDown = (e: React.KeyboardEvent<HTMLButtonElement>, idx: number) => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    e.preventDefault();
+    const delta = e.key === 'ArrowRight' ? 1 : -1;
+    const nextIdx = (idx + delta + filters.length) % filters.length;
+    setFilter(filters[nextIdx]);
+    tabRefs.current[nextIdx]?.focus();
+  };
 
   const visibleProjects =
     filter === 'All'
@@ -34,7 +44,7 @@ export function WorkSection() {
             {project.isTypographic ? (
               <span className="relative aspect-[4/3] w-full overflow-hidden bg-[#1C241F] p-7 sm:p-9 text-[#F1F3EE] flex flex-col justify-between transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.015]">
                 <span className="flex items-center justify-between text-[12px] text-[#A8B3AB]">
-                  <span className="rounded-full bg-[var(--color-accent)] px-2.5 py-0.5 text-[11px] font-medium text-[#1C241F]">
+                  <span className="rounded-full bg-[var(--color-accent)] px-2.5 py-0.5 text-[12px] font-medium text-[#1C241F]">
                     {project.badge}
                   </span>
                   <span>{project.category}</span>
@@ -61,9 +71,6 @@ export function WorkSection() {
                   referrerPolicy="no-referrer"
                   className="object-cover transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04]"
                 />
-                <span className="absolute top-3 left-3 rounded-full bg-[var(--bg-surface)]/95 px-3 py-1 text-[12px] font-medium text-[var(--color-primary)] shadow-sm">
-                  {project.badge}
-                </span>
               </span>
             )}
 
@@ -112,16 +119,21 @@ export function WorkSection() {
                 aria-label="Filter demo projects"
                 className="flex flex-wrap items-center gap-1 rounded-[14px] bg-[var(--bg-surface-muted)] p-1"
               >
-                {filters.map((item) => {
+                {filters.map((item, idx) => {
                   const active = filter === item;
                   return (
                     <button
                       key={item}
+                      ref={(el) => {
+                        tabRefs.current[idx] = el;
+                      }}
                       type="button"
                       role="tab"
                       aria-selected={active}
+                      tabIndex={active ? 0 : -1}
                       onClick={() => setFilter(item)}
-                      className={`rounded-[10px] px-3 py-1.5 text-[13px] font-medium transition-colors whitespace-nowrap cursor-pointer ${
+                      onKeyDown={(e) => handleTabKeyDown(e, idx)}
+                      className={`rounded-[10px] px-3 py-1.5 text-[13px] font-medium transition-colors whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] ${
                         active
                           ? 'bg-[var(--color-primary)] text-[var(--color-primary-fg)]'
                           : 'text-[var(--text-muted)] hover:text-[var(--text-primary)]'

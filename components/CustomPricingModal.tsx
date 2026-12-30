@@ -319,7 +319,7 @@ function CustomPricingModalInner({
               <button
                 type="button"
                 onClick={closeQuote}
-                className="h-[46px] w-full rounded-[10px] bg-[var(--color-primary)] text-[15px] font-medium text-[var(--color-primary-fg)] hover:bg-[var(--color-primary-hover)] transition-colors cursor-pointer"
+                className="h-[46px] w-full rounded-[10px] bg-[var(--color-primary)] text-[15px] font-medium text-[var(--color-primary-fg)] hover:bg-[var(--color-primary-hover)] transition-colors active:scale-[0.985] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bg-canvas)]"
               >
                 Done
               </button>
@@ -471,7 +471,7 @@ function CustomPricingModalInner({
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="Jordan Miller"
-                    className="h-[44px] w-full rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-canvas)]/50 px-3.5 text-[15px] text-[var(--text-primary)] focus:border-[var(--color-primary)] focus:outline-none"
+                    className="h-[44px] w-full rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-canvas)]/50 px-3.5 text-[15px] text-[var(--text-primary)] focus:border-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]/40"
                   />
                 </div>
                 <div>
@@ -485,7 +485,7 @@ function CustomPricingModalInner({
                     value={businessName}
                     onChange={(e) => setBusinessName(e.target.value)}
                     placeholder="Miller Heating & Air"
-                    className="h-[44px] w-full rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-canvas)]/50 px-3.5 text-[15px] text-[var(--text-primary)] focus:border-[var(--color-primary)] focus:outline-none"
+                    className="h-[44px] w-full rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-canvas)]/50 px-3.5 text-[15px] text-[var(--text-primary)] focus:border-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]/40"
                   />
                 </div>
               </div>
@@ -502,7 +502,7 @@ function CustomPricingModalInner({
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="you@yourbusiness.com"
-                    className="h-[44px] w-full rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-canvas)]/50 px-3.5 text-[15px] text-[var(--text-primary)] focus:border-[var(--color-primary)] focus:outline-none"
+                    className="h-[44px] w-full rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-canvas)]/50 px-3.5 text-[15px] text-[var(--text-primary)] focus:border-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]/40"
                   />
                 </div>
                 <div>
@@ -516,7 +516,7 @@ function CustomPricingModalInner({
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     placeholder="(555) 234-5678"
-                    className="h-[44px] w-full rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-canvas)]/50 px-3.5 text-[15px] text-[var(--text-primary)] focus:border-[var(--color-primary)] focus:outline-none"
+                    className="h-[44px] w-full rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-canvas)]/50 px-3.5 text-[15px] text-[var(--text-primary)] focus:border-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]/40"
                   />
                 </div>
               </div>
@@ -531,7 +531,7 @@ function CustomPricingModalInner({
                   value={notes}
                   onChange={(e) => setNotes(e.target.value)}
                   placeholder="Share your website link (if you have one), trade, or anything else Joel should know."
-                  className="w-full rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-canvas)]/50 p-3.5 text-[15px] text-[var(--text-primary)] focus:border-[var(--color-primary)] focus:outline-none"
+                  className="w-full rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-canvas)]/50 p-3.5 text-[15px] text-[var(--text-primary)] focus:border-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]/40"
                 />
               </div>
 
@@ -582,7 +582,7 @@ function CustomPricingModalInner({
                       setErrorMsg('');
                       setStep((prev) => (prev - 1) as 1 | 2 | 3 | 4);
                     }}
-                    className="inline-flex h-[44px] items-center justify-center gap-1.5 rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-surface)] px-4 text-[14px] font-medium text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)] cursor-pointer"
+                    className="inline-flex h-[44px] items-center justify-center gap-1.5 rounded-[10px] border border-[var(--border-strong)] bg-[var(--bg-surface)] px-4 text-[14px] font-medium text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)] transition-colors active:scale-[0.985] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bg-canvas)]"
                   >
                     <ArrowLeft className="h-4 w-4" aria-hidden="true" />
                     <span>Back</span>
@@ -593,7 +593,7 @@ function CustomPricingModalInner({
                   <button
                     type="button"
                     onClick={handleNext}
-                    className="inline-flex h-[44px] flex-1 sm:flex-none items-center justify-center gap-1.5 rounded-[10px] bg-[var(--color-primary)] px-5 text-[14px] font-medium text-[var(--color-primary-fg)] hover:bg-[var(--color-primary-hover)] cursor-pointer"
+                    className="inline-flex h-[44px] flex-1 sm:flex-none items-center justify-center gap-1.5 rounded-[10px] bg-[var(--color-primary)] px-5 text-[14px] font-medium text-[var(--color-primary-fg)] hover:bg-[var(--color-primary-hover)] transition-colors active:scale-[0.985] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bg-canvas)]"
                   >
                     <span>Next</span>
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -603,7 +603,7 @@ function CustomPricingModalInner({
                     type="submit"
                     form="custom-quote-form"
                     disabled={submitting}
-                    className="inline-flex h-[44px] flex-1 sm:flex-none items-center justify-center gap-1.5 rounded-[10px] bg-[var(--color-primary)] px-5 text-[14px] font-medium text-[var(--color-primary-fg)] hover:bg-[var(--color-primary-hover)] disabled:opacity-60 cursor-pointer"
+                    className="inline-flex h-[44px] flex-1 sm:flex-none items-center justify-center gap-1.5 rounded-[10px] bg-[var(--color-primary)] px-5 text-[14px] font-medium text-[var(--color-primary-fg)] hover:bg-[var(--color-primary-hover)] disabled:opacity-60 transition-colors active:scale-[0.985] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bg-canvas)]"
                   >
                     <span>{submitting ? 'Sending…' : 'Send quote request'}</span>
                   </button>

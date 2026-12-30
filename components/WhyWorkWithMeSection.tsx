@@ -25,19 +25,21 @@ export function WhyWorkWithMeSection() {
               return (
                 <div
                   key={item.title}
-                  className="ry-tile ry-tile-hover flex flex-col justify-between gap-6 p-[24px]"
+                  className="ry-tile ry-tile-hover flex flex-col justify-start gap-3 p-[24px]"
                 >
-                  <span className="flex h-[42px] w-[42px] items-center justify-center rounded-[12px] bg-[var(--color-primary-soft)] text-[var(--color-primary)]">
-                    <Icon className="h-5 w-5" strokeWidth={1.9} aria-hidden="true" />
-                  </span>
-                  <div>
-                    <h3 className="font-display text-[20px] font-medium leading-[1.2] tracking-[-0.025em] text-[var(--text-primary)]">
+                  <div className="flex items-start gap-3">
+                    <Icon
+                      className="mt-[3px] h-5 w-5 shrink-0 text-[var(--color-primary)]"
+                      strokeWidth={2}
+                      aria-hidden="true"
+                    />
+                    <h3 className="font-display text-[20px] font-medium leading-[1.2] tracking-[-0.025em] text-[var(--text-primary)] text-balance">
                       {item.title}
                     </h3>
-                    <p className="mt-2.5 text-[15px] leading-[1.6] text-[var(--text-muted)]">
-                      {item.body}
-                    </p>
                   </div>
+                  <p className="text-[15px] leading-[1.6] text-[var(--text-secondary)] text-pretty">
+                    {item.body}
+                  </p>
                 </div>
               );
             })}

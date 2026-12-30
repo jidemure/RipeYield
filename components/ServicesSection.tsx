@@ -34,6 +34,7 @@ export function ServicesSection() {
                   <button
                     key={service.id}
                     type="button"
+                    aria-pressed={isActive}
                     onMouseEnter={() => setActiveId(service.id)}
                     onFocus={() => setActiveId(service.id)}
                     onClick={() => setActiveId(service.id)}
@@ -96,7 +97,7 @@ export function ServicesSection() {
                     {activeService.name}
                   </h3>
 
-                  <p className="mt-3 text-[15px] leading-[1.62] text-[var(--text-muted)]">
+                  <p className="mt-3 text-[15px] leading-[1.62] text-[var(--text-secondary)] text-pretty">
                     {activeService.description}
                   </p>
 
@@ -122,7 +123,7 @@ export function ServicesSection() {
                   />
                   <Link
                     href={`/services/${activeService.slug}`}
-                    className="inline-flex h-[42px] w-full items-center justify-center gap-2 rounded-[10px] border border-[var(--border-hairline)] bg-transparent text-[14px] font-medium text-[var(--text-primary)] transition-colors hover:border-[var(--color-primary)] hover:bg-[var(--color-primary-soft)] hover:text-[var(--color-primary)]"
+                    className="inline-flex h-[42px] w-full items-center justify-center gap-2 rounded-[10px] border border-[var(--border-hairline)] bg-transparent text-[14px] font-medium text-[var(--text-primary)] transition-colors hover:border-[var(--color-primary)] hover:bg-[var(--color-primary-soft)] hover:text-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bg-surface)]"
                   >
                     <span>View service details</span>
                     <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />

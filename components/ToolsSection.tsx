@@ -294,10 +294,10 @@ export function ToolsLogoStrip() {
           aria-label="Tools that run in your own accounts"
           className="hidden w-full flex-col items-center gap-y-5 min-[810px]:flex"
         >
-          <ul className="m-0 flex flex-wrap items-center justify-center gap-x-9 gap-y-4 p-0 list-none">
+          <ul className="m-0 flex flex-wrap items-center justify-center min-[810px]:gap-x-6 min-[1100px]:gap-x-9 gap-y-4 p-0 list-none">
             {firstRow.map(renderToolItem)}
           </ul>
-          <ul className="m-0 flex flex-wrap items-center justify-center gap-x-9 gap-y-4 p-0 list-none">
+          <ul className="m-0 flex flex-wrap items-center justify-center min-[810px]:gap-x-6 min-[1100px]:gap-x-9 gap-y-4 p-0 list-none">
             {secondRow.map(renderToolItem)}
           </ul>
         </div>

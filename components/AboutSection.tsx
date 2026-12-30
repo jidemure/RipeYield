@@ -5,7 +5,6 @@ import Image from 'next/image';
 import { BUSINESS } from '@/lib/ripeyield-data';
 import { KineticButton } from './KineticButton';
 import { Reveal } from './Reveal';
-import { SectionKicker } from './SectionHeader';
 import { useRipeyield } from './ThemeAndLocaleProvider';
 
 export function AboutSection() {
@@ -69,7 +68,6 @@ export function AboutSection() {
           <div className="flex w-full flex-col items-start gap-[28px] min-[810px]:min-w-0 min-[810px]:flex-1">
             <Reveal className="w-full text-left">
               <div className="min-w-0 flex-1">
-                <SectionKicker label={`About ${BUSINESS.name}`} className="mb-3" />
                 <h2 className="max-w-[824px] font-display text-[36px] font-medium leading-[1.05] tracking-[-0.045em] text-[var(--text-primary)] text-balance sm:text-[42px] min-[810px]:text-[44px] min-[1200px]:text-[51px]">
                   Hi, I&apos;m {BUSINESS.owner}. I build tools that keep your phone ringing
                 </h2>
